@@ -88,7 +88,7 @@
 * **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಶ್ರೀ ಈಶ್ವರ್ ಕುಮಾರ್ ಕಾಂದೂ
 
 ### gadag ಜಿಲ್ಲೆ:
-* **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ಶ್ರೀ ಸಿ.ಎನ್.ಶ್ರೀಧರ
+* **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ಡಾ|| ದುರಗೇಶ್
 * **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಶ್ರೀ ಮಿಥುನ್ ಹೆಚ್  ಎನ್
 * **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಶ್ರೀ ಮುಕುಲ್‌ ಜೈನ್
 
@@ -159,6 +159,14 @@
 
 ## 🔄 ಇತ್ತೀಚಿನ ಪ್ರಮುಖ ವರ್ಗಾವಣೆ ಆದೇಶಗಳು (Recent Transfer Orders):
 
+* **30-11-2026:** Sri. Mukul Jain, IAS (KN:2022), concurrent charge of the post of Deputy Commissioner, Gadag District (ಆದೇಶ: e-DPAR 448 SAS 2026) — Sri. Mukul Jain, IAS (KN:2022), concurrent charge of the post of Deputy Commissioner, Gadag District
+* **26-11-2026:** Sri. Anjum Parwez, IAS (KN:1994), Additional Chief Secretary to Government, Revenue Department, Bengaluru (ಆದೇಶ: e-DPAR 446 SAS 2026) — Sri. Anjum Parwez, IAS (KN:1994), Additional Chief Secretary to Government, Revenue Department, Bengaluru
+
+Sri. Anjum Parwez, IAS concurrent charge of the post of Additional Chief Secretary to Government, Public Works Department, Bengaluru
+
+Sri. Maheshwar Rao M., IAS (KN:1995), concurrent charge of the post of Additional Chief Secretary to Government, Forest, Ecology & Environment Department, Bengaluru
+
+Sri. Rajender Kumar Kataria, IAS (KN:1996), Additional Chief Secretary to Government, Home Department, Bengaluru.
 * **20-11-2026:** Smt. Shilpa M. IAS., (KN: 2017), concurrent charge of the post of Director (IT), Bengaluru Metropolitan Transport Corporation (BMTC), Bengaluru (ಆದೇಶ: e-DPAR 422 SAS 2026) — Smt. Shilpa M. IAS., (KN: 2017), concurrent charge of the post of Director (IT), Bengaluru Metropolitan Transport Corporation (BMTC), Bengaluru
 * **19-11-2026:** Sri. Iswar Kumar Kandoo, IAS., (KN: 2018), concurrent charge of the post of Commissioner, Raichur City Corporation, Raichur (ಆದೇಶ: e-DPAR 435 SAS 2026) — Sri. Iswar Kumar Kandoo, IAS., (KN: 2018), concurrent charge of the post of Commissioner, Raichur City Corporation, Raichur
 * **17-11-2026:** Dr. Girish Dilip Badole, IAS., (KN: 2018),  is placed in the concurrent charge of the post of Director (Science and Technology), Department of Electronics, IT, BT and S & T., Bengaluru. (ಆದೇಶ: DPAR 422 SAS 2026) — Dr. Girish Dilip Badole, IAS., (KN: 2018),  is placed in the concurrent charge of the post of Director (Science and Technology), Department of Electronics, IT, BT and S & T., Bengaluru.
@@ -324,12 +332,3 @@ Sri. Nongjai Mohd Ali Akram Shah, IAS (KN: 2020), Managing Director, MESCOM, Man
 * **08-09-2026:** Shri. Vijay B.P., KAS (KN:2010), Managing Director, Karnataka Silk Enterprises Corporation Limited, Bengaluru is transferred with immediate effect and posted until further orders as Managing Director, Karnataka Electricals Limited, Bengaluru. (ಆದೇಶ: DPAR 130 SKT 2026) — Shri. Vijay B.P., KAS (KN:2010), Managing Director, Karnataka Silk Enterprises Corporation Limited, Bengaluru is transferred with immediate effect and posted until further orders as Managing Director, Karnataka Electricals Limited, Bengaluru. 
 Dr. Sneha C V, KAS (KN:2010), Joint Director (Admin), Department of Agriculture, Bengaluru is transferred with immediate effect and posted until further orders as Chief Operating Officer (Skills), Karnataka State Rural Livelihood Mission (NRLM), Bengaluru.
  Shri. Shantharaju Y B, KAS (KN:2012), Executive Director -03, Karnataka Skill Development Corporation (KSDC), Bengaluru  is transferred with immediate effect and posted until further orders as Director (Operations), Suvarna Arogya Suraksha Trust Arogya Soudha, Bengaluru relieving Shri. Shantharaju Y B, KAS from additional charge.
-* **07-09-2026:** Sri. Pururaj Singh Solanki, IAS (KN:2024), Assistant Commissioner, Chikkamagaluru, Sub Division, Chikkamagaluru District. (ಆದೇಶ: DPAR 387 SAS 2024) — Sri. Pururaj Singh Solanki, IAS (KN:2024), Assistant Commissioner, Chikkamagaluru, Sub Division, Chikkamagaluru District.
-Ms. Ritika Verma, IAS (KN:2024), Assistant Commissioner, Kalaburagi Sub Division, Kalaburagi District.
-Ms. Zufishan Haque, IAS (KN:2024), Assistant Commissioner, Vijayapura Sub Division, Vijayapura District.
-Sri. Abhinav Jain, IAS (KN: 2024), Assistant Commissioner, Bidar Sub Division, Bidar District.
-Sri. Khode Sameer Prakash, IAS (KN: 2024), Assistant Commissioner, Savanur Sub Division, Haveri District.
-Ms. Ramya R, IAS (KN: 2024), Assistant Commissioner, Karwar Sub Division, Uttara Kannada District.
-Sri. Nagendra Babu Kumar, IAS (KN: 2024), Assistant Commissioner, Lingasugur Sub Division, Raichuru District.
-* **07-09-2026:** Sri. Shinde Avinash Sanjeevan, IAS (KN: 2020), Additional Commissioner (Development), Bengaluru West City Corporation, Greater Bengaluru Area, Bengaluru. (ಆದೇಶ: DPAR 220 SAS 2026) — Sri. Shinde Avinash Sanjeevan, IAS (KN: 2020), Additional Commissioner (Development), Bengaluru West City Corporation, Greater Bengaluru Area, Bengaluru.
-Sri. P Sravan Kumar, LAS (KN: 2023), Commissioner, Kalaburgi City Corporation, Kalaburagi.
