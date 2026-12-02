@@ -1,5 +1,5 @@
 # 🌟 SAMAGRA KARNATA & INDIA KNOWLEDGE BASE (ಸಮಗ್ರ ಕರ್ನಾಟಕ & ಭಾರತ ಜ್ಞಾನಕೋಶ)
-> **Generated:** 2026-12-02 09:51:38 IST  
+> **Generated:** 2026-12-02 10:21:18 IST  
 > **Source:** Karnata.in Official AI Knowledge Engine  
 > **Modules Included:** 7 Modules | 31 Districts | 240+ Taluks | 13 Dams | 1901-2026 Gold | 8 Jnanpith | 5 Guarantees  
 
@@ -1718,7 +1718,7 @@
 * **ಅಧಿಕೃತ ದಿನಾಂಕ:** 2026-12-02
 * **24K ಶುದ್ಧ ಚಿನ್ನ:** ₹12540 / 1 ಗ್ರಾಂ (₹125,400 / 10 ಗ್ರಾಂ)
 * **22K ಆಭರಣ ಚಿನ್ನ:** ₹11490 / 1 ಗ್ರಾಂ (₹91,920 / 8 ಗ್ರಾಂ 1 ಪವನ್)
-* **ಬೆಳ್ಳಿ (Silver 999):** ₹155.21 / 1 ಗ್ರಾಂ (₹155,210 / 1 ಕೆಜಿ)
+* **ಬೆಳ್ಳಿ (Silver 999):** ₹156.06 / 1 ಗ್ರಾಂ (₹156,060 / 1 ಕೆಜಿ)
 
 ---
 
