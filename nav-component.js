@@ -344,12 +344,14 @@ html, body {
         </div>
 
         <!-- BUTTON 2: ELECTIONS & REPRESENTATIVES -->
-        <div class="nk-nav-dropdown ${isActive('/mla-mp') || isActive('/karnataka-sir-voters-final-list') || isActive('/karnataka-sir-voter-roll') || isActive('/karnataka-elections') ? 'active' : ''}">
+        <div class="nk-nav-dropdown ${isActive('/mla-mp') || isActive('/lok-sabha-new-seats') || isActive('/karnataka-new-assembly-seats') || isActive('/karnataka-sir-voters-final-list') || isActive('/karnataka-sir-voter-roll') || isActive('/karnataka-elections') ? 'active' : ''}">
           <button class="nk-nav-dropbtn" onclick="this.parentElement.classList.toggle('open')">
             <span>🗳️ ಚುನಾವಣೆ & ಪ್ರತಿನಿಧಿಗಳು</span>
             <span style="font-size:8px; margin-left:2px;">▼</span>
           </button>
           <div class="nk-dropdown-menu">
+            <a href="/lok-sabha-new-seats" class="nk-drop-item ${isActive('/lok-sabha-new-seats') ? 'active' : ''}" style="color:#0F766E; font-weight:900; background:#F0FDFA;">🏛️ ಲೋಕಸಭೆ ಮರುವಿಂಗಡಣೆ (543 → 816 · ಕರ್ನಾಟಕ 42)</a>
+            <a href="/karnataka-new-assembly-seats" class="nk-drop-item ${isActive('/karnataka-new-assembly-seats') ? 'active' : ''}" style="color:#B91C1C; font-weight:900; background:#FEF2F2;">🏰 ಕರ್ನಾಟಕ ವಿಧಾನಸಭೆ ಮರುವಿಂಗಡಣೆ (224 → 336)</a>
             <a href="/mla-mp" class="nk-drop-item ${isActive('/mla-mp') ? 'active' : ''}">🏛️ ಶಾಸಕರು, MLC & ಸಂಸದರು (MLA / MLC / MP)</a>
             <a href="/karnataka-sir-voters-final-list" class="nk-drop-item ${isActive('/karnataka-sir-voters-final-list') ? 'active' : ''}">🗳️ SIR 2026 ಮತದಾರರ ಅಂತಿಮ ಪಟ್ಟಿ (Final List)</a>
             <a href="/karnataka-sir-voter-roll" class="nk-drop-item ${isActive('/karnataka-sir-voter-roll') ? 'active' : ''}">🗳️ SIR 2026 ಮತದಾರರ ಕರಡು ಪಟ್ಟಿ (Draft Roll)</a>
@@ -430,6 +432,8 @@ html, body {
 
   <!-- Mobile Quick Navigation Rail (Clean Horizontal Touch Scroll) -->
   <div class="nk-mobile-rail">
+    <a href="/lok-sabha-new-seats" class="nk-mobile-chip ${isActive('/lok-sabha-new-seats') ? 'active' : ''}" style="color:#0F766E; font-weight:900; background:#F0FDFA; border-color:#99F6E4;">🏛️ ಲೋಕಸಭೆ 816 / 42</a>
+    <a href="/karnataka-new-assembly-seats" class="nk-mobile-chip ${isActive('/karnataka-new-assembly-seats') ? 'active' : ''}" style="color:#B91C1C; font-weight:900; background:#FEF2F2; border-color:#FECACA;">🏰 ವಿಧಾನಸಭೆ 336</a>
     <a href="/scheme-checker" class="nk-mobile-chip ${isActive('/scheme-checker') ? 'active' : ''}" style="color:#B91C1C; font-weight:900; background:#FEF2F2; border-color:#FECACA;">🏛️ ಸರ್ಕಾರಿ ಯೋಜನೆಗಳು (885+)</a>
     <a href="/kannada-posters" class="nk-mobile-chip ${isActive('/kannada-posters') ? 'active' : ''}" style="color:#DC2626; font-weight:900; background:#FEF2F2; border-color:#FECACA;">🎨 ಕನ್ನಡ ಪೋಸ್ಟರ್ ಮೇಕರ್</a>
     <a href="/sahitya-kannada-keyboard" class="nk-mobile-chip ${isActive('/sahitya-kannada-keyboard') ? 'active' : ''}" style="color:#B45309; font-weight:900; background:#FEF3C7; border-color:#FDE68A;">⌨️ ಸಾಹಿತ್ಯ ಕೀಬೋರ್ಡ್</a>

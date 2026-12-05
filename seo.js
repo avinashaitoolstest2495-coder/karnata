@@ -41,6 +41,8 @@ const NKSeo = (() => {
     if (path.includes('kannada-posters'))  return 'posters';
     if (path.includes('sahitya-kannada-keyboard')) return 'keyboard';
     if (path.includes('quiz'))             return 'quiz';
+    if (path.includes('lok-sabha-new-seats')) return 'lok_sabha_delim';
+    if (path.includes('karnataka-new-assembly-seats')) return 'vidhana_sabha_delim';
     if (path.includes('karnataka-sir-voters-final-list')) return 'voter_final';
     if (path.includes('karnataka-sir-voter-roll')) return 'voter_draft';
     if (path.includes('more-tools'))       return 'tools';
