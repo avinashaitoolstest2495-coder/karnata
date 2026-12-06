@@ -1,5 +1,5 @@
 # 🌟 SAMAGRA KARNATA & INDIA KNOWLEDGE BASE (ಸಮಗ್ರ ಕರ್ನಾಟಕ & ಭಾರತ ಜ್ಞಾನಕೋಶ)
-> **Generated:** 2026-12-02 21:22:15 IST  
+> **Generated:** 2026-12-06 09:32:55 IST  
 > **Source:** Karnata.in Official AI Knowledge Engine  
 > **Modules Included:** 7 Modules | 31 Districts | 240+ Taluks | 13 Dams | 1901-2026 Gold | 8 Jnanpith | 5 Guarantees  
 
@@ -1715,10 +1715,10 @@
 
 # 💰 ಕರ್ನಾಟಕ ಚಿನ್ನ ಹಾಗೂ ಬೆಳ್ಳಿ ಲೈವ್ ದರ & 125 ವರ್ಷಗಳ ಇತಿಹಾಸ (Gold & Silver Analytics)
 
-* **ಅಧಿಕೃತ ದಿನಾಂಕ:** 2026-12-02
-* **24K ಶುದ್ಧ ಚಿನ್ನ:** ₹12676 / 1 ಗ್ರಾಂ (₹126,760 / 10 ಗ್ರಾಂ)
-* **22K ಆಭರಣ ಚಿನ್ನ:** ₹11615 / 1 ಗ್ರಾಂ (₹92,920 / 8 ಗ್ರಾಂ 1 ಪವನ್)
-* **ಬೆಳ್ಳಿ (Silver 999):** ₹158.66 / 1 ಗ್ರಾಂ (₹158,660 / 1 ಕೆಜಿ)
+* **ಅಧಿಕೃತ ದಿನಾಂಕ:** 2026-12-06
+* **24K ಶುದ್ಧ ಚಿನ್ನ:** ₹13205 / 1 ಗ್ರಾಂ (₹132,050 / 10 ಗ್ರಾಂ)
+* **22K ಆಭರಣ ಚಿನ್ನ:** ₹12100 / 1 ಗ್ರಾಂ (₹96,800 / 8 ಗ್ರಾಂ 1 ಪವನ್)
+* **ಬೆಳ್ಳಿ (Silver 999):** ₹162.61 / 1 ಗ್ರಾಂ (₹162,610 / 1 ಕೆಜಿ)
 
 ---
 
@@ -1730,7 +1730,7 @@
 * **2000:** ₹4,400.00 / 10g
 * **2010:** ₹18,500.00 / 10g
 * **2020:** ₹48,651.00 / 10g
-* **2026 (ಇಂದು):** ₹126,760 / 10g (**8,270 ಪಟ್ಟು ಏರಿಕೆ**)
+* **2026 (ಇಂದು):** ₹132,050 / 10g (**8,270 ಪಟ್ಟು ಏರಿಕೆ**)
 
 
 ---
@@ -1921,11 +1921,32 @@ Sri. Maheshwar Rao M., IAS (KN:1995), concurrent charge of the post of Additiona
 
 
 Sri. Rajender Kumar Kataria, IAS (KN:1996), Additional Chief Secretary to Government, Home Department, Bengaluru.
+* **26-11-2026:** Shri. Harshavardhana S J, KAS (KN:2020), Deputy Commissioner (Land Acquisition and TDR) Greater Bangalore Authority is placed in additional charge with immediate effect and until further orders as Deputy Inspector General of Registration ( Vigilance wing), Bengaluru. (ಆದೇಶ: DAPR 507 SKM 2026) — Shri. Harshavardhana S J, KAS (KN:2020), Deputy Commissioner (Land Acquisition and TDR) Greater Bangalore Authority is placed in additional charge with immediate effect and until further orders as Deputy Inspector General of Registration ( Vigilance wing), Bengaluru.
+* **24-11-2026:** Santosh Kamagouda, KAS (KN:2017), Joint Commissioner, Bommanahalli Zone, Greater Bengaluru Authority, Bengaluru is transferred with immediate effect and posted until further orders as Chief Operating Officer, Bengaluru Solid Waste Management Limited, Greater Bengaluru Authority, Bengaluru. (ಆದೇಶ: DPAR 163 SKT 2026) — Santosh Kamagouda, KAS (KN:2017), Joint Commissioner, Bommanahalli Zone, Greater Bengaluru Authority, Bengaluru is transferred with immediate effect and posted until further orders as Chief Operating Officer, Bengaluru Solid Waste Management Limited, Greater Bengaluru Authority, Bengaluru.
 * **20-11-2026:** Smt. Shilpa M. IAS., (KN: 2017), concurrent charge of the post of Director (IT), Bengaluru Metropolitan Transport Corporation (BMTC), Bengaluru (ಆದೇಶ: e-DPAR 422 SAS 2026) — Smt. Shilpa M. IAS., (KN: 2017), concurrent charge of the post of Director (IT), Bengaluru Metropolitan Transport Corporation (BMTC), Bengaluru
 * **19-11-2026:** Sri. Iswar Kumar Kandoo, IAS., (KN: 2018), concurrent charge of the post of Commissioner, Raichur City Corporation, Raichur (ಆದೇಶ: e-DPAR 435 SAS 2026) — Sri. Iswar Kumar Kandoo, IAS., (KN: 2018), concurrent charge of the post of Commissioner, Raichur City Corporation, Raichur
 * **17-11-2026:** Dr. Girish Dilip Badole, IAS., (KN: 2018),  is placed in the concurrent charge of the post of Director (Science and Technology), Department of Electronics, IT, BT and S & T., Bengaluru. (ಆದೇಶ: DPAR 422 SAS 2026) — Dr. Girish Dilip Badole, IAS., (KN: 2018),  is placed in the concurrent charge of the post of Director (Science and Technology), Department of Electronics, IT, BT and S & T., Bengaluru.
 
 Smt. Aparna Ramesh, IAS., (KN: 2021),  is placed in the concurrent charge of the post of Director (IT), Bengaluru Metropolitan Transport Corporation (BMTC), Bengaluru
+* **13-11-2026:** Kamala Bai B, KAS (KN:2017), Chief  Administrative Officer, AYUSH  Department, Bengaluru. is transferred with immediate effect and posted until further orders as Joint Director, Karnataka Municipal Data Society, Directorate of Municipal Administration, Rajajinagar, Bengaluru. (ಆದೇಶ: DPAR 161 SKT 2026) — Kamala Bai B, KAS (KN:2017), Chief  Administrative Officer, AYUSH  Department, Bengaluru. is transferred with immediate effect and posted until further orders as Joint Director, Karnataka Municipal Data Society, Directorate of Municipal Administration, Rajajinagar, Bengaluru.
+
+Parwati, KAS (KN:2017), Special Land Acquisition Officer, National Highway Authority of India (NHAI), Kalaburagi is transferred with immediate effect and posted until further orders as Special Land Acquisition Officer, Upper Krishna Project, Devadurga, Raichur.
+
+Shri. Maruti Byakod, KAS (KN:2020), Deputy Director, Department of Food, Supplies and Consumer, Kalaburagi is transferred with immediate effect and posted until further orders as Commissioner, Kalaburagi Urban Development Authority, Kalaburagi.
+
+          G H Sathyanarayana KAS (Jr.Scale) is Transferred to Sub-Divisional Officer,         Sagara Sub-Division, Shivamogga District
+
+
+
+Jambagi Renukaprasad KAS( Jr.scale) is Transferred to State Representative-1, Karnataka Appellate Tribunal, Bengaluru
+
+
+
+NAHIDA JAM JAM KAS (Jr.scale) is Transferred to Special Land Acquisition Officer, Bengaluru Business Corridor-07, Bangalore Development Authority
+
+
+
+Manjunath K KAS ( Jr.Scale) officer is transferred to Sub-Divisional Officer, Tumakuru Sub-Division, Tumakuru
 * **11-11-2026:** Smt. Vidyakumari K., IAS., (KN: 2014), concurrent charge (ಆದೇಶ: e-DPAR 417 SAS 2026) — Smt. Vidyakumari K., IAS., (KN: 2014), concurrent charge
 
 of the post of Director of Public Instruction (Mid-Day Meal), Bengaluru
@@ -2188,20 +2209,5 @@ Shri. Mohammed Shakil, KAS (KN:2022), Assistant Commissionrer, Bidar Sub Divisio
 
 
 Dr. Soumyalatha S K, IPS (KN: 2016) Deputy Commissioner of Police, South West, Bengaluru.
-* **09-09-2026:** Shekara G D, KAS (KN:2017), Project Director, District Urban Development Cell, Ramanagar District, Ramanagara is transferred with immediate effect and posted until further orders as Assistant Commissioner, Hunasuru Sub Division, Hunasuru, Mysuru District. (ಆದೇಶ: DPAR 70 SKT 2026) — Shekara G D, KAS (KN:2017), Project Director, District Urban Development Cell, Ramanagar District, Ramanagara is transferred with immediate effect and posted until further orders as Assistant Commissioner, Hunasuru Sub Division, Hunasuru, Mysuru District.
-* **08-09-2026:** Dr. Nandhinidevi K, IAS (KN: 2017), Managing Director, Karnataka State Medical Supplies Corporation Limited (KSMSCL), Bengaluru. (ಆದೇಶ: DPAR 310 SAS 2026) — Dr. Nandhinidevi K, IAS (KN: 2017), Managing Director, Karnataka State Medical Supplies Corporation Limited (KSMSCL), Bengaluru.
-
-Sri. Chandrashekar N, IAS (KN: 2017), Managing Director, CHESCOM, Mysuru.
-
-Dr. Girish Dilip Badole, IAS (KN: 2018), Director, E-Governance, RDPR.
-
-Smt. Garima Panwar, IAS (KN: 2018), Chief Executive Officer, Zilla Panchayath, Vijayanagara District.
-
-Sri. Nongjai Mohd Ali Akram Shah, IAS (KN: 2020), Managing Director, MESCOM, Mangaluru.
-* **08-09-2026:** Shri. Vijay B.P., KAS (KN:2010), Managing Director, Karnataka Silk Enterprises Corporation Limited, Bengaluru is transferred with immediate effect and posted until further orders as Managing Director, Karnataka Electricals Limited, Bengaluru. (ಆದೇಶ: DPAR 130 SKT 2026) — Shri. Vijay B.P., KAS (KN:2010), Managing Director, Karnataka Silk Enterprises Corporation Limited, Bengaluru is transferred with immediate effect and posted until further orders as Managing Director, Karnataka Electricals Limited, Bengaluru. 
-
-Dr. Sneha C V, KAS (KN:2010), Joint Director (Admin), Department of Agriculture, Bengaluru is transferred with immediate effect and posted until further orders as Chief Operating Officer (Skills), Karnataka State Rural Livelihood Mission (NRLM), Bengaluru.
-
- Shri. Shantharaju Y B, KAS (KN:2012), Executive Director -03, Karnataka Skill Development Corporation (KSDC), Bengaluru  is transferred with immediate effect and posted until further orders as Director (Operations), Suvarna Arogya Suraksha Trust Arogya Soudha, Bengaluru relieving Shri. Shantharaju Y B, KAS from additional charge.
 
 ---
