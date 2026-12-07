@@ -6,38 +6,38 @@ function generateGroundedGoldAnswer(rawQuery) {
   const g22 = 11995;      // 22K Jewellery per gram (₹11,995)
   const g18 = 9815;      // 18K Diamond Jewellery per gram (₹9,815)
   const g14 = 7734;       // 14K Gold per gram (₹7,734)
-  const pt950 = 5380;    // PT950 Platinum per gram (₹5,380)
-  const sil = 166.06;     // Silver 999 per gram (₹166.06)
-  const sil925 = 153.61;  // Silver 925 per gram (₹153.61)
-  const gsr = 78.8;       // Gold-to-Silver Ratio
+  const pt950 = 5595;    // PT950 Platinum per gram (₹5,595)
+  const sil = 166.44;     // Silver 999 per gram (₹166.44)
+  const sil925 = 153.96;  // Silver 925 per gram (₹153.96)
+  const gsr = 78.7;       // Gold-to-Silver Ratio
 
   const citiesMap = {
-    'bengaluru': { kn: 'ಬೆಂಗಳೂರು', g24: 13091, g22: 11995, g18: 9815, sil: 166.06, hub: 'ನಗರತ್‌ಪೇಟೆ & ಚಿಕ್ಕಪೇಟೆ (Jos Alukkas Showrooms)' },
-    'bangalore': { kn: 'ಬೆಂಗಳೂರು', g24: 13091, g22: 11995, g18: 9815, sil: 166.06, hub: 'ನಗರತ್‌ಪೇಟೆ & ಚಿಕ್ಕಪೇಟೆ (Jos Alukkas Showrooms)' },
-    'mysuru': { kn: 'ಮೈಸೂರು', g24: 13093, g22: 11997, g18: 9817, sil: 166.06, hub: 'ಅಶೋಕ ರಸ್ತೆ (Jos Alukkas Mysuru)' },
-    'mysore': { kn: 'ಮೈಸೂರು', g24: 13093, g22: 11997, g18: 9817, sil: 166.06, hub: 'ಅಶೋಕ ರಸ್ತೆ (Jos Alukkas Mysuru)' },
-    'mangaluru': { kn: 'ಮಂಗಳೂರು', g24: 13091, g22: 11995, g18: 9815, sil: 166.06, hub: 'ಕಾರ್ ಸ್ಟ್ರೀಟ್ & ಹಂಪನಕಟ್ಟೆ (Jos Alukkas Mangaluru)' },
-    'mangalore': { kn: 'ಮಂಗಳೂರು', g24: 13091, g22: 11995, g18: 9815, sil: 166.06, hub: 'ಕಾರ್ ಸ್ಟ್ರೀಟ್ & ಹಂಪನಕಟ್ಟೆ (Jos Alukkas Mangaluru)' },
-    'hubballi': { kn: 'ಹುಬ್ಬಳ್ಳಿ-ಧಾರವಾಡ', g24: 13096, g22: 12000, g18: 9820, sil: 166.06, hub: 'ಕೊಪ್ಪಿಕರ್ ರಸ್ತೆ (Jos Alukkas Hubballi)' },
-    'hubli': { kn: 'ಹುಬ್ಬಳ್ಳಿ-ಧಾರವಾಡ', g24: 13096, g22: 12000, g18: 9820, sil: 166.06, hub: 'ಕೊಪ್ಪಿಕರ್ ರಸ್ತೆ (Jos Alukkas Hubballi)' },
-    'dharwad': { kn: 'ಹುಬ್ಬಳ್ಳಿ-ಧಾರವಾಡ', g24: 13096, g22: 12000, g18: 9820, sil: 166.06, hub: 'ಕೊಪ್ಪಿಕರ್ ರಸ್ತೆ (Jos Alukkas Hubballi)' },
-    'belagavi': { kn: 'ಬೆಳಗಾವಿ', g24: 13094, g22: 11998, g18: 9818, sil: 166.06, hub: 'ಸರಾಫ್ ಗಲ್ಲಿ & ಖಡೇಬಜಾರ್ (Jos Alukkas Belagavi)' },
-    'belgaum': { kn: 'ಬೆಳಗಾವಿ', g24: 13094, g22: 11998, g18: 9818, sil: 166.06, hub: 'ಸರಾಫ್ ಗಲ್ಲಿ & ಖಡೇಬಜಾರ್ (Jos Alukkas Belagavi)' },
-    'kalaburagi': { kn: 'ಕಲಬುರಗಿ', g24: 13098, g22: 12002, g18: 9822, sil: 166.06, hub: 'ಸೂಪರ್ ಮಾರ್ಕೆಟ್ (Jos Alukkas Kalaburagi)' },
-    'gulbarga': { kn: 'ಕಲಬುರಗಿ', g24: 13098, g22: 12002, g18: 9822, sil: 166.06, hub: 'ಸೂಪರ್ ಮಾರ್ಕೆಟ್ (Jos Alukkas Kalaburagi)' },
-    'davanagere': { kn: 'ದಾವಣಗೆರೆ', g24: 13093, g22: 11997, g18: 9817, sil: 166.06, hub: 'ಮಂಡಿಪೇಟೆ (Jos Alukkas Davanagere)' },
-    'shivamogga': { kn: 'ಶಿವಮೊಗ್ಗ', g24: 13092, g22: 11996, g18: 9816, sil: 166.06, hub: 'ಗಾಂಧಿ ಬಜಾರ್ (Jos Alukkas Shivamogga)' },
-    'shimoga': { kn: 'ಶಿವಮೊಗ್ಗ', g24: 13092, g22: 11996, g18: 9816, sil: 166.06, hub: 'ಗಾಂಧಿ ಬಜಾರ್ (Jos Alukkas Shivamogga)' },
-    'tumakuru': { kn: 'ತುಮಕೂರು', g24: 13092, g22: 11996, g18: 9816, sil: 166.06, hub: 'ಎಂ.ಜಿ. ರಸ್ತೆ (Tumakuru)' },
-    'tumkur': { kn: 'ತುಮಕೂರು', g24: 13092, g22: 11996, g18: 9816, sil: 166.06, hub: 'ಎಂ.ಜಿ. ರಸ್ತೆ (Tumakuru)' },
-    'hassan': { kn: 'ಹಾಸನ', g24: 13093, g22: 11997, g18: 9817, sil: 166.06, hub: 'ಬಿ.ಎಂ. ರಸ್ತೆ (Jos Alukkas Hassan)' },
-    'udupi': { kn: 'ಉಡುಪಿ', g24: 13091, g22: 11995, g18: 9815, sil: 166.06, hub: 'ರಥಬೀದಿ & ಕೆ.ಎಂ. ಮಾರ್ಗ (Jos Alukkas Udupi)' },
-    'ballari': { kn: 'ಬಳ್ಳಾರಿ', g24: 13100, g22: 12003, g18: 9823, sil: 166.06, hub: 'ಬ್ರೂಸ್‌ಪೇಟೆ (Jos Alukkas Ballari)' },
-    'bellary': { kn: 'ಬಳ್ಳಾರಿ', g24: 13100, g22: 12003, g18: 9823, sil: 166.06, hub: 'ಬ್ರೂಸ್‌ಪೇಟೆ (Jos Alukkas Ballari)' },
-    'vijayapura': { kn: 'ವಿಜಯಪುರ', g24: 13096, g22: 12000, g18: 9820, sil: 166.06, hub: 'ಸಿದ್ಧೇಶ್ವರ ರಸ್ತೆ (Jos Alukkas Vijayapura)' },
-    'bijapur': { kn: 'ವಿಜಯಪುರ', g24: 13096, g22: 12000, g18: 9820, sil: 166.06, hub: 'ಸಿದ್ಧೇಶ್ವರ ರಸ್ತೆ (Jos Alukkas Vijayapura)' },
-    'bidar': { kn: 'ಬೀದರ್', g24: 13103, g22: 12005, g18: 9825, sil: 166.06, hub: 'ಚೌಬಾರಾ ರಸ್ತೆ (Bidar)' },
-    'raichur': { kn: 'ರಾಯಚೂರು', g24: 13098, g22: 12002, g18: 9822, sil: 166.06, hub: 'ತೆಂಗಿನಕಾಯಿ ಬಜಾರ್ (Raichur)' }
+    'bengaluru': { kn: 'ಬೆಂಗಳೂರು', g24: 13091, g22: 11995, g18: 9815, sil: 166.44, hub: 'ನಗರತ್‌ಪೇಟೆ & ಚಿಕ್ಕಪೇಟೆ (Jos Alukkas Showrooms)' },
+    'bangalore': { kn: 'ಬೆಂಗಳೂರು', g24: 13091, g22: 11995, g18: 9815, sil: 166.44, hub: 'ನಗರತ್‌ಪೇಟೆ & ಚಿಕ್ಕಪೇಟೆ (Jos Alukkas Showrooms)' },
+    'mysuru': { kn: 'ಮೈಸೂರು', g24: 13093, g22: 11997, g18: 9817, sil: 166.44, hub: 'ಅಶೋಕ ರಸ್ತೆ (Jos Alukkas Mysuru)' },
+    'mysore': { kn: 'ಮೈಸೂರು', g24: 13093, g22: 11997, g18: 9817, sil: 166.44, hub: 'ಅಶೋಕ ರಸ್ತೆ (Jos Alukkas Mysuru)' },
+    'mangaluru': { kn: 'ಮಂಗಳೂರು', g24: 13091, g22: 11995, g18: 9815, sil: 166.44, hub: 'ಕಾರ್ ಸ್ಟ್ರೀಟ್ & ಹಂಪನಕಟ್ಟೆ (Jos Alukkas Mangaluru)' },
+    'mangalore': { kn: 'ಮಂಗಳೂರು', g24: 13091, g22: 11995, g18: 9815, sil: 166.44, hub: 'ಕಾರ್ ಸ್ಟ್ರೀಟ್ & ಹಂಪನಕಟ್ಟೆ (Jos Alukkas Mangaluru)' },
+    'hubballi': { kn: 'ಹುಬ್ಬಳ್ಳಿ-ಧಾರವಾಡ', g24: 13096, g22: 12000, g18: 9820, sil: 166.44, hub: 'ಕೊಪ್ಪಿಕರ್ ರಸ್ತೆ (Jos Alukkas Hubballi)' },
+    'hubli': { kn: 'ಹುಬ್ಬಳ್ಳಿ-ಧಾರವಾಡ', g24: 13096, g22: 12000, g18: 9820, sil: 166.44, hub: 'ಕೊಪ್ಪಿಕರ್ ರಸ್ತೆ (Jos Alukkas Hubballi)' },
+    'dharwad': { kn: 'ಹುಬ್ಬಳ್ಳಿ-ಧಾರವಾಡ', g24: 13096, g22: 12000, g18: 9820, sil: 166.44, hub: 'ಕೊಪ್ಪಿಕರ್ ರಸ್ತೆ (Jos Alukkas Hubballi)' },
+    'belagavi': { kn: 'ಬೆಳಗಾವಿ', g24: 13094, g22: 11998, g18: 9818, sil: 166.44, hub: 'ಸರಾಫ್ ಗಲ್ಲಿ & ಖಡೇಬಜಾರ್ (Jos Alukkas Belagavi)' },
+    'belgaum': { kn: 'ಬೆಳಗಾವಿ', g24: 13094, g22: 11998, g18: 9818, sil: 166.44, hub: 'ಸರಾಫ್ ಗಲ್ಲಿ & ಖಡೇಬಜಾರ್ (Jos Alukkas Belagavi)' },
+    'kalaburagi': { kn: 'ಕಲಬುರಗಿ', g24: 13098, g22: 12002, g18: 9822, sil: 166.44, hub: 'ಸೂಪರ್ ಮಾರ್ಕೆಟ್ (Jos Alukkas Kalaburagi)' },
+    'gulbarga': { kn: 'ಕಲಬುರಗಿ', g24: 13098, g22: 12002, g18: 9822, sil: 166.44, hub: 'ಸೂಪರ್ ಮಾರ್ಕೆಟ್ (Jos Alukkas Kalaburagi)' },
+    'davanagere': { kn: 'ದಾವಣಗೆರೆ', g24: 13093, g22: 11997, g18: 9817, sil: 166.44, hub: 'ಮಂಡಿಪೇಟೆ (Jos Alukkas Davanagere)' },
+    'shivamogga': { kn: 'ಶಿವಮೊಗ್ಗ', g24: 13092, g22: 11996, g18: 9816, sil: 166.44, hub: 'ಗಾಂಧಿ ಬಜಾರ್ (Jos Alukkas Shivamogga)' },
+    'shimoga': { kn: 'ಶಿವಮೊಗ್ಗ', g24: 13092, g22: 11996, g18: 9816, sil: 166.44, hub: 'ಗಾಂಧಿ ಬಜಾರ್ (Jos Alukkas Shivamogga)' },
+    'tumakuru': { kn: 'ತುಮಕೂರು', g24: 13092, g22: 11996, g18: 9816, sil: 166.44, hub: 'ಎಂ.ಜಿ. ರಸ್ತೆ (Tumakuru)' },
+    'tumkur': { kn: 'ತುಮಕೂರು', g24: 13092, g22: 11996, g18: 9816, sil: 166.44, hub: 'ಎಂ.ಜಿ. ರಸ್ತೆ (Tumakuru)' },
+    'hassan': { kn: 'ಹಾಸನ', g24: 13093, g22: 11997, g18: 9817, sil: 166.44, hub: 'ಬಿ.ಎಂ. ರಸ್ತೆ (Jos Alukkas Hassan)' },
+    'udupi': { kn: 'ಉಡುಪಿ', g24: 13091, g22: 11995, g18: 9815, sil: 166.44, hub: 'ರಥಬೀದಿ & ಕೆ.ಎಂ. ಮಾರ್ಗ (Jos Alukkas Udupi)' },
+    'ballari': { kn: 'ಬಳ್ಳಾರಿ', g24: 13100, g22: 12003, g18: 9823, sil: 166.44, hub: 'ಬ್ರೂಸ್‌ಪೇಟೆ (Jos Alukkas Ballari)' },
+    'bellary': { kn: 'ಬಳ್ಳಾರಿ', g24: 13100, g22: 12003, g18: 9823, sil: 166.44, hub: 'ಬ್ರೂಸ್‌ಪೇಟೆ (Jos Alukkas Ballari)' },
+    'vijayapura': { kn: 'ವಿಜಯಪುರ', g24: 13096, g22: 12000, g18: 9820, sil: 166.44, hub: 'ಸಿದ್ಧೇಶ್ವರ ರಸ್ತೆ (Jos Alukkas Vijayapura)' },
+    'bijapur': { kn: 'ವಿಜಯಪುರ', g24: 13096, g22: 12000, g18: 9820, sil: 166.44, hub: 'ಸಿದ್ಧೇಶ್ವರ ರಸ್ತೆ (Jos Alukkas Vijayapura)' },
+    'bidar': { kn: 'ಬೀದರ್', g24: 13103, g22: 12005, g18: 9825, sil: 166.44, hub: 'ಚೌಬಾರಾ ರಸ್ತೆ (Bidar)' },
+    'raichur': { kn: 'ರಾಯಚೂರು', g24: 13098, g22: 12002, g18: 9822, sil: 166.44, hub: 'ತೆಂಗಿನಕಾಯಿ ಬಜಾರ್ (Raichur)' }
   };
 
   // 1. WEDDING JEWELLERY TIMING
@@ -68,7 +68,7 @@ function generateGroundedGoldAnswer(rawQuery) {
 
 * **1. ಜೋಸ್ ಆಲುಕ್ಕಾಸ್ ಇಂದಿನ ದರಗಳು:**
   * 24K ಚಿನ್ನ: **₹13,091/ಗ್ರಾಂ** | 22K ಚಿನ್ನ: **₹11,995/ಗ್ರಾಂ**
-  * ಶುದ್ಧ ಬೆಳ್ಳಿ: **₹166.06/ಗ್ರಾಂ** (₹166,060/ಕೆಜಿ) | ಬೆಳ್ಳಿ 925: **₹153.61/ಗ್ರಾಂ**
+  * ಶುದ್ಧ ಬೆಳ್ಳಿ: **₹166.44/ಗ್ರಾಂ** (₹166,440/ಕೆಜಿ) | ಬೆಳ್ಳಿ 925: **₹153.96/ಗ್ರಾಂ**
 
 * **2. ಹೂಡಿಕೆ ಸಲಹೆ:**
   * ದೀರ್ಘಾವಧಿಗೆ ನಿಮ್ಮ ಹೂಡಿಕೆಯ 70% ಚಿನ್ನದಲ್ಲಿ ಮತ್ತು 30% ಶುದ್ಧ ಬೆಳ್ಳಿಯಲ್ಲಿ ಹಂಚಿಕೆ ಮಾಡುವುದು ಅತ್ಯುತ್ತಮ.`,
@@ -98,7 +98,7 @@ function generateGroundedGoldAnswer(rawQuery) {
 
 ---
 🏛️ **ಶೋರೂಂ & ಮಾರುಕಟ್ಟೆ ಕೇಂದ್ರ:** ${matchedCity.hub}
-💡 **ಮಾಹಿತಿ:** ಅಧಿಕೃತ ಜೋಸ್ ಆಲುಕ್ಕಾಸ್ ಕರ್ನಾಟಕ ದರ (Updated on: 2026-12-07T09:24:46 (Jos Alukkas Official)).`,
+💡 **ಮಾಹಿತಿ:** ಅಧಿಕೃತ ಜೋಸ್ ಆಲುಕ್ಕಾಸ್ ಕರ್ನಾಟಕ ದರ (Updated on: 2026-12-07T10:17:34 (Jos Alukkas Official)).`,
       cards: [
         { title: `📍 ${matchedCity.kn} ಜೋಸ್ ಆಲುಕ್ಕಾಸ್ ದರ`, url: "/gold-rate.html", icon: "📍" },
         { title: "🧮 ಆಭರಣ ಬೆಲೆ ಕ್ಯಾಲ್ಕುಲೇಟರ್", url: "/gold-rate.html", icon: "🧮" }
@@ -115,16 +115,16 @@ function generateGroundedGoldAnswer(rawQuery) {
 
 | ನಗರ (City) | 24K ಚಿನ್ನ (1g) | 22K ಆಭರಣ (1g) | 1 ಪವನ್ (8g) | ಬೆಳ್ಳಿ (1g) | 1 ಕೆಜಿ ಬೆಳ್ಳಿ |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **ಬೆಂಗಳೂರು (Bengaluru)** | **₹13,091** | **₹11,995** | **₹95,960** | **₹166.06** | **₹166,060** |
-| **ಮೈಸೂರು (Mysuru)** | ₹13,093 | ₹11,997 | ₹95,976 | ₹166.06 | ₹166,060 |
-| **ಮಂಗಳೂರು (Mangaluru)** | ₹13,091 | ₹11,995 | ₹95,960 | ₹166.06 | ₹166,060 |
-| **ಹುಬ್ಬಳ್ಳಿ-ಧಾರವಾಡ (Hubballi)** | ₹13,096 | ₹12,000 | ₹96,000 | ₹166.06 | ₹166,060 |
-| **ಬೆಳಗಾವಿ (Belagavi)** | ₹13,094 | ₹11,998 | ₹95,984 | ₹166.06 | ₹166,060 |
-| **ಕಲಬುರಗಿ (Kalaburagi)** | ₹13,098 | ₹12,002 | ₹96,016 | ₹166.06 | ₹166,060 |
-| **ಉಡುಪಿ (Udupi)** | ₹13,091 | ₹11,995 | ₹95,960 | ₹166.06 | ₹166,060 |
-| **ದಾವಣಗೆರೆ (Davanagere)** | ₹13,093 | ₹11,997 | ₹95,976 | ₹166.06 | ₹166,060 |
-| **ಶಿವಮೊಗ್ಗ (Shivamogga)** | ₹13,092 | ₹11,996 | ₹95,968 | ₹166.06 | ₹166,060 |
-| **ಬಳ್ಳಾರಿ (Ballari)** | ₹13,100 | ₹12,003 | ₹96,024 | ₹166.06 | ₹166,060 |
+| **ಬೆಂಗಳೂರು (Bengaluru)** | **₹13,091** | **₹11,995** | **₹95,960** | **₹166.44** | **₹166,440** |
+| **ಮೈಸೂರು (Mysuru)** | ₹13,093 | ₹11,997 | ₹95,976 | ₹166.44 | ₹166,440 |
+| **ಮಂಗಳೂರು (Mangaluru)** | ₹13,091 | ₹11,995 | ₹95,960 | ₹166.44 | ₹166,440 |
+| **ಹುಬ್ಬಳ್ಳಿ-ಧಾರವಾಡ (Hubballi)** | ₹13,096 | ₹12,000 | ₹96,000 | ₹166.44 | ₹166,440 |
+| **ಬೆಳಗಾವಿ (Belagavi)** | ₹13,094 | ₹11,998 | ₹95,984 | ₹166.44 | ₹166,440 |
+| **ಕಲಬುರಗಿ (Kalaburagi)** | ₹13,098 | ₹12,002 | ₹96,016 | ₹166.44 | ₹166,440 |
+| **ಉಡುಪಿ (Udupi)** | ₹13,091 | ₹11,995 | ₹95,960 | ₹166.44 | ₹166,440 |
+| **ದಾವಣಗೆರೆ (Davanagere)** | ₹13,093 | ₹11,997 | ₹95,976 | ₹166.44 | ₹166,440 |
+| **ಶಿವಮೊಗ್ಗ (Shivamogga)** | ₹13,092 | ₹11,996 | ₹95,968 | ₹166.44 | ₹166,440 |
+| **ಬಳ್ಳಾರಿ (Ballari)** | ₹13,100 | ₹12,003 | ₹96,024 | ₹166.44 | ₹166,440 |
 
 *(ಮೂಲ: ಜೋಸ್ ಆಲುಕ್ಕಾಸ್ ಕರ್ನಾಟಕ ಅಧಿಕೃತ ದರಗಳು).*`,
       cards: [{ title: "🏙️ 15 ನಗರಗಳ ಪೂರ್ಣ ಕೋಷ್ಟಕ", url: "/gold-rate.html", icon: "🏙️" }],
@@ -139,17 +139,17 @@ function generateGroundedGoldAnswer(rawQuery) {
       answer: `### 🥈 ಇಂದು ಕರ್ನಾಟಕದಲ್ಲಿ ಅಧಿಕೃತ ಬೆಳ್ಳಿ ದರ (Jos Alukkas Live Silver Rates)
 
 * **ಶುದ್ಧ ಬೆಳ್ಳಿ (Silver 999):**
-  * **1 ಗ್ರಾಂ:** **₹166.06**
-  * **10 ಗ್ರಾಂ:** **₹1,660.60**
-  * **100 ಗ್ರಾಂ:** **₹16,606.00**
-  * **1 ಕಿಲೋಗ್ರಾಂ (1 Kg):** **₹166,060.00**
+  * **1 ಗ್ರಾಂ:** **₹166.44**
+  * **10 ಗ್ರಾಂ:** **₹1,664.40**
+  * **100 ಗ್ರಾಂ:** **₹16,644.00**
+  * **1 ಕಿಲೋಗ್ರಾಂ (1 Kg):** **₹166,440.00**
 
 * **ಆಭರಣ ಬೆಳ್ಳಿ (Silver 925):**
-  * **1 ಗ್ರಾಂ:** **₹153.61**
-  * **1 ಕಿಲೋಗ್ರಾಂ:** **₹153,610.00**
+  * **1 ಗ್ರಾಂ:** **₹153.96**
+  * **1 ಕಿಲೋಗ್ರಾಂ:** **₹153,960.00**
 
 ---
-💡 ಮೂಲ: ಜೋಸ್ ಆಲುಕ್ಕಾಸ್ ಕರ್ನಾಟಕ ಅಧಿಕೃತ ಬೆಲೆ (Updated on: 2026-12-07T09:24:46 (Jos Alukkas Official)).`,
+💡 ಮೂಲ: ಜೋಸ್ ಆಲುಕ್ಕಾಸ್ ಕರ್ನಾಟಕ ಅಧಿಕೃತ ಬೆಲೆ (Updated on: 2026-12-07T10:17:34 (Jos Alukkas Official)).`,
       cards: [{ title: "🪙 ಲೈವ್ ಬೆಳ್ಳಿ ದರ ಚಾರ್ಟ್", url: "/gold-rate.html", icon: "🪙" }],
       sources: [{ name: "Jos Alukkas Karnataka", url: "https://www.josalukkasonline.com/gold-rate-today/karnataka" }],
       provider: "Jos Alukkas Live Karnataka Telemetry"
@@ -231,11 +231,11 @@ function generateGroundedGoldAnswer(rawQuery) {
   * **10 ಗ್ರಾಂ:** **₹98,150**
 
 * **14 ಕ್ಯಾರಟ್ ಚಿನ್ನ (14K Gold):** **₹7,734 / ಗ್ರಾಂ**
-* **ಪ್ಲಾಟಿನಂ (PT950 Platinum):** **₹5,380 / ಗ್ರಾಂ**
-* **ಶುದ್ಧ ಬೆಳ್ಳಿ (Silver 999):** **₹166.06 / ಗ್ರಾಂ** (₹166,060 / 1 ಕೆಜಿ)
+* **ಪ್ಲಾಟಿನಂ (PT950 Platinum):** **₹5,595 / ಗ್ರಾಂ**
+* **ಶುದ್ಧ ಬೆಳ್ಳಿ (Silver 999):** **₹166.44 / ಗ್ರಾಂ** (₹166,440 / 1 ಕೆಜಿ)
 
 ---
-🕒 **ಅಧಿಕೃತ ಮೂಲ:** ಜೋಸ್ ಆಲುಕ್ಕಾಸ್ ಕರ್ನಾಟಕ (Updated on: 2026-12-07T09:24:46 (Jos Alukkas Official))
+🕒 **ಅಧಿಕೃತ ಮೂಲ:** ಜೋಸ್ ಆಲುಕ್ಕಾಸ್ ಕರ್ನಾಟಕ (Updated on: 2026-12-07T10:17:34 (Jos Alukkas Official))
 💡 **ಬಿಲ್ ಸೂತ್ರ:** ಆಭರಣ ಮೊತ್ತ = (ತೂಕ × ₹11,995) + ಮೇಕಿಂಗ್ ಶುಲ್ಕ + 3% GST + ₹45 BIS ಹಾಲ್‌ಮಾರ್ಕ್ ಶುಲ್ಕ.`,
       cards: [
         { title: "🥇 ಲೈವ್ ಜೋಸ್ ಆಲುಕ್ಕಾಸ್ ದರ ಪೋರ್ಟಲ್", url: "/gold-rate.html", icon: "🥇" },
@@ -249,6 +249,9 @@ function generateGroundedGoldAnswer(rawQuery) {
 
   return null;
 }
+
+
+
 
 
 
