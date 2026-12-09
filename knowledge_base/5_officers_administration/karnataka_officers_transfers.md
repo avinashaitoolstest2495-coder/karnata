@@ -39,7 +39,7 @@
 
 ### dakshina_kannada ಜಿಲ್ಲೆ:
 * **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ಶ್ರೀ ದರ್ಶನ್ ಹೆಚ್ ವಿ
-* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಶ್ರೀ ಸಿ.ಹೆಚ್. ಸುಧೀರ್ ಕುಮಾರ್ ರೆಡ್ಡಿ
+* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಶ್ರೀ ಎನ್. ಶಶಿ ಕುಮಾರ್
 * **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಶ್ರೀ ನರ್ವದೆ ವಿನಾಯಕ್‌ ಕಾರ್ಭಾರೀ
 
 ### kalaburagi ಜಿಲ್ಲೆ:
@@ -159,6 +159,7 @@
 
 ## 🔄 ಇತ್ತೀಚಿನ ಪ್ರಮುಖ ವರ್ಗಾವಣೆ ಆದೇಶಗಳು (Recent Transfer Orders):
 
+* **05-12-2026:** Sri. Anjum Parwez, IAS., (KN: 1994), concurrent charge of the post of Commissioner & Ex-officio Additional Chief Secretary  o Government, Rehabilitation & Resettlement, Bengaluru (ಆದೇಶ: e-DPAR 446 SAS 2026) — Sri. Anjum Parwez, IAS., (KN: 1994), concurrent charge of the post of Commissioner & Ex-officio Additional Chief Secretary  o Government, Rehabilitation & Resettlement, Bengaluru
 * **30-11-2026:** Sri. Mukul Jain, IAS (KN:2022), concurrent charge of the post of Deputy Commissioner, Gadag District (ಆದೇಶ: e-DPAR 448 SAS 2026) — Sri. Mukul Jain, IAS (KN:2022), concurrent charge of the post of Deputy Commissioner, Gadag District
 * **30-11-2026:** P Pramod, KAS (KN:2020), Special Assistant Commissioner, Land Tribunal, Udupi is transferred with immediate effect and posted until further orders as Project Director, IPGRS, Prajaseva Department.. (ಆದೇಶ: DPAR 166 SKT 2026) — P Pramod, KAS (KN:2020), Special Assistant Commissioner, Land Tribunal, Udupi is transferred with immediate effect and posted until further orders as Project Director, IPGRS, Prajaseva Department..
 * **26-11-2026:** Sri. Anjum Parwez, IAS (KN:1994), Additional Chief Secretary to Government, Revenue Department, Bengaluru (ಆದೇಶ: e-DPAR 446 SAS 2026) — Sri. Anjum Parwez, IAS (KN:1994), Additional Chief Secretary to Government, Revenue Department, Bengaluru
@@ -331,4 +332,3 @@ Shalam Hussain, KAS is transferred to Special Land Acquisition officer, (SLAO), 
 Shri. Mohammed Shakil, KAS (KN:2022), Assistant Commissionrer, Bidar Sub Division is transferred with immediate effect and posted until further orders as Registrar Gulberga University Kalaburagi .
  Shri. Vijaykumar H B, KAS (KN:2022), Assistant Commissioner, Savanuru Sub-Division, Savanuru, Haveri District is transferred with immediate effect and posted until further orders as Assistant Commissioner (Election), Greater Bengaluru Authority (GBA), Bengaluru relieving Shri. Shobitha R, KAS from additional charge.
 * **19-09-2026:** Sri. Basavaraju A.B., IAS (KN: 2017), Managing Director, Karnataka Handloom Development Corporation, Hubballi (ಆದೇಶ: DPAR 321 SAS 2026) — Sri. Basavaraju A.B., IAS (KN: 2017), Managing Director, Karnataka Handloom Development Corporation, Hubballi
-* **19-09-2026:** Surekha, KAS (KN:2017), Additional Deputy Commissioner and Additional District Magistrate (ADC), Bidar District, Bidar is placed in additional charge with immediate effect and until further orders as Special Land Acquisiton Officer, Karanja Project, Bidar relieving Shri. Prakash Kudari, KAS from additional charge. (ಆದೇಶ: DPAR 65 SKT 2026) — Surekha, KAS (KN:2017), Additional Deputy Commissioner and Additional District Magistrate (ADC), Bidar District, Bidar is placed in additional charge with immediate effect and until further orders as Special Land Acquisiton Officer, Karanja Project, Bidar relieving Shri. Prakash Kudari, KAS from additional charge.

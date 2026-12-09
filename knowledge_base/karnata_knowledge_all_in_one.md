@@ -1,5 +1,5 @@
 # 🌟 SAMAGRA KARNATA & INDIA KNOWLEDGE BASE (ಸಮಗ್ರ ಕರ್ನಾಟಕ & ಭಾರತ ಜ್ಞಾನಕೋಶ)
-> **Generated:** 2026-12-08 10:53:16 IST  
+> **Generated:** 2026-12-09 09:21:21 IST  
 > **Source:** Karnata.in Official AI Knowledge Engine  
 > **Modules Included:** 7 Modules | 31 Districts | 240+ Taluks | 13 Dams | 1901-2026 Gold | 8 Jnanpith | 5 Guarantees  
 
@@ -1715,10 +1715,10 @@
 
 # 💰 ಕರ್ನಾಟಕ ಚಿನ್ನ ಹಾಗೂ ಬೆಳ್ಳಿ ಲೈವ್ ದರ & 125 ವರ್ಷಗಳ ಇತಿಹಾಸ (Gold & Silver Analytics)
 
-* **ಅಧಿಕೃತ ದಿನಾಂಕ:** 2026-12-08
+* **ಅಧಿಕೃತ ದಿನಾಂಕ:** 2026-12-09
 * **24K ಶುದ್ಧ ಚಿನ್ನ:** ₹13107 / 1 ಗ್ರಾಂ (₹131,070 / 10 ಗ್ರಾಂ)
 * **22K ಆಭರಣ ಚಿನ್ನ:** ₹12010 / 1 ಗ್ರಾಂ (₹96,080 / 8 ಗ್ರಾಂ 1 ಪವನ್)
-* **ಬೆಳ್ಳಿ (Silver 999):** ₹166.29 / 1 ಗ್ರಾಂ (₹166,290 / 1 ಕೆಜಿ)
+* **ಬೆಳ್ಳಿ (Silver 999):** ₹164.82 / 1 ಗ್ರಾಂ (₹164,820 / 1 ಕೆಜಿ)
 
 ---
 
@@ -1787,7 +1787,7 @@
 
 ### dakshina_kannada ಜಿಲ್ಲೆ:
 * **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ಶ್ರೀ ದರ್ಶನ್ ಹೆಚ್ ವಿ
-* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಶ್ರೀ ಸಿ.ಹೆಚ್. ಸುಧೀರ್ ಕುಮಾರ್ ರೆಡ್ಡಿ
+* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಶ್ರೀ ಎನ್. ಶಶಿ ಕುಮಾರ್
 * **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಶ್ರೀ ನರ್ವದೆ ವಿನಾಯಕ್‌ ಕಾರ್ಭಾರೀ
 
 ### kalaburagi ಜಿಲ್ಲೆ:
@@ -1907,6 +1907,7 @@
 
 ## 🔄 ಇತ್ತೀಚಿನ ಪ್ರಮುಖ ವರ್ಗಾವಣೆ ಆದೇಶಗಳು (Recent Transfer Orders):
 
+* **05-12-2026:** Sri. Anjum Parwez, IAS., (KN: 1994), concurrent charge of the post of Commissioner & Ex-officio Additional Chief Secretary  o Government, Rehabilitation & Resettlement, Bengaluru (ಆದೇಶ: e-DPAR 446 SAS 2026) — Sri. Anjum Parwez, IAS., (KN: 1994), concurrent charge of the post of Commissioner & Ex-officio Additional Chief Secretary  o Government, Rehabilitation & Resettlement, Bengaluru
 * **30-11-2026:** Sri. Mukul Jain, IAS (KN:2022), concurrent charge of the post of Deputy Commissioner, Gadag District (ಆದೇಶ: e-DPAR 448 SAS 2026) — Sri. Mukul Jain, IAS (KN:2022), concurrent charge of the post of Deputy Commissioner, Gadag District
 * **30-11-2026:** P Pramod, KAS (KN:2020), Special Assistant Commissioner, Land Tribunal, Udupi is transferred with immediate effect and posted until further orders as Project Director, IPGRS, Prajaseva Department.. (ಆದೇಶ: DPAR 166 SKT 2026) — P Pramod, KAS (KN:2020), Special Assistant Commissioner, Land Tribunal, Udupi is transferred with immediate effect and posted until further orders as Project Director, IPGRS, Prajaseva Department..
 * **26-11-2026:** Sri. Anjum Parwez, IAS (KN:1994), Additional Chief Secretary to Government, Revenue Department, Bengaluru (ಆದೇಶ: e-DPAR 446 SAS 2026) — Sri. Anjum Parwez, IAS (KN:1994), Additional Chief Secretary to Government, Revenue Department, Bengaluru
@@ -2202,6 +2203,5 @@ Shri. Mohammed Shakil, KAS (KN:2022), Assistant Commissionrer, Bidar Sub Divisio
 
  Shri. Vijaykumar H B, KAS (KN:2022), Assistant Commissioner, Savanuru Sub-Division, Savanuru, Haveri District is transferred with immediate effect and posted until further orders as Assistant Commissioner (Election), Greater Bengaluru Authority (GBA), Bengaluru relieving Shri. Shobitha R, KAS from additional charge.
 * **19-09-2026:** Sri. Basavaraju A.B., IAS (KN: 2017), Managing Director, Karnataka Handloom Development Corporation, Hubballi (ಆದೇಶ: DPAR 321 SAS 2026) — Sri. Basavaraju A.B., IAS (KN: 2017), Managing Director, Karnataka Handloom Development Corporation, Hubballi
-* **19-09-2026:** Surekha, KAS (KN:2017), Additional Deputy Commissioner and Additional District Magistrate (ADC), Bidar District, Bidar is placed in additional charge with immediate effect and until further orders as Special Land Acquisiton Officer, Karanja Project, Bidar relieving Shri. Prakash Kudari, KAS from additional charge. (ಆದೇಶ: DPAR 65 SKT 2026) — Surekha, KAS (KN:2017), Additional Deputy Commissioner and Additional District Magistrate (ADC), Bidar District, Bidar is placed in additional charge with immediate effect and until further orders as Special Land Acquisiton Officer, Karanja Project, Bidar relieving Shri. Prakash Kudari, KAS from additional charge.
 
 ---
