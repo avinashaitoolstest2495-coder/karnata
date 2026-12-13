@@ -1,10 +1,20 @@
 {
   "date": "2026-12-13",
-  "updated_at": "2026-12-13T09:51:46+05:30",
+  "updated_at": "2026-12-13T10:21:45+05:30",
   "total": 7400,
   "districts_count": 31,
   "district_buckets": {
     "bengaluru-urban": [
+      {
+        "title": "ನಮ್ಮ ಮೆಟ್ರೋ ಕನಸಿಗೆ ಮತ್ತೊಂದು ಹೆಜ್ಜೆ: ಬ್ಲೂ ಲೈನ್‌ನಲ್ಲಿ ಡಿಆರ್‌ಡಿಒ ಉಪಕೇಂದ್ರ ಕಾರ್ಯಾರಂಭ",
+        "url": "https://hosadigantha.com/another-step-towards-the-namma-metro-dream-drdo-sub-station-becomes-operational-on-the-blue-line/",
+        "published": "Sun, 13 Dec 2026 04:32:36 +0000",
+        "summary": "ಹೊಸದಿಗಂತ ಡಿಜಿಟಲ್ ಡೆಸ್ಕ್: ಸಿಲಿಕಾನ್ ಸಿಟಿಯ ಸಂಚಾರ ದಟ್ಟಣೆಗೆ ಪರ್ಯಾಯವಾಗಲಿರುವ ನಮ್ಮ ಮೆಟ್ರೋ ಬ್ಲೂ ಲೈನ್ ಯೋಜನೆ ಇದೀಗ ಮತ್ತೊಂದು ಮಹತ್ವದ ಹಂತ ತಲುಪಿದೆ. ಬಹುನಿರೀಕ್ಷಿತ ಮೆಟ್ರೋ ಸಂಚಾರಕ್ಕೆ ಸಿದ್ಧತೆ ನಡೆಸುತ್ತಿರ",
+        "source": "ಹೊಸ ದಿಗಂತ",
+        "forced_district": null,
+        "district": "bengaluru-urban",
+        "districtKey": "bengaluru-urban"
+      },
       {
         "title": "ಕ್ರಿಸ್‌ಮಸ್‌ ಹಬ್ಬಕ್ಕೆ ರೈಲ್ವೆ ಪ್ರಯಾಣಿಕರಿಗೆ ಗುಡ್‌ನ್ಯೂಸ್; ಬೆಂಗಳೂರು-ಬೆಳಗಾವಿ, ಮಂಗಳೂರು-ವಾಸ್ಕೋ ನಡುವೆ ವಿಶೇಷ ರೈಲು ಸಂಚಾರ",
         "url": "https://tv9kannada.com/karnataka/bengaluru/christmas-special-trains-2026-bengaluru-belagavi-and-mangaluru-vasco-express-services-1272692.html",
@@ -1986,15 +1996,6 @@
         "summary": "",
         "source": "ವಿಜಯ ಕರ್ನಾಟಕ",
         "forced_district": "bengaluru-urban",
-        "district": "bengaluru-urban",
-        "districtKey": "bengaluru-urban"
-      },
-      {
-        "title": "ಸಿದ್ದರಾಮಯ್ಯ ರಾಜ್ಯದ ಶಾಶ್ವತ ಮುಖ್ಯಮಂತ್ರಿ: ಲಕ್ಷ್ಮಿ ಹೆಬ್ಬಾಳ್ಕರ್",
-        "url": "https://www.kannadaprabha.com/karnataka/2026/Dec/10/siddaramaiah-is-the-permanent-chief-minister-says-laxmi-hebbalkar",
-        "published": "2026-12-10T11:09:00+05:30",
-        "summary": "",
-        "source": "ಕನ್ನಡ ಪ್ರಭ",
         "district": "bengaluru-urban",
         "districtKey": "bengaluru-urban"
       }
@@ -16003,6 +16004,16 @@
     ],
     "shivamogga": [
       {
+        "title": "ಶಿವಮೊಗ್ಗದಲ್ಲಿ ಕಲಬೆರಿಕೆ ತುಪ್ಪ ತಯಾರಿ, ಅಡ್ಡೆ ಮೇಲೆ ಪೊಲೀಸ್‌ ದಾಳಿ, ಎಲ್ಲಿ? ಏನೇನು ಸಿಕ್ತು?",
+        "url": "https://shivamoggalive.com/crime-dairy/shivamogga-adulterated-ghee-raid/",
+        "published": "Sun, 13 Dec 2026 04:30:00 +0000",
+        "summary": "Police and Food Safety officials raided a house in Kallur Mandli, Shivamogga, seizing 15 kg of adulterated ghee, vanaspati, and butter-like substances. The post ಶಿವಮೊಗ್ಗದಲ್ಲಿ ಕಲಬೆರ",
+        "source": "ಶಿವಮೊಗ್ಗ ಲೈವ್",
+        "forced_district": "shivamogga",
+        "district": "shivamogga",
+        "districtKey": "shivamogga"
+      },
+      {
         "title": "ಟ್ರ್ಯಾಕ್ಟರ್​-ಬೈಕ್​ ನಡುವೆ ಅಪಘಾತ: ರಾಮಸಾಗರದಲ್ಲಿ ಮೂವರು ಯುವಕರು ದುರ್ಮರಣ",
         "url": "https://tv9kannada.com/karnataka/ballari/three-youths-killed-on-the-spot-in-horrific-tractor-bike-collision-near-ballaris-ramasagara-driver-flees-scene-1272687.html",
         "published": "Sun, 13 Dec 2026 09:34:17 +0530",
@@ -17990,19 +18001,19 @@
         "forced_district": "shivamogga",
         "district": "shivamogga",
         "districtKey": "shivamogga"
-      },
-      {
-        "title": "ಭದ್ರಾವತಿಯಲ್ಲಿ ಅಗ್ನಿ ಅವಘಡ, ಮೂರು ಅಂಗಡಿಗಳು ಸಂಪೂರ್ಣ ಸುಟ್ಟು ಭಸ್ಮ",
-        "url": "https://shivamoggalive.com/taluk-news/bhadravathi/shops-blaze-mishap/",
-        "published": "Mon, 07 Dec 2026 13:00:00 +0000",
-        "summary": "Three shops near Basaveshwara Circle in Bhadravathi were gutted in a late-night fire, causing an estimated Rs 6 lakh loss. Firefighters extinguished the blaze. The post ಭದ್ರಾವತಿಯಲ್",
-        "source": "ಶಿವಮೊಗ್ಗ ಲೈವ್",
-        "forced_district": "shivamogga",
-        "district": "shivamogga",
-        "districtKey": "shivamogga"
       }
     ],
     "mysuru": [
+      {
+        "title": "Grand Sita Ram Kalyanam Preparations in Ayodhya: ಅಯೋಧ್ಯೆಯಲ್ಲಿ ಸೀತಾ ರಾಮ ಕಲ್ಯಾಣ ಮಾಡಲು ತಯಾರಿ",
+        "url": "https://kannada.news18.com/videos/national-international/grand-sita-ram-kalyanam-preparations-in-ayodhya-svc-2542703.html?utm_source=District Widget&utm_medium=Desktop&utm_campaign=kannada",
+        "published": "2026-12-13T10:19:35+05:30",
+        "summary": "",
+        "source": "ನ್ಯೂಸ್18 ಕನ್ನಡ",
+        "forced_district": "mysuru",
+        "district": "mysuru",
+        "districtKey": "mysuru"
+      },
       {
         "title": "ಕನ್ನಡ ಶಾಲು ಧರಿಸಿ ನಿತ್ಯ ಕರ್ತವ್ಯ ಮಾಡುವ ಮೈಸೂರಿನ ಅಪರೂಪದ ನಿರ್ವಾಹಕ C. ಚೌಡಯ್ಯ",
         "url": "https://kannada.asianetnews.com/karnataka-districts/c-chowdaiah-a-unique-conductor-from-mysuru-who-performs-his-daily-duties-while-wearing-a-kannada-shawl-mrq/articleshow-rcngci8",
@@ -19988,16 +19999,6 @@
         "url": "https://www.prajavani.net/district/mysuru/hunsur-gurulinga-jangamadevara-matha-successor-ceremony-4453100",
         "published": "Thu, 10 Dec 2026 06:10:00 +0530",
         "summary": "ಹುಣಸೂರು: ಗುರುಲಿಂಗ ಜಂಗಮದೇವರ ಮಠದ ಉತ್ತರಾಧಿಕಾರಿ ಶಿಷ್ಯ ಸ್ವೀಕಾರ ಸಮಾರಂಭವನ್ನು ಮಠದ ಆವರಣದಲ್ಲಿ ಡಿ. 10ರಂದು ಬೆಳಗ್ಗೆ ಹಮ್ಮಿಕೊಳ್ಳಲಾಗಿದೆ .",
-        "source": "ಪ್ರಜಾವಾಣಿ",
-        "forced_district": null,
-        "district": "mysuru",
-        "districtKey": "mysuru"
-      },
-      {
-        "title": "ಮೈಸೂರು ಭಾಗದ ಜಿಲ್ಲೆಗಳಲ್ಲೂ ಪಿಡಿಒಗಳ ಸಾಮೂಹಿಕ ರಜೆ: ಡಿ.15ರವರೆಗೆ ಪ್ರತಿಭಟನೆ",
-        "url": "https://www.prajavani.net/district/mysuru/mysuru-region-panchayat-development-officers-mass-leave-protest-4452984",
-        "published": "Thu, 10 Dec 2026 06:10:00 +0530",
-        "summary": "ಮೈಸೂರು: ಮೈಸೂರು, ಚಾಮರಾಜನಗರ, ಕೊಡಗು, ಮಂಡ್ಯ ಹಾಗೂ ಹಾಸನ ಜಿಲ್ಲೆಗಳಲ್ಲೂ ಗ್ರಾಮ ಅಭಿವೃದ್ಧಿ ಅಧಿಕಾರಿಗಳು(ಪಿಡಿಒ) ಡಿಸೆಂಬರ್‌ 15ರವರೆಗೆ ಸಾಮೂಹಿಕ ರಜೆ ಹಾಕಿದ್ದಾರೆ. ಈ ಬಗ್ಗೆ ಆಯಾ ತಾಲ್ಲೂಕು ಇ.ಒಗಳಿಗೆ ಪತ್ರ ತಲುಪಿ",
         "source": "ಪ್ರಜಾವಾಣಿ",
         "forced_district": null,
         "district": "mysuru",
@@ -22007,6 +22008,56 @@
     ],
     "hassan": [
       {
+        "title": "ಸಕಲೇಶಪುರ ಶಾಸಕ ಸಿಮೆಂಟ್‌ ಮಂಜು ತೆರಳುತ್ತಿದ್ದ ಕಾರಿಗೆ ಅಡ್ಡ ಬಂದ ಒಂಟಿಸಲಗ!",
+        "url": "https://tv9kannada.com/videos/sakleshpur-mla-cement-manjus-car-confronts-solitary-elephant-on-hassan-road-1272702.html",
+        "published": "Sun, 13 Dec 2026 10:19:39 +0530",
+        "summary": "ಹಾಸನ ಜಿಲ್ಲೆಯ ಬಿಕ್ಕೋಡು ಬಳಿ, ಸಕಲೇಶಪುರ ಶಾಸಕ ಸಿಮೆಂಟ್‌ ಮಂಜು ಅವರ ಕಾರಿಗೆ ಮುಂಜಾನೆ ಸುಮಾರು 3:11ಕ್ಕೆ ಒಂಟಿ ಸಲಗ ಭೀಮ ಅಡ್ಡ ಬಂದಿದೆ. ಬೆಳಗಾವಿ ಅಧಿವೇಶನ ಮುಗಿಸಿ ಬರುತ್ತಿದ್ದ ವೇಳೆ ಈ ಘಟನೆ ನಡೆದಿದ್ದು, ಆನೆ ಸುಮ",
+        "source": "TV9 ಕನ್ನಡ",
+        "forced_district": null,
+        "district": "hassan",
+        "districtKey": "hassan"
+      },
+      {
+        "title": "Anand Guruji at Chikkajala Police Station | ಹಂತ ಹಂತವಾಗಿ 35, 40, 50 ಲಕ್ಷ ಹಣಕ್ಕೆ ಬೇಡಿಕೆ",
+        "url": "https://kannada.news18.com/videos/bengaluru-urban/anand-guruji-at-chikkajala-police-station-svc-2542700.html",
+        "published": "2026-12-13T10:16:59+05:30",
+        "summary": "",
+        "source": "ನ್ಯೂಸ್18 ಕನ್ನಡ",
+        "forced_district": null,
+        "district": "hassan",
+        "districtKey": "hassan"
+      },
+      {
+        "title": "Anand Guruji Files Complaint | ಪೊಲೀಸ್ ಠಾಣೆಗೆ ದೂರು ಕೊಟ್ಟ ಆನಂದ್ ಗುರೂಜಿ!",
+        "url": "https://kannada.news18.com/videos/bengaluru-urban/anand-guruji-lodged-a-complaint-with-the-police-station-svc-2542697.html",
+        "published": "2026-12-13T10:15:18+05:30",
+        "summary": "",
+        "source": "ನ್ಯೂಸ್18 ಕನ್ನಡ",
+        "forced_district": null,
+        "district": "hassan",
+        "districtKey": "hassan"
+      },
+      {
+        "title": "ಚೆನ್ನೈನ ವಂಡಲೂರು ಮೃಗಾಲಯದಿಂದ ತಪ್ಪಿಸಿಕೊಂಡಿದ್ದ ನರಭಕ್ಷಕ ಹುಲಿಸೆರೆ: ವ್ಯಾಘ್ರ ಸೆರೆ ಕಾರ್ಯಚರಣೆ ಹೇಗಿತ್ತು?",
+        "url": "https://vijaykarnataka.com/news/chennai/man-eating-tiger-escaped-from-vandalur-zoo-recaptured-safely-after-9-days/articleshow/136693412.cms",
+        "published": "2026-12-13T10:00:21+05:30",
+        "summary": "",
+        "source": "ವಿಜಯ ಕರ್ನಾಟಕ",
+        "forced_district": null,
+        "district": "hassan",
+        "districtKey": "hassan"
+      },
+      {
+        "title": "ಮನೆ, ದೇಗುಲ, ಪಾರ್ಟಿ ಹಾಲ್ ಅಲ್ಲ; ಜೀವಂತ ದೇವರುಗಳ ಸಮ್ಮುಖದಲ್ಲಿ ಸ್ವಾತಿ ಸೀಮಂತ ಶಾಸ್ತ್ರ",
+        "url": "https://kannada.asianetnews.com/gallery/entertainment/social-media-influencer-couple-tharesh-and-swathi-held-a-simple-baby-shower-ceremony-at-a-shelter-for-the-destitute-mrq-vmf69d0",
+        "published": "Sun, 13 Dec 2026 09:59:01 +0530",
+        "summary": "ಹಾಸನದ ಸೋಶಿಯಲ್ ಮೀಡಿಯಾ ಇನ್‌ಫ್ಲುಯೆನ್ಸರ್ ತಾರೇಶ್ ಮತ್ತು ಸ್ವಾತಿ ದಂಪತಿ ಮೊದಲ ಮಗುವಿನ ನಿರೀಕ್ಷೆಯಲ್ಲಿದ್ದು, ಆಡಂಬರವಿಲ್ಲದೆ ನಿರಾಶ್ರಿತರ ಆಶ್ರಮದಲ್ಲಿ ಸರಳವಾಗಿ ಸೀಮಂತ ಶಾಸ್ತ್ರ ಆಚರಿಸಿದ್ದಾರೆ. ಆಶ್ರಮದ ಹಿರಿಯರಿಗ",
+        "source": "ಏಷ್ಯಾನೆಟ್ ಸುವರ್ಣ",
+        "forced_district": null,
+        "district": "hassan",
+        "districtKey": "hassan"
+      },
+      {
         "title": "ತಮಿಳುನಾಡು ಜನರ ನಿದ್ದೆಗೆಡಿಸಿದ್ದ ನರಭಕ್ಷಕ ಹುಲಿ ಕೊನೆಗೂ ಸೆರೆ! 8 ದಿನಗಳ ಕಾರ್ಯಾಚರಣೆ ಅಂತ್ಯ",
         "url": "https://kannada.news18.com/news/national-international/escaped-man-eating-tiger-recaptured-alive-at-tamil-nadus-vandalur-zoo-akd-2542645.html",
         "published": "2026-12-13T09:27:25+05:30",
@@ -22331,6 +22382,16 @@
         "url": "https://www.prajavani.net/district/vijayapura/basavana-bagevadi-basaveshwara-temple-renovator-mallappa-simhasana-birth-anniversary-4459627",
         "published": "Sun, 13 Dec 2026 06:30:00 +0530",
         "summary": "ಬಸವನಬಾಗೇವಾಡಿ: ವಿಶ್ವಗುರು ಬಸವಣ್ಣನವರ ಜನ್ಮಭೂಮಿಯ ಐತಿಹಾಸಿಕ ಬಸವೇಶ್ವರ ದೇವಸ್ಥಾನದ ಜೀರ್ಣೋದ್ಧಾರಕ್ಕೆ ತಮ್ಮ ಬದುಕನ್ನೇ ಸಮರ್ಪಿಸಿದ ಅಪರೂಪದ ವ್ಯಕ್ತಿತ್ವ ರಾವಸಾಹೇಬ ಮಲ್ಲಪ್ಪ ಶಂಕರಪ್ಪ ಸಿಂಹಾಸನರು. ಅವರ ಜನ್ಮದಿನ ಇಂ",
+        "source": "ಪ್ರಜಾವಾಣಿ",
+        "forced_district": null,
+        "district": "hassan",
+        "districtKey": "hassan"
+      },
+      {
+        "title": "ನಾದದ ಅಲೆಯಲ್ಲಿ ತೇಲಿ ಬಂದ ಸನ್ನೆ ಸಂಗೀತ",
+        "url": "https://www.prajavani.net/art-culture/article-features/bengaluru-hearing-impaired-children-enjoy-music-through-sign-language-at-museum-4459751",
+        "published": "Sun, 13 Dec 2026 06:30:00 +0530",
+        "summary": "ಜಾತ್ರೆಯಲ್ಲಿ ನಿಂತಂತೆ ಕಂಡ ಬಣ್ಣಬಣ್ಣದ ಆಟೊವೊಂದರಲ್ಲಿ ಕುಳಿತಿದ್ದ ಪುಟ್ಟ ಪೋರ ತೆರೆಮೇಲೆ ಮೂಡುತ್ತಿದ್ದ ಹಿಪ್‌ಹಾಪ್‌ ಸಂಗೀತಕ್ಕೆ ತಲೆದೂಗುತ್ತಿದ್ದ. ಸಾಲದೆಂಬಂತೆ ಹೆಡ್‌ಫೋನ್‌ ಧರಿಸಿ, ಕೆಲಕ್ಷಣಗಳ ಕಾಲ ‘ಪಾಪ್‌ಸ್ಟಾರ್",
         "source": "ಪ್ರಜಾವಾಣಿ",
         "forced_district": null,
         "district": "hassan",
@@ -23935,66 +23996,6 @@
         "published": "Fri, 11 Dec 2026 09:12:29 +0530",
         "summary": "ಬೆಂಗಳೂರಿನ ಸ್ಟಾರ್ಟ್‌ಅಪ್ ಮನೆಯ ಅಡುಗೆಮನೆಯ ಹಸಿ ಕಸದಿಂದ ಅಡುಗೆ ಅನಿಲ ಉತ್ಪಾದಿಸುವ ವಿನೂತನ ಬಯೋಗ್ಯಾಸ್ ಘಟಕ ಅಭಿವೃದ್ಧಿಪಡಿಸಿದೆ. ಪ್ರತಿದಿನ ಐದು ಕೆ.ಜಿ. ತ್ಯಾಜ್ಯ ಸಂಸ್ಕರಿಸಿ ಸಾವಿರ ಲೀಟರ್ ಅನಿಲ ಉತ್ಪಾದಿಸುವ ಸಾಮರ",
         "source": "TV9 ಕನ್ನಡ",
-        "forced_district": null,
-        "district": "hassan",
-        "districtKey": "hassan"
-      },
-      {
-        "title": "ಬೆಂಗಳೂರು ಸೇರಿ ರಾಜ್ಯದ ಈ ಜಿಲ್ಲೆಗಳಲ್ಲಿ ಜನವರಿ ಎರಡನೇ ವಾರದವರೆಗೂ ಭಾರಿ ಚಳಿ ಮುನ್ಸೂಚನೆ",
-        "url": "https://kannada.oneindia.com/news/karnataka/karnataka-weather-cold-wave-to-continue-until-mid-january-in-state-bengaluru-temperature-may-drop-477261.html",
-        "published": "Fri, 11 Dec 2026 08:57:04 +0530",
-        "summary": "Karnataka Weather: ರಾಜ್ಯದ ಬಹುತೇಕ ಜಿಲ್ಲೆಗಳಲ್ಲಿ ದಿನದಿಂದ ದಿನಕ್ಕೆ ಒಣಹವೆ ಜೊತೆಗೆ ಬೆಳಗ್ಗೆ ಹಾಗೂ ಸಂಜೆ ಭಾರಿ ಚಳಿಯ ವಾತಾವರಣ ನಿರ್ಮಾಣವಾಗುತ್ತಿದೆ. ಹಾಗಾದ್ರೆ ಮುಂದಿನ ದಿನಗಳಲ್ಲಿ ಇದೇ ರೀತಿಯ ಹವಾಮಾನ ಮುಂದುವರ",
-        "source": "ಒನ್‌ಇಂಡಿಯಾ",
-        "forced_district": null,
-        "district": "hassan",
-        "districtKey": "hassan"
-      },
-      {
-        "title": "ಬೆಂಗಳೂರಿನ ಲುಲು ಮಾಲ್‌ ಬಳಿ ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ಬಸ್‌ಗೆ ಖಾಸಗಿ ಬಸ್‌ ಡಿಕ್ಕಿ: ಎರಡು ಕಿ.ಮೀ. ಟ್ರಾಫಿಕ್‌ ಜಾಮ್‌",
-        "url": "https://hosadigantha.com/private-bus-rams-into-ksrtc-bus-near-lulu-mall-in-bengaluru-two-kilometer-traffic-jam/",
-        "published": "Fri, 11 Dec 2026 03:13:26 +0000",
-        "summary": "ಹೊಸದಿಗಂತ ಡಿಜಿಟಲ್‌ ಡೆಸ್ಕ್‌: ಬೆಂಗಳೂರಿನ ರಾಜಾಜಿನಗರದ ಲುಲು ಮಾಲ್‌ ಬಳಿ ಖಾಸಗಿ ಬಸ್‌ ಹಾಗೂ ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ಬಸ್‌ ನಡುವೆ ಅಪಘಾತ ಸಂಭವಿಸಿದ್ದು, ಎರಡು ಕಿಲೋಮೀಟರ್‌ಗಟ್ಟಲೆ ಟ್ರಾಫಿಕ್‌ ಜಾಮ್‌ ಉಂಟಾಗಿದೆ. ಅಪಘಾತದಲ್",
-        "source": "ಹೊಸ ದಿಗಂತ",
-        "forced_district": null,
-        "district": "hassan",
-        "districtKey": "hassan"
-      },
-      {
-        "title": "ಕೊನೆಗೂ ಬೈಕ್ ಟ್ಯಾಕ್ಸಿಗಳಿಗೆ ಪಾಲಿಸಿ ರೂಪಿಸಲು ಸರ್ಕಾರ ಸಿದ್ಧತೆ; 15 ದಿನಗಳಲ್ಲಿ ಹೊಸ ರೂಲ್ಸ್ ಜಾರಿ ಸಾಧ್ಯತೆ",
-        "url": "https://tv9kannada.com/karnataka/bengaluru/karnataka-bike-taxi-policy-new-rules-likely-in-15-days-300-bikes-seized-in-bengaluru-1271893.html",
-        "published": "Fri, 11 Dec 2026 08:35:20 +0530",
-        "summary": "ಕರ್ನಾಟಕದಲ್ಲಿ ಬೈಕ್ ಟ್ಯಾಕ್ಸಿಗಳಿಗೆ ಪ್ರತ್ಯೇಕ ಪಾಲಿಸಿ ರೂಪಿಸಲು ರಾಜ್ಯ ಸಾರಿಗೆ ಇಲಾಖೆ ಮುಂದಾಗಿದೆ. ಮುಂದಿನ 15 ದಿನಗಳಲ್ಲಿ ಹೊಸ ನಿಯಮ ಜಾರಿಯಾಗುವ ಸಾಧ್ಯತೆಯಿದೆ. ಈ ಸಂಬಂಧ ಆಟೋ, ಕ್ಯಾಬ್ ಚಾಲಕರ ಸಂಘಟನೆಗಳಿಂದ ಸಲಹೆ",
-        "source": "TV9 ಕನ್ನಡ",
-        "forced_district": null,
-        "district": "hassan",
-        "districtKey": "hassan"
-      },
-      {
-        "title": "ಪ್ರಸಾದ ಕೊಡೋದಾಗಿ ಕರೆಸಿ ಕಾರು ಚಾಲಕನ ಕೊಲೆ – ನಾಲ್ವರು ಡೆಲಿವರಿ ಬಾಯ್ಸ್ ಅರೆಸ್ಟ್",
-        "url": "https://publictv.in/crime-news-car-driver-murdered-in-bengaluru-four-delivery-boys-arrested/",
-        "published": "Fri, 11 Dec 2026 03:01:21 +0000",
-        "summary": "ಬೆಂಗಳೂರು: ನಗರದ (Bengaluru) ಬೆಳ್ಳಂದೂರು ಪೊಲೀಸ್ ಠಾಣೆ ವ್ಯಾಪ್ತಿಯಲ್ಲಿ ನಡೆದಿದ್ದ ಕಾರು (Car) ಚಾಲಕ ವಿಜಯ್ ರಾವ್ ಕೊಲೆ ಪ್ರಕರಣವನ್ನು ಪೊಲೀಸರು ಭೇದಿಸಿದ್ದು, ನಾಲ್ವರು ಆರೋಪಿಗಳನ್ನು ಬಂಧಿಸಿದ್ದಾರೆ. ಶಿವಕುಮಾರ್",
-        "source": "ಪಬ್ಲಿಕ್ ಟಿವಿ",
-        "forced_district": null,
-        "district": "hassan",
-        "districtKey": "hassan"
-      },
-      {
-        "title": "ಬೆಂಗಳೂರಿನಲ್ಲಿ ಚಳಿಯ ಅಬ್ಬರ, ದಟ್ಟ ಮಂಜಿಗೆ 78 ವಿಮಾನಗಳ ಹಾರಾಟ ವ್ಯತ್ಯಯ; ಡಿ.14ರವರೆಗೂ ಶೀತ ವಾತಾವರಣ!",
-        "url": "https://kannada.asianetnews.com/bengaluru-urban/bengaluru-weather-dense-fog-delays-78-flights-at-kempegowda-international-airport-gdp/articleshow-a2i0dcc",
-        "published": "Fri, 11 Dec 2026 08:14:34 +0530",
-        "summary": "ಬೆಂಗಳೂರು ದಟ್ಟ ಮಂಜಿನಿಂದಾಗಿ ಕೆಂಪೇಗೌಡ ಅಂತಾರಾಷ್ಟ್ರೀಯ ವಿಮಾನ ನಿಲ್ದಾಣದಲ್ಲಿ ಗುರುವಾರ ಬೆಳಗ್ಗೆ ವಿಮಾನಗಳ ಹಾರಾಟಕ್ಕೂ ಅಡ್ಡಿಯಾಗಿದೆ. ಗೋಚರತೆ ಪ್ರಮಾಣ ತೀವ್ರವಾಗಿ ಕುಸಿದ ಪರಿಣಾಮ ಒಟ್ಟು 78 ವಿಮಾನಗಳ ಸಂಚಾರದಲ್ಲಿ ",
-        "source": "ಏಷ್ಯಾನೆಟ್ ಸುವರ್ಣ",
-        "forced_district": null,
-        "district": "hassan",
-        "districtKey": "hassan"
-      },
-      {
-        "title": "ಬೆಂಗಳೂರಿನ ಲುಲು ಮಾಲ್ ಬಳಿ KSRTC ಬಸ್ಸಿಗೆ ಹಿಂಬದಿಯಿಂದ ಖಾಸಗಿ ಬಸ್‌ ಡಿಕ್ಕಿ- 2 ಕಿ.ಮೀ ಟ್ರಾಫಿಕ್‌ ಜಾಮ್‌",
-        "url": "https://publictv.in/rivate-bus-rear-ends-ksrtc-bus-near-bengalurus-lulu-mall-2-km-traffic-jam-reported/",
-        "published": "Fri, 11 Dec 2026 02:39:55 +0000",
-        "summary": "ಬೆಂಗಳೂರು: ನಗರದ ರಾಜಾಜಿನಗರದ ಲುಲು ಮಾಲ್(Lulu Mall) ಬಳಿ ಖಾಸಗಿ ಬಸ್‌ವೊಂದು ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ (KSRTC) ಬಸ್‌ಗೆ ಹಿಂಬದಿಯಿಂದ ಡಿಕ್ಕಿ ಹೊಡೆದ ಪರಿಣಾಮ ಸುಮಾರು 2 ಕಿಲೋಮೀಟರ್‌ನಷ್ಟು ಟ್ರಾಫಿಕ್ ಜಾಮ್(Traffic Jam) ",
-        "source": "ಪಬ್ಲಿಕ್ ಟಿವಿ",
         "forced_district": null,
         "district": "hassan",
         "districtKey": "hassan"
@@ -30003,6 +30004,16 @@
     ],
     "dakshina-kannada": [
       {
+        "title": "ಮುಲ್ಕಿ | ಆಟವಾಡುತ್ತಾ ಬಕೆಟ್‌ಗೆ ಬಿದ್ದು ಒಂದು ವರ್ಷದ ಮಗು ಸಾವು",
+        "url": "https://publictv.in/mulki-1-year-old-child-dies-after-falling-into-a-plastic-bucket-filled-with-water/",
+        "published": "Sun, 13 Dec 2026 03:58:55 +0000",
+        "summary": "ಮಂಗಳೂರು: ಆಟವಾಡುತ್ತಾ ನೀರು ತುಂಬಿದ್ದ ಪ್ಲಾಸ್ಟಿಕ್ ಬಕೆಟ್‌ಗೆ ಒಂದು ವರ್ಷದ ಮಗು (Child) ಬಿದ್ದು ಸಾವನ್ನಪ್ಪಿದ ಘಟನೆ ಮುಲ್ಕಿ (Mulki) ನಗರ ಪಂಚಾಯತಿ ವ್ಯಾಪ್ತಿಯ ಕೆಎಸ್ ರಾವ್ ನಗರದ ಲಿಂಗಪ್ಪಯ್ಯ ಕಾಡು ಶಿವಯೋಗಿಶ್ವ",
+        "source": "ಪಬ್ಲಿಕ್ ಟಿವಿ",
+        "forced_district": null,
+        "district": "dakshina-kannada",
+        "districtKey": "dakshina-kannada"
+      },
+      {
         "title": "ಬೆಂಗಳೂರು – ಬೆಳಗಾವಿ ಮತ್ತು ಮಂಗಳೂರು - ಗೋವಾ ಮಧ್ಯೆ ಕ್ರಿಸ್‌ಮಸ್‌ಗೆ ವಿಶೇಷ ರೈಲು ಘೋಷಣೆ, ಇಂದೇ ಟಿಕೆಟ್ ಬುಕ್ ಮಾಡಿ",
         "url": "https://kannada.asianetnews.com/bengaluru-urban/south-western-railway-christmas-special-trains-bengaluru-belagavi-and-mangaluru-vasco-da-gama-goa-services-gdp/articleshow-ogefyn3",
         "published": "Sun, 13 Dec 2026 08:30:22 +0530",
@@ -31985,16 +31996,6 @@
         "url": "https://www.prajavani.net/district/udupi/padubidri-satyanarayana-puja-religious-assembly-balaganapathi-temple-4447865",
         "published": "Tue, 08 Dec 2026 06:30:00 +0530",
         "summary": "ಪಡುಬಿದ್ರಿ: ಶ್ರೀ ಕ್ಷೇತ್ರ ಧರ್ಮಸ್ಥಳ ಗ್ರಾಮಾಭಿವೃದ್ಧಿ ಯೋಜನೆ ಬಿ.ಸಿ. ಟ್ರಸ್ಟ್ ಕಾಪು ತಾಲ್ಲೂಕು, ಸಾಮೂಹಿಕ ಸತ್ಯನಾರಾಯಣ ಪೂಜಾ ಸಮಿತಿ ಪಡುಬಿದ್ರಿ ವಲಯ, ಪ್ರಗತಿ ಬಂಧು ಸ್ವ ಸಹಾಯ ಸಂಘಗಳ ಒಕ್ಕೂಟ ಪಡುಬಿದ್ರಿ ವಲಯದ ಆಶ",
-        "source": "ಪ್ರಜಾವಾಣಿ",
-        "forced_district": null,
-        "district": "dakshina-kannada",
-        "districtKey": "dakshina-kannada"
-      },
-      {
-        "title": "ಧರ್ಮಸ್ಥಳ: ಸರ್ವಧರ್ಮ ಸಮ್ಮೇಳನ ಉದ್ಘಾಟಿಸಿದ ಸಂಸದ ತೇಜಸ್ವಿಸೂರ್ಯ",
-        "url": "https://www.prajavani.net/district/dakshina-kannada/dharmasthala-sarvadharma-sammelana-inaugurated-by-mp-tejasvi-surya-4447862",
-        "published": "Tue, 08 Dec 2026 06:30:00 +0530",
-        "summary": "ಉಜಿರೆ: ವ್ಯಕ್ತಿ, ಸಮಾಜ ಮತ್ತು ವಿಶ್ವವನ್ನೇ ಪೋಷಿಸುವ ತತ್ವವೇ ಧರ್ಮವಾಗಿದ್ದು, ಭಾರತದಲ್ಲಿ ಸನಾತ ಧರ್ಮದ ಪರಂಪರೆಯಲ್ಲಿ ನೈತಿಕತೆ ಜೊತೆಗೆ ವೈಚಾರಿಕ ಸ್ವಾತಂತ್ರ‍್ಯವೂ ಇದೆ ಎಂದು ಸಂಸದ ತೇಜಸ್ವಿಸೂರ್ಯ ಹೇಳಿದರು.",
         "source": "ಪ್ರಜಾವಾಣಿ",
         "forced_district": null,
         "district": "dakshina-kannada",
@@ -34053,6 +34054,16 @@
         "districtKey": "uttara-kannada"
       },
       {
+        "title": "ಈ ಮನೆಯಂಗಳವೇ ಕಲಾತ್ಮಕ ಗ್ಯಾಲರಿ",
+        "url": "https://www.prajavani.net/art-culture/article-features/kumta-murur-shivamurthy-bhat-creative-courtyard-art-gallery-home-4459794",
+        "published": "Sun, 13 Dec 2026 06:10:00 +0530",
+        "summary": "ಮನೆಯ ಸೌಂದರ್ಯ ಹೆಚ್ಚಿಸುವಲ್ಲಿ ಮನೆಯಂಗಳಕ್ಕೂ ಮಹತ್ವದ ಪಾತ್ರವಿದೆ. ಆದರೆ ಅಂಗಳವನ್ನು ಕೇವಲ ಮನೆಯ ಒಂದು ಭಾಗವಾಗಿ ನೋಡದೆ, ತನ್ನ ಕಲಾತ್ಮಕ ಅಭಿರುಚಿ ಮತ್ತು ಸೌಂದರ್ಯಪ್ರಜ್ಞೆಯನ್ನು ಅಭಿವ್ಯಕ್ತಿಸುವ ಜಾಗವನ್ನಾಗಿ ರೂಪಿಸಿ",
+        "source": "ಪ್ರಜಾವಾಣಿ",
+        "forced_district": null,
+        "district": "uttara-kannada",
+        "districtKey": "uttara-kannada"
+      },
+      {
         "title": "ಕುಮಟಾ ಬಳಿ ಕಾರು ಅಪಘಾತ: ಆರೋಗ್ಯ ಸಚಿವ ಯು.ಟಿ. ಖಾದರ್ ಅಪಾಯದಿಂದ ಪಾರು!",
         "url": "https://www.kannadaprabha.com/karnataka/2026/Dec/12/minister-khader-escapes-unhurt-in-car-accident-near-kumta",
         "published": "2026-12-12T21:09:49+05:30",
@@ -35989,19 +36000,19 @@
         "forced_district": null,
         "district": "uttara-kannada",
         "districtKey": "uttara-kannada"
-      },
-      {
-        "title": "ಮುಂಡಗೋಡ: ರಾಜ್ಯ ಸರ್ಕಾರದ ವೈಫಲ್ಯ ಖಂಡಿಸಿ ಬಿಜೆಪಿ ಪ್ರತಿಭಟನೆ",
-        "url": "https://www.prajavani.net/district/uttara-kannada/bjp-protest-in-mundgod-against-congress-government-failure-4433876",
-        "published": "Wed, 02 Dec 2026 06:25:00 +0530",
-        "summary": "ಮುಂಡಗೋಡ: ಪಟ್ಟಣದಲ್ಲಿ ರಾಜ್ಯ ಕಾಂಗ್ರೆಸ್ ಸರ್ಕಾರದ ಆಡಳಿತ ವೈಫಲ್ಯ ಖಂಡಿಸಿ ಬಿಜೆಪಿ ಮಂಡಲ ಕಾರ್ಯಕರ್ತರು, ಪದಾಧಿಕಾರಿಗಳು ಪ್ರತಿಭಟನೆ ನಡೆಸಿ, ತಹಶೀಲ್ದಾರ್‌ ಎಸ್.ಎ. ಪ್ರಸಾದ ಅವರಿಗೆ ಮಂಗಳವಾರ ಮನವಿ ಸಲ್ಲಿಸಿದರು.",
-        "source": "ಪ್ರಜಾವಾಣಿ",
-        "forced_district": null,
-        "district": "uttara-kannada",
-        "districtKey": "uttara-kannada"
       }
     ],
     "belagavi": [
+      {
+        "title": "How Much Money CM D.K. Shivakumar Put on the Aarti Plate? | CM ಡಿಕೆ ಶಿವಕುಮಾರ್ ಶಂಕು ಸ್ಥಾಪನೆ!",
+        "url": "https://kannada.news18.com/videos/belgaum/how-much-money-cm-dk-shivakumar-put-on-the-aarti-plate-svc-2542694.html",
+        "published": "2026-12-13T10:13:43+05:30",
+        "summary": "",
+        "source": "ನ್ಯೂಸ್18 ಕನ್ನಡ",
+        "forced_district": null,
+        "district": "belagavi",
+        "districtKey": "belagavi"
+      },
       {
         "title": "ಬರದ ಡ್ಯಾಮೇಜ್‌ ನಿಯಂತ್ರಣಕ್ಕೆ ಹೊಸ ತಂತ್ರ; ಸಿಎಂ ಮನವಿ ಕೇಳಿ ಕೃಷಿಕರು ಶಾಕ್!‌ ಬೆಳಗಾವಿಯಲ್ಲಿ ಡಿಕೆಶಿ ಹೇಳಿದ್ದೇನು?",
         "url": "https://kannada.news18.com/news/belagavi/karnataka-water-crisis-dk-shivakumar-farmers-pump-set-power-cut-belagavi-lkl-abn-local18-ws-bk-2542658.html",
@@ -37980,16 +37991,6 @@
         "url": "https://www.prajavani.net/district/ballari/gangamathastha-community-st-reservation-memorandum-submitted-to-cm-4452619",
         "published": "Thu, 10 Dec 2026 06:30:00 +0530",
         "summary": "ಕಂಪ್ಲಿ: ಗಂಗಾಮತಸ್ಥ ಸಮುದಾಯಕ್ಕೆ ಎಸ್.ಟಿ ಮೀಸಲಾತಿ ಕಲ್ಪಿಸಲು ಕೇಂದ್ರ ಸರ್ಕಾರಕ್ಕೆ ಶಿಫಾರಸು ಮಾಡುವುದು ಸೇರಿದಂತೆ ವಿವಿಧ ಬೇಡಿಕೆಗಳ ಈಡೇರಿಕೆಗೆ ಆಗ್ರಹಿಸಿ ಎಂಎಲ್‍ಸಿ ತಿಪ್ಪಣ್ಣ ಕಮಕನೂರು ನೇತೃತ್ವದಲ್ಲಿ ಸಮುದಾಯದ ಮು",
-        "source": "ಪ್ರಜಾವಾಣಿ",
-        "forced_district": null,
-        "district": "belagavi",
-        "districtKey": "belagavi"
-      },
-      {
-        "title": "ಹುಕ್ಕೇರಿ: ಬೆಳಗಾವಿ ಜಿಲ್ಲಾ ವಿಭಜನೆಗೆ ನಿವೃತ್ತ ನ್ಯಾಯಾಧೀಶರ ಸಮಿತಿ ರಚಿಸಲು ರಮೇಶ ಕತ್ತಿ ಆಗ್ರಹ",
-        "url": "https://www.prajavani.net/district/belagavi/hukkeri-ramesh-katti-demands-retired-judge-committee-for-belagavi-district-bifurcation-4452611",
-        "published": "Thu, 10 Dec 2026 06:30:00 +0530",
-        "summary": "ಹುಕ್ಕೇರಿ: ಬೆಳಗಾವಿ ಜಿಲ್ಲಾ ವಿಭಜನೆ ಕುರಿತು ನಿವೃತ್ತ ನ್ಯಾಯಾಧೀಶರ ಸಮಿತಿ ರಚಿಸಿ, ಅದರ ವರದಿಯಾಧರಿಸಿ ಮುಖ್ಯಮಂತ್ರಿ ಡಿ.ಕೆ. ಶಿವಕುಮಾರ್‌ ಅವರು ನಿರ್ಣಯ ಕೈಗೊಳ್ಳಬೇಕು ಎಂದು ಮಾಜಿ ಸಂಸದ ರಮೇಶ ಕತ್ತಿ ಹೇಳಿದರು.",
         "source": "ಪ್ರಜಾವಾಣಿ",
         "forced_district": null,
         "district": "belagavi",
@@ -45999,6 +46000,16 @@
     ],
     "vijayapura": [
       {
+        "title": "ಭಾರತ–ಕೆನಡಾ ವ್ಯಾಪಾರ ಒಪ್ಪಂದ: ಡೈರಿ, ಕೋಳಿ, ಮಾಂಸ, ಧಾನ್ಯಗಳಿಗೆ ಸುಂಕ ವಿನಾಯಿತಿ ಇಲ್ಲ",
+        "url": "https://tv9kannada.com/world/india-canada-cepa-no-tariff-cuts-for-dairy-poultry-and-grains-1272693.html",
+        "published": "Sun, 13 Dec 2026 10:01:50 +0530",
+        "summary": "ಭಾರತ-ಕೆನಡಾ ಸಮಗ್ರ ಆರ್ಥಿಕ ಪಾಲುದಾರಿಕೆ ಒಪ್ಪಂದದಲ್ಲಿ (CEPA) ಭಾರತೀಯ ರೈತರ ಹಿತಾಸಕ್ತಿಗಳಿಗೆ ಆದ್ಯತೆ ನೀಡಲಾಗಿದೆ. ಡೈರಿ, ಕೋಳಿ, ಮಾಂಸ ಮತ್ತು ಧಾನ್ಯಗಳಂತಹ ಸೂಕ್ಷ್ಮ ಕೃಷಿ ಉತ್ಪನ್ನಗಳಿಗೆ ಕೆನಡಾದಿಂದ ಯಾವುದೇ ಸುಂಕ",
+        "source": "TV9 ಕನ್ನಡ",
+        "forced_district": null,
+        "district": "vijayapura",
+        "districtKey": "vijayapura"
+      },
+      {
         "title": "2030ರೊಳಗೆ 70 ಬಿಲಿಯನ್ ಡಾಲರ್ ವ್ಯಾಪಾರ ಗುರಿ: ಭಾರತ–ಕೆನಡಾ ನಡುವೆ ಐತಿಹಾಸಿಕ ಒಪ್ಪಂದ",
         "url": "https://hosadigantha.com/70-billion-dollar-trade-target-by-2030-historic-agreement-between-india-and-canada/",
         "published": "Sun, 13 Dec 2026 04:10:03 +0000",
@@ -47984,16 +47995,6 @@
         "published": "Fri, 11 Dec 2026 14:03:43 +0530",
         "summary": "",
         "source": "ಪ್ರಜಾವಾಣಿ",
-        "forced_district": null,
-        "district": "vijayapura",
-        "districtKey": "vijayapura"
-      },
-      {
-        "title": "ವಾರಣಾಸಿಯಲ್ಲಿ ಹಾಲಿವುಡ್ ನಟಿ! 20 ವರ್ಷಗಳ ನಂತರ ಭಾರತಕ್ಕೆ ಬಂದ ಏಂಜಲೀನಾ ಜೋಲೀ",
-        "url": "https://kannada.news18.com/news/entertainment/hollywood-actress-angelina-jolie-visits-india-after-20-years-participates-in-ganga-arti-dvp-2541838.html",
-        "published": "2026-12-11T13:49:20+05:30",
-        "summary": "",
-        "source": "ನ್ಯೂಸ್18 ಕನ್ನಡ",
         "forced_district": null,
         "district": "vijayapura",
         "districtKey": "vijayapura"
@@ -56005,6 +56006,16 @@
     ],
     "ballari": [
       {
+        "title": "ಬಳ್ಳಾರಿ: ಬೈಕ್‌ಗೆ ಅಪರಿಚಿತ ವಾಹನ ಡಿಕ್ಕಿ; ಮೂವರು ಯುವಕರು ಸ್ಥಳದಲ್ಲೇ ಮೃತ",
+        "url": "https://www.prajavani.net/district/ballari/ballari-kampli-road-accident-three-youths-killed-4460090",
+        "published": "Sun, 13 Dec 2026 09:53:22 +0530",
+        "summary": "",
+        "source": "ಪ್ರಜಾವಾಣಿ",
+        "forced_district": null,
+        "district": "ballari",
+        "districtKey": "ballari"
+      },
+      {
         "title": "ಬಳ್ಳಾರಿ ವೈದ್ಯೆಗೆ ನ್ಯೂರೋ ಸರ್ಜರಿ ಪರೀಕ್ಷೆಲಿ ದೇಶಕ್ಕೆ 2ನೇ ರ‍್ಯಾಂಕ್; SSLCಯಲ್ಲಿ 100%",
         "url": "https://kannada.asianetnews.com/karnataka-districts/bellary-dr-k-hinduja-raju-who-got-2nd-rank-in-the-country-in-neurosurgery-entrance-exam-mrq/articleshow-6vyetgw",
         "published": "Sun, 13 Dec 2026 09:30:56 +0530",
@@ -57983,16 +57994,6 @@
         "url": "https://www.prajavani.net/district/ballari/ballari-mega-blood-donation-camp-target-five-thousand-units-4416035",
         "published": "Tue, 24 Nov 2026 06:05:00 +0530",
         "summary": "ಬಳ್ಳಾರಿ: ರಾಷ್ಟ್ರೀಯ ಸ್ವಯಂಪ್ರೇರಿತ ರಕ್ತದಾನ ದಿನಾಚರಣೆಯ ಅಂಗವಾಗಿ ನವೆಂಬರ್ 25ರಂದು ಜಿಲ್ಲೆಯಾದ್ಯಂತ ವಿವಿಧೆಡೆ ಬೃಹತ್ ರಕ್ತದಾನ ಶಿಬಿರ ಆಯೋಜಿಸಲಾಗಿದ್ದು, ಒಟ್ಟು 5,000 ಯೂನಿಟ್ ರಕ್ತ ಸಂಗ್ರಹಿಸುವ ಗುರಿ ಹೊಂದಲಾಗಿ",
-        "source": "ಪ್ರಜಾವಾಣಿ",
-        "forced_district": null,
-        "district": "ballari",
-        "districtKey": "ballari"
-      },
-      {
-        "title": "ಬಳ್ಳಾರಿ: ಮೂರು ದಿನಗಳ ಪೊಲೀಸ್ ವಾರ್ಷಿಕ ಕ್ರೀಡಾಕೂಟಕ್ಕೆ ಇಂದು ಚಾಲನೆ",
-        "url": "https://www.prajavani.net/district/ballari/ballari-annual-police-sports-meet-begins-4416001",
-        "published": "Tue, 24 Nov 2026 06:05:00 +0530",
-        "summary": "ಬಳ್ಳಾರಿ: ಕರ್ನಾಟಕ ರಾಜ್ಯ ಪೊಲೀಸ್ ಹಾಗೂ ಬಳ್ಳಾರಿ ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ಇಲಾಖೆಯ ವತಿಯಿಂದ ಹಮ್ಮಿಕೊಳ್ಳಲಾಗಿರುವ ‘ವಾರ್ಷಿಕ ಕ್ರೀಡಾಕೂಟ - 2026' ನವೆಂಬರ್ 25 ರಿಂದ ನವೆಂಬರ್ 27 ದವರೆಗೆ ನಗರದ ಡಿ.ಎ.ಆರ್. ಆವರಣದಲ್ಲಿರುವ ಜ",
         "source": "ಪ್ರಜಾವಾಣಿ",
         "forced_district": null,
         "district": "ballari",
@@ -62000,6 +62001,36 @@
     ],
     "_statewide": [
       {
+        "title": "ಸಂತೋಷ್ ಥಿಯೇಟರ್​​ನಲ್ಲಿ ಟಾರ್ಚ್ ಬಾಯ್, ಡೈರೆಕ್ಷನ್ ಮಾಡಿರೋ 2ನೇ ಚಿತ್ರವೇ ಸೂಪರ್ ಹಿಟ್!",
+        "url": "https://kannada.news18.com/news/entertainment/premada-oorali-movie-director-manoj-kumar-unknown-facts-of-film-journey-rvj-dvp-2542446.html",
+        "published": "2026-12-13T10:14:50+05:30",
+        "summary": "",
+        "source": "ನ್ಯೂಸ್18 ಕನ್ನಡ",
+        "forced_district": null,
+        "district": "_statewide",
+        "districtKey": "_statewide"
+      },
+      {
+        "title": "ಕನ್ನಡ ಕಲಾವಿದರ ಸಂಘದ ಎಲೆಕ್ಷನ್, ಯಾರ್ ಆಗ್ತಾರೆ ಅಧ್ಯಕ್ಷ? ರಾಕ್ ಲೈನ್-ಉಪ್ಪಿ-ದುನಿಯಾ ವಿಜಯ್?",
+        "url": "https://kannada.news18.com/news/entertainment/sandalwood-artist-association-election-latest-updates-rvj-dvp-2542679.html",
+        "published": "2026-12-13T10:12:31+05:30",
+        "summary": "",
+        "source": "ನ್ಯೂಸ್18 ಕನ್ನಡ",
+        "forced_district": null,
+        "district": "_statewide",
+        "districtKey": "_statewide"
+      },
+      {
+        "title": "ಹಾಲಿ ನಿಗಮ-ಮಂಡಳಿ ಅಧ್ಯಕ್ಷರು, ಉಪಾಧ್ಯಕ್ಷರಿಗೆ ಕಾಂಗ್ರೆಸ್​​ ಹೈಕಮಾಂಡ್​​ನಿಂದ ಶಾಕ್​​: ಸಿಎಂ ಡಿಕೆ ಶಿವಕುಮಾರ್​​ಗೆ ಮಹತ್ವದ ಸೂಚನೆ",
+        "url": "https://tv9kannada.com/videos/congress-high-command-directs-cm-d-k-shivakumar-to-seek-resignations-of-over-100-board-and-corporation-heads-who-completed-two-years-1272697.html",
+        "published": "Sun, 13 Dec 2026 10:00:06 +0530",
+        "summary": "ನೇಮಕಗೊಂಡು 2 ವರ್ಷ ಪೂರ್ಣಗೊಳಿಸಿದ ಹಾಲಿ ನಿಗಮ-ಮಂಡಳಿ, ಅಕಾಡೆಮಿ ಹಾಗೂ ಪ್ರಾಧಿಕಾರಗಳ 100ಕ್ಕೂ ಹೆಚ್ಚು ಅಧ್ಯಕ್ಷರು ಮತ್ತು ಉಪಾಧ್ಯಕ್ಷರಿಂದ ರಾಜೀನಾಮೆ ಪಡೆಯುವಂತೆ ಕಾಂಗ್ರೆಸ್ ಹೈಕಮಾಂಡ್ ಸಿಎಂ ಡಿ.ಕೆ. ಶಿವಕುಮಾರ್ ಅವರ",
+        "source": "TV9 ಕನ್ನಡ",
+        "forced_district": null,
+        "district": "_statewide",
+        "districtKey": "_statewide"
+      },
+      {
         "title": "2027ರ ದೀಪಾವಳಿಗೆ ‘ಸ್ಪಿರಿಟ್’ ಹಬ್ಬ: 53 ದಿನಗಳ ಭರ್ಜರಿ ಶೂಟಿಂಗ್ ಮುಗಿಸಿದ ನಟ ಪ್ರಭಾಸ್",
         "url": "https://hosadigantha.com/a-spirited-celebration-for-diwali-2027-actor-prabhas-wraps-up-a-massive-53-day-shooting-schedule/",
         "published": "Sun, 13 Dec 2026 04:19:04 +0000",
@@ -62302,6 +62333,16 @@
         "url": "https://www.prajavani.net/art-culture/book-review/shridhara-gasti-kendada-dholo-kannada-book-review-pustaka-4459645",
         "published": "Sun, 13 Dec 2026 06:30:00 +0530",
         "summary": "ವೃತ್ತಿಯಲ್ಲಿ ಅಧ್ಯಾಪಕರಾಗಿರುವ ಶ್ರೀಧರ ಗಸ್ತಿ ಅವರ ‘ಕೆಂಡದ ಧೂಳೋ’ ಕಥಾಸಂಕಲನದಲ್ಲಿ ಒಟ್ಟು 9 ಕಥೆಗಳಿವೆ. ಇಲ್ಲಿನ ಬಹುತೇಕ ಕಥೆಗಳು ದೈನಂದಿನ ಹಾಗೂ ಪ್ರಚಲಿತ ಘಟನೆಗಳಿಂದ ಪ್ರೇರಣೆಯಾಗಿ, ಕಥೆಯ ರೂಪ ಪಡೆದುಕೊಂಡಿವೆ.",
+        "source": "ಪ್ರಜಾವಾಣಿ",
+        "forced_district": null,
+        "district": "_statewide",
+        "districtKey": "_statewide"
+      },
+      {
+        "title": "ಶಾಲೆ ಆವರಣವೇ ತಾರಾಲಯ!",
+        "url": "https://www.prajavani.net/art-culture/article-features/mobile-digital-planetarium-restarted-in-karnataka-rural-schools-4459556",
+        "published": "Sun, 13 Dec 2026 06:30:00 +0530",
+        "summary": "ವಿದ್ಯಾರ್ಥಿಗಳ ಕಣ್ಣೆದರು ನಕ್ಷತ್ರಗಳಿಂದ ತುಂಬಿದ ಆಕಾಶ ತೆರೆದುಕೊಳ್ಳುತ್ತದೆ. ಗ್ರಹಗಳ ಚಲನೆ, ಧೂಮಕೇತುಗಳ ಪಯಣ, ಸೂರ್ಯಗ್ರಹಣ ಮತ್ತು ಚಂದ್ರಗ್ರಹಣದ ವಿದ್ಯಮಾನಗಳು ಒಂದೊಂದಾಗಿ ಅನಾವರಣ ಗೊಳ್ಳುತ್ತವೆ. ಪಠ್ಯಪುಸ್ತಕಗಳಲ್ಲ",
         "source": "ಪ್ರಜಾವಾಣಿ",
         "forced_district": null,
         "district": "_statewide",
@@ -73891,50 +73932,150 @@
         "forced_district": null,
         "district": "_statewide",
         "districtKey": "_statewide"
-      },
-      {
-        "title": "ಸೊಸೆ ಬಗ್ಗೆ ಆನಂದ ಗುರೂಜಿ ಸಿಟ್ಟಾಗಿದ್ದೇಕೆ? ಜಾತಿ ಕಾರಣಕ್ಕೆ ಮಗನ ಮದುವೆಗೆ ಅಡ್ಡಿಯಾಗಿದ್ರಾ ಜ್ಯೋತಿಷಿ?",
-        "url": "https://kannada.news18.com/news/state/anand-guruji-s-reaction-regarding-his-son-srinivas-and-daughter-in-law-varshitha-ach-2540899.html",
-        "published": "2026-12-09T18:37:41+05:30",
-        "summary": "",
-        "source": "ನ್ಯೂಸ್18 ಕನ್ನಡ",
-        "forced_district": null,
-        "district": "_statewide",
-        "districtKey": "_statewide"
-      },
-      {
-        "title": "ಟಾಟಾದ ಅತ್ಯಂತ ಐಷಾರಾಮಿ ಕಾರು ಹ್ಯಾರಿಯರ್‌ ಈಗ ಇನ್ನಷ್ಟು ಕಡಿಮೆ ಬೆಲೆಯಲ್ಲಿ, ಬಂಪರ್‌ ಡಿಸ್ಕೌಂಟ್‌ ಘೋಷಿಸಿದ ಕಂಪನಿ",
-        "url": "https://kannada.asianetnews.com/car-news/tata-harrier-ev-december-2026-discount-3-lakh-price-21-89-lakh-range-627-km-features-san/articleshow-1u9gxl9",
-        "published": "Wed, 09 Dec 2026 18:35:16 +0530",
-        "summary": "ಟಾಟಾ ಮೋಟಾರ್ಸ್ ತನ್ನ ಹ್ಯಾರಿಯರ್ ಇವಿ ಎಲೆಕ್ಟ್ರಿಕ್ ಎಸ್‌ಯುವಿ ಮೇಲೆ ₹3 ಲಕ್ಷದವರೆಗೆ ಬಂಪರ್ ರಿಯಾಯಿತಿ ಪ್ರಯೋಜನಗಳನ್ನು ಘೋಷಿಸಿದೆ. ₹21.89 ಲಕ್ಷ ಆರಂಭಿಕ ಬೆಲೆಯ ಈ ಕಾರಿನಲ್ಲಿ 75 kWh ಬ್ಯಾಟರಿ, 627 ಕಿ.ಮೀ.ವರೆಗೆ",
-        "source": "ಏಷ್ಯಾನೆಟ್ ಸುವರ್ಣ",
-        "forced_district": null,
-        "district": "_statewide",
-        "districtKey": "_statewide"
-      },
-      {
-        "title": "ನಾಳೆ ಶೂಲ ಯೋಗ, ಸಿಂಹ ಸೇರಿ ಈ 5 ರಾಶಿಯವರ ಸುಖ-ಸಮೃದ್ಧಿಯ ಜೀವನ",
-        "url": "https://vijaykarnataka.com/astrology/astrological-remedies/thursday-10-december-2026-shula-yog-tremendous-wealth-and-luxury-for-simha-and-4-more-zodiac-sign-people/articleshow/136590608.cms",
-        "published": "2026-12-09T18:31:00+05:30",
-        "summary": "",
-        "source": "ವಿಜಯ ಕರ್ನಾಟಕ",
-        "forced_district": null,
-        "district": "_statewide",
-        "districtKey": "_statewide"
-      },
-      {
-        "title": "ಗಣೇಶ್‌ ಆತ್ಮಹತ್ಯೆ ಪ್ರಕರಣ: ಶಾಸಕ ವೇದವ್ಯಾಸ್‌ ಕಾಮತ್‌ಗೆ ನಿರೀಕ್ಷಣಾ ಜಾಮೀನು",
-        "url": "https://www.prajavani.net/news/karnataka-news/vedavyas-kamath-anticipatory-bail-ganesh-suicide-case-4451504",
-        "published": "Wed, 09 Dec 2026 18:23:21 +0530",
-        "summary": "ಆಟೊ ಚಾಲಕ ಗಣೇಶ್‌ ಆತ್ಮಹತ್ಯೆ ಪ್ರಕರಣದಲ್ಲಿ ಆರೋಪಿಯಾಗಿರುವ ಬಿಜೆಪಿ ಶಾಸಕ ವೇದವ್ಯಾಸ ಕಾಮತ್ ಅವರಿಗೆ ಜನಪ್ರತಿನಿಧಿಗಳ ನ್ಯಾಯಾಲಯ ಮಧ್ಯಂತರ ನಿರೀಕ್ಷಣಾ ಜಾಮೀನು ಮಂಜೂರು ಮಾಡಿದೆ.",
-        "source": "ಪ್ರಜಾವಾಣಿ",
-        "forced_district": null,
-        "district": "_statewide",
-        "districtKey": "_statewide"
       }
     ]
   },
   "articles": [
+    {
+      "title": "ಸಕಲೇಶಪುರ ಶಾಸಕ ಸಿಮೆಂಟ್‌ ಮಂಜು ತೆರಳುತ್ತಿದ್ದ ಕಾರಿಗೆ ಅಡ್ಡ ಬಂದ ಒಂಟಿಸಲಗ!",
+      "url": "https://tv9kannada.com/videos/sakleshpur-mla-cement-manjus-car-confronts-solitary-elephant-on-hassan-road-1272702.html",
+      "published": "Sun, 13 Dec 2026 10:19:39 +0530",
+      "summary": "ಹಾಸನ ಜಿಲ್ಲೆಯ ಬಿಕ್ಕೋಡು ಬಳಿ, ಸಕಲೇಶಪುರ ಶಾಸಕ ಸಿಮೆಂಟ್‌ ಮಂಜು ಅವರ ಕಾರಿಗೆ ಮುಂಜಾನೆ ಸುಮಾರು 3:11ಕ್ಕೆ ಒಂಟಿ ಸಲಗ ಭೀಮ ಅಡ್ಡ ಬಂದಿದೆ. ಬೆಳಗಾವಿ ಅಧಿವೇಶನ ಮುಗಿಸಿ ಬರುತ್ತಿದ್ದ ವೇಳೆ ಈ ಘಟನೆ ನಡೆದಿದ್ದು, ಆನೆ ಸುಮ",
+      "source": "TV9 ಕನ್ನಡ",
+      "forced_district": null,
+      "district": "hassan",
+      "districtKey": "hassan"
+    },
+    {
+      "title": "Grand Sita Ram Kalyanam Preparations in Ayodhya: ಅಯೋಧ್ಯೆಯಲ್ಲಿ ಸೀತಾ ರಾಮ ಕಲ್ಯಾಣ ಮಾಡಲು ತಯಾರಿ",
+      "url": "https://kannada.news18.com/videos/national-international/grand-sita-ram-kalyanam-preparations-in-ayodhya-svc-2542703.html?utm_source=District Widget&utm_medium=Desktop&utm_campaign=kannada",
+      "published": "2026-12-13T10:19:35+05:30",
+      "summary": "",
+      "source": "ನ್ಯೂಸ್18 ಕನ್ನಡ",
+      "forced_district": "mysuru",
+      "district": "mysuru",
+      "districtKey": "mysuru"
+    },
+    {
+      "title": "Anand Guruji at Chikkajala Police Station | ಹಂತ ಹಂತವಾಗಿ 35, 40, 50 ಲಕ್ಷ ಹಣಕ್ಕೆ ಬೇಡಿಕೆ",
+      "url": "https://kannada.news18.com/videos/bengaluru-urban/anand-guruji-at-chikkajala-police-station-svc-2542700.html",
+      "published": "2026-12-13T10:16:59+05:30",
+      "summary": "",
+      "source": "ನ್ಯೂಸ್18 ಕನ್ನಡ",
+      "forced_district": null,
+      "district": "hassan",
+      "districtKey": "hassan"
+    },
+    {
+      "title": "Anand Guruji Files Complaint | ಪೊಲೀಸ್ ಠಾಣೆಗೆ ದೂರು ಕೊಟ್ಟ ಆನಂದ್ ಗುರೂಜಿ!",
+      "url": "https://kannada.news18.com/videos/bengaluru-urban/anand-guruji-lodged-a-complaint-with-the-police-station-svc-2542697.html",
+      "published": "2026-12-13T10:15:18+05:30",
+      "summary": "",
+      "source": "ನ್ಯೂಸ್18 ಕನ್ನಡ",
+      "forced_district": null,
+      "district": "hassan",
+      "districtKey": "hassan"
+    },
+    {
+      "title": "ಸಂತೋಷ್ ಥಿಯೇಟರ್​​ನಲ್ಲಿ ಟಾರ್ಚ್ ಬಾಯ್, ಡೈರೆಕ್ಷನ್ ಮಾಡಿರೋ 2ನೇ ಚಿತ್ರವೇ ಸೂಪರ್ ಹಿಟ್!",
+      "url": "https://kannada.news18.com/news/entertainment/premada-oorali-movie-director-manoj-kumar-unknown-facts-of-film-journey-rvj-dvp-2542446.html",
+      "published": "2026-12-13T10:14:50+05:30",
+      "summary": "",
+      "source": "ನ್ಯೂಸ್18 ಕನ್ನಡ",
+      "forced_district": null,
+      "district": "_statewide",
+      "districtKey": "_statewide"
+    },
+    {
+      "title": "How Much Money CM D.K. Shivakumar Put on the Aarti Plate? | CM ಡಿಕೆ ಶಿವಕುಮಾರ್ ಶಂಕು ಸ್ಥಾಪನೆ!",
+      "url": "https://kannada.news18.com/videos/belgaum/how-much-money-cm-dk-shivakumar-put-on-the-aarti-plate-svc-2542694.html",
+      "published": "2026-12-13T10:13:43+05:30",
+      "summary": "",
+      "source": "ನ್ಯೂಸ್18 ಕನ್ನಡ",
+      "forced_district": null,
+      "district": "belagavi",
+      "districtKey": "belagavi"
+    },
+    {
+      "title": "ಕನ್ನಡ ಕಲಾವಿದರ ಸಂಘದ ಎಲೆಕ್ಷನ್, ಯಾರ್ ಆಗ್ತಾರೆ ಅಧ್ಯಕ್ಷ? ರಾಕ್ ಲೈನ್-ಉಪ್ಪಿ-ದುನಿಯಾ ವಿಜಯ್?",
+      "url": "https://kannada.news18.com/news/entertainment/sandalwood-artist-association-election-latest-updates-rvj-dvp-2542679.html",
+      "published": "2026-12-13T10:12:31+05:30",
+      "summary": "",
+      "source": "ನ್ಯೂಸ್18 ಕನ್ನಡ",
+      "forced_district": null,
+      "district": "_statewide",
+      "districtKey": "_statewide"
+    },
+    {
+      "title": "ನಮ್ಮ ಮೆಟ್ರೋ ಕನಸಿಗೆ ಮತ್ತೊಂದು ಹೆಜ್ಜೆ: ಬ್ಲೂ ಲೈನ್‌ನಲ್ಲಿ ಡಿಆರ್‌ಡಿಒ ಉಪಕೇಂದ್ರ ಕಾರ್ಯಾರಂಭ",
+      "url": "https://hosadigantha.com/another-step-towards-the-namma-metro-dream-drdo-sub-station-becomes-operational-on-the-blue-line/",
+      "published": "Sun, 13 Dec 2026 04:32:36 +0000",
+      "summary": "ಹೊಸದಿಗಂತ ಡಿಜಿಟಲ್ ಡೆಸ್ಕ್: ಸಿಲಿಕಾನ್ ಸಿಟಿಯ ಸಂಚಾರ ದಟ್ಟಣೆಗೆ ಪರ್ಯಾಯವಾಗಲಿರುವ ನಮ್ಮ ಮೆಟ್ರೋ ಬ್ಲೂ ಲೈನ್ ಯೋಜನೆ ಇದೀಗ ಮತ್ತೊಂದು ಮಹತ್ವದ ಹಂತ ತಲುಪಿದೆ. ಬಹುನಿರೀಕ್ಷಿತ ಮೆಟ್ರೋ ಸಂಚಾರಕ್ಕೆ ಸಿದ್ಧತೆ ನಡೆಸುತ್ತಿರ",
+      "source": "ಹೊಸ ದಿಗಂತ",
+      "forced_district": null,
+      "district": "bengaluru-urban",
+      "districtKey": "bengaluru-urban"
+    },
+    {
+      "title": "ಭಾರತ–ಕೆನಡಾ ವ್ಯಾಪಾರ ಒಪ್ಪಂದ: ಡೈರಿ, ಕೋಳಿ, ಮಾಂಸ, ಧಾನ್ಯಗಳಿಗೆ ಸುಂಕ ವಿನಾಯಿತಿ ಇಲ್ಲ",
+      "url": "https://tv9kannada.com/world/india-canada-cepa-no-tariff-cuts-for-dairy-poultry-and-grains-1272693.html",
+      "published": "Sun, 13 Dec 2026 10:01:50 +0530",
+      "summary": "ಭಾರತ-ಕೆನಡಾ ಸಮಗ್ರ ಆರ್ಥಿಕ ಪಾಲುದಾರಿಕೆ ಒಪ್ಪಂದದಲ್ಲಿ (CEPA) ಭಾರತೀಯ ರೈತರ ಹಿತಾಸಕ್ತಿಗಳಿಗೆ ಆದ್ಯತೆ ನೀಡಲಾಗಿದೆ. ಡೈರಿ, ಕೋಳಿ, ಮಾಂಸ ಮತ್ತು ಧಾನ್ಯಗಳಂತಹ ಸೂಕ್ಷ್ಮ ಕೃಷಿ ಉತ್ಪನ್ನಗಳಿಗೆ ಕೆನಡಾದಿಂದ ಯಾವುದೇ ಸುಂಕ",
+      "source": "TV9 ಕನ್ನಡ",
+      "forced_district": null,
+      "district": "vijayapura",
+      "districtKey": "vijayapura"
+    },
+    {
+      "title": "ಚೆನ್ನೈನ ವಂಡಲೂರು ಮೃಗಾಲಯದಿಂದ ತಪ್ಪಿಸಿಕೊಂಡಿದ್ದ ನರಭಕ್ಷಕ ಹುಲಿಸೆರೆ: ವ್ಯಾಘ್ರ ಸೆರೆ ಕಾರ್ಯಚರಣೆ ಹೇಗಿತ್ತು?",
+      "url": "https://vijaykarnataka.com/news/chennai/man-eating-tiger-escaped-from-vandalur-zoo-recaptured-safely-after-9-days/articleshow/136693412.cms",
+      "published": "2026-12-13T10:00:21+05:30",
+      "summary": "",
+      "source": "ವಿಜಯ ಕರ್ನಾಟಕ",
+      "forced_district": null,
+      "district": "hassan",
+      "districtKey": "hassan"
+    },
+    {
+      "title": "ಹಾಲಿ ನಿಗಮ-ಮಂಡಳಿ ಅಧ್ಯಕ್ಷರು, ಉಪಾಧ್ಯಕ್ಷರಿಗೆ ಕಾಂಗ್ರೆಸ್​​ ಹೈಕಮಾಂಡ್​​ನಿಂದ ಶಾಕ್​​: ಸಿಎಂ ಡಿಕೆ ಶಿವಕುಮಾರ್​​ಗೆ ಮಹತ್ವದ ಸೂಚನೆ",
+      "url": "https://tv9kannada.com/videos/congress-high-command-directs-cm-d-k-shivakumar-to-seek-resignations-of-over-100-board-and-corporation-heads-who-completed-two-years-1272697.html",
+      "published": "Sun, 13 Dec 2026 10:00:06 +0530",
+      "summary": "ನೇಮಕಗೊಂಡು 2 ವರ್ಷ ಪೂರ್ಣಗೊಳಿಸಿದ ಹಾಲಿ ನಿಗಮ-ಮಂಡಳಿ, ಅಕಾಡೆಮಿ ಹಾಗೂ ಪ್ರಾಧಿಕಾರಗಳ 100ಕ್ಕೂ ಹೆಚ್ಚು ಅಧ್ಯಕ್ಷರು ಮತ್ತು ಉಪಾಧ್ಯಕ್ಷರಿಂದ ರಾಜೀನಾಮೆ ಪಡೆಯುವಂತೆ ಕಾಂಗ್ರೆಸ್ ಹೈಕಮಾಂಡ್ ಸಿಎಂ ಡಿ.ಕೆ. ಶಿವಕುಮಾರ್ ಅವರ",
+      "source": "TV9 ಕನ್ನಡ",
+      "forced_district": null,
+      "district": "_statewide",
+      "districtKey": "_statewide"
+    },
+    {
+      "title": "ಶಿವಮೊಗ್ಗದಲ್ಲಿ ಕಲಬೆರಿಕೆ ತುಪ್ಪ ತಯಾರಿ, ಅಡ್ಡೆ ಮೇಲೆ ಪೊಲೀಸ್‌ ದಾಳಿ, ಎಲ್ಲಿ? ಏನೇನು ಸಿಕ್ತು?",
+      "url": "https://shivamoggalive.com/crime-dairy/shivamogga-adulterated-ghee-raid/",
+      "published": "Sun, 13 Dec 2026 04:30:00 +0000",
+      "summary": "Police and Food Safety officials raided a house in Kallur Mandli, Shivamogga, seizing 15 kg of adulterated ghee, vanaspati, and butter-like substances. The post ಶಿವಮೊಗ್ಗದಲ್ಲಿ ಕಲಬೆರ",
+      "source": "ಶಿವಮೊಗ್ಗ ಲೈವ್",
+      "forced_district": "shivamogga",
+      "district": "shivamogga",
+      "districtKey": "shivamogga"
+    },
+    {
+      "title": "ಮನೆ, ದೇಗುಲ, ಪಾರ್ಟಿ ಹಾಲ್ ಅಲ್ಲ; ಜೀವಂತ ದೇವರುಗಳ ಸಮ್ಮುಖದಲ್ಲಿ ಸ್ವಾತಿ ಸೀಮಂತ ಶಾಸ್ತ್ರ",
+      "url": "https://kannada.asianetnews.com/gallery/entertainment/social-media-influencer-couple-tharesh-and-swathi-held-a-simple-baby-shower-ceremony-at-a-shelter-for-the-destitute-mrq-vmf69d0",
+      "published": "Sun, 13 Dec 2026 09:59:01 +0530",
+      "summary": "ಹಾಸನದ ಸೋಶಿಯಲ್ ಮೀಡಿಯಾ ಇನ್‌ಫ್ಲುಯೆನ್ಸರ್ ತಾರೇಶ್ ಮತ್ತು ಸ್ವಾತಿ ದಂಪತಿ ಮೊದಲ ಮಗುವಿನ ನಿರೀಕ್ಷೆಯಲ್ಲಿದ್ದು, ಆಡಂಬರವಿಲ್ಲದೆ ನಿರಾಶ್ರಿತರ ಆಶ್ರಮದಲ್ಲಿ ಸರಳವಾಗಿ ಸೀಮಂತ ಶಾಸ್ತ್ರ ಆಚರಿಸಿದ್ದಾರೆ. ಆಶ್ರಮದ ಹಿರಿಯರಿಗ",
+      "source": "ಏಷ್ಯಾನೆಟ್ ಸುವರ್ಣ",
+      "forced_district": null,
+      "district": "hassan",
+      "districtKey": "hassan"
+    },
+    {
+      "title": "ಬಳ್ಳಾರಿ: ಬೈಕ್‌ಗೆ ಅಪರಿಚಿತ ವಾಹನ ಡಿಕ್ಕಿ; ಮೂವರು ಯುವಕರು ಸ್ಥಳದಲ್ಲೇ ಮೃತ",
+      "url": "https://www.prajavani.net/district/ballari/ballari-kampli-road-accident-three-youths-killed-4460090",
+      "published": "Sun, 13 Dec 2026 09:53:22 +0530",
+      "summary": "",
+      "source": "ಪ್ರಜಾವಾಣಿ",
+      "forced_district": null,
+      "district": "ballari",
+      "districtKey": "ballari"
+    },
     {
       "title": "2027ರ ದೀಪಾವಳಿಗೆ ‘ಸ್ಪಿರಿಟ್’ ಹಬ್ಬ: 53 ದಿನಗಳ ಭರ್ಜರಿ ಶೂಟಿಂಗ್ ಮುಗಿಸಿದ ನಟ ಪ್ರಭಾಸ್",
       "url": "https://hosadigantha.com/a-spirited-celebration-for-diwali-2027-actor-prabhas-wraps-up-a-massive-53-day-shooting-schedule/",
@@ -74034,6 +74175,16 @@
       "forced_district": null,
       "district": "ballari",
       "districtKey": "ballari"
+    },
+    {
+      "title": "ಮುಲ್ಕಿ | ಆಟವಾಡುತ್ತಾ ಬಕೆಟ್‌ಗೆ ಬಿದ್ದು ಒಂದು ವರ್ಷದ ಮಗು ಸಾವು",
+      "url": "https://publictv.in/mulki-1-year-old-child-dies-after-falling-into-a-plastic-bucket-filled-with-water/",
+      "published": "Sun, 13 Dec 2026 03:58:55 +0000",
+      "summary": "ಮಂಗಳೂರು: ಆಟವಾಡುತ್ತಾ ನೀರು ತುಂಬಿದ್ದ ಪ್ಲಾಸ್ಟಿಕ್ ಬಕೆಟ್‌ಗೆ ಒಂದು ವರ್ಷದ ಮಗು (Child) ಬಿದ್ದು ಸಾವನ್ನಪ್ಪಿದ ಘಟನೆ ಮುಲ್ಕಿ (Mulki) ನಗರ ಪಂಚಾಯತಿ ವ್ಯಾಪ್ತಿಯ ಕೆಎಸ್ ರಾವ್ ನಗರದ ಲಿಂಗಪ್ಪಯ್ಯ ಕಾಡು ಶಿವಯೋಗಿಶ್ವ",
+      "source": "ಪಬ್ಲಿಕ್ ಟಿವಿ",
+      "forced_district": null,
+      "district": "dakshina-kannada",
+      "districtKey": "dakshina-kannada"
     },
     {
       "title": "ಐಪಿಎಲ್ 2027: ಲಖನೌ ಸೂಪರ್‌ ಜೈಂಟ್ಸ್‌ಗೆ ಕೈಕೊಟ್ಟ ಸ್ಟಾರ್ ಆಲ್ರೌಂಡರ್; ಇದೇ ಕಾರಣಕ್ಕೆ ಐಪಿಎಲ್ ಆಡೋಲ್ಲವೆಂದ ಆಸೀಸ್ ಕ್ರಿಕೆಟಿಗ",
@@ -75993,6 +76144,16 @@
       "districtKey": "hassan"
     },
     {
+      "title": "ನಾದದ ಅಲೆಯಲ್ಲಿ ತೇಲಿ ಬಂದ ಸನ್ನೆ ಸಂಗೀತ",
+      "url": "https://www.prajavani.net/art-culture/article-features/bengaluru-hearing-impaired-children-enjoy-music-through-sign-language-at-museum-4459751",
+      "published": "Sun, 13 Dec 2026 06:30:00 +0530",
+      "summary": "ಜಾತ್ರೆಯಲ್ಲಿ ನಿಂತಂತೆ ಕಂಡ ಬಣ್ಣಬಣ್ಣದ ಆಟೊವೊಂದರಲ್ಲಿ ಕುಳಿತಿದ್ದ ಪುಟ್ಟ ಪೋರ ತೆರೆಮೇಲೆ ಮೂಡುತ್ತಿದ್ದ ಹಿಪ್‌ಹಾಪ್‌ ಸಂಗೀತಕ್ಕೆ ತಲೆದೂಗುತ್ತಿದ್ದ. ಸಾಲದೆಂಬಂತೆ ಹೆಡ್‌ಫೋನ್‌ ಧರಿಸಿ, ಕೆಲಕ್ಷಣಗಳ ಕಾಲ ‘ಪಾಪ್‌ಸ್ಟಾರ್",
+      "source": "ಪ್ರಜಾವಾಣಿ",
+      "forced_district": null,
+      "district": "hassan",
+      "districtKey": "hassan"
+    },
+    {
       "title": "ಗುಂಡ್ಲುಪೇಟೆ: ಪುರಸಭೆಯಿಂದ ಬಿ-ಖಾತಾ ಆಸ್ತಿಗಳನ್ನು ಎ-ಖಾತಾಗೆ ಪರಿವರ್ತಿಸುವ ವಿಶೇಷ ಅಭಿಯಾನ",
       "url": "https://www.prajavani.net/district/chamarajanagara/gundlupet-municipality-b-khata-to-a-khata-conversion-campaign-4459753",
       "published": "Sun, 13 Dec 2026 06:30:00 +0530",
@@ -77793,6 +77954,16 @@
       "districtKey": "_statewide"
     },
     {
+      "title": "ಶಾಲೆ ಆವರಣವೇ ತಾರಾಲಯ!",
+      "url": "https://www.prajavani.net/art-culture/article-features/mobile-digital-planetarium-restarted-in-karnataka-rural-schools-4459556",
+      "published": "Sun, 13 Dec 2026 06:30:00 +0530",
+      "summary": "ವಿದ್ಯಾರ್ಥಿಗಳ ಕಣ್ಣೆದರು ನಕ್ಷತ್ರಗಳಿಂದ ತುಂಬಿದ ಆಕಾಶ ತೆರೆದುಕೊಳ್ಳುತ್ತದೆ. ಗ್ರಹಗಳ ಚಲನೆ, ಧೂಮಕೇತುಗಳ ಪಯಣ, ಸೂರ್ಯಗ್ರಹಣ ಮತ್ತು ಚಂದ್ರಗ್ರಹಣದ ವಿದ್ಯಮಾನಗಳು ಒಂದೊಂದಾಗಿ ಅನಾವರಣ ಗೊಳ್ಳುತ್ತವೆ. ಪಠ್ಯಪುಸ್ತಕಗಳಲ್ಲ",
+      "source": "ಪ್ರಜಾವಾಣಿ",
+      "forced_district": null,
+      "district": "_statewide",
+      "districtKey": "_statewide"
+    },
+    {
       "title": "‘ಸೈಲೆಂಟ್ ಆಗಿದ್ದೀವಿ ಅಂದರೆ ಅದು ನಮ್ಮ ವೀಕ್ನೆಸ್ ಅಲ್ಲ’: ವಿಜಯಲಕ್ಷ್ಮೀ ವಾರ್ನಿಂಗ್​​ ಕೊಟ್ಟಿದ್ದು ಯಾರಿಗೆ?",
       "url": "https://tv9kannada.com/videos/our-silence-is-not-our-weakness-darshans-wife-vijayalakshmi-1272635.html",
       "published": "Sun, 13 Dec 2026 06:27:11 +0530",
@@ -78935,6 +79106,16 @@
     {
       "title": "ಮುರೂರು: ಹತ್ತು ವರ್ಷಗಳ ಶ್ರಮದಿಂದ ಮನೆಯಂಗಳವನ್ನೇ ಕಲಾತ್ಮಕವಾಗಿಸಿದ ಶಿವಮೂರ್ತಿ ಭಟ್",
       "url": "https://www.prajavani.net/district/uttara-kannada/kumta-murur-shivamurthy-bhat-creative-courtyard-art-gallery-home-4459794",
+      "published": "Sun, 13 Dec 2026 06:10:00 +0530",
+      "summary": "ಮನೆಯ ಸೌಂದರ್ಯ ಹೆಚ್ಚಿಸುವಲ್ಲಿ ಮನೆಯಂಗಳಕ್ಕೂ ಮಹತ್ವದ ಪಾತ್ರವಿದೆ. ಆದರೆ ಅಂಗಳವನ್ನು ಕೇವಲ ಮನೆಯ ಒಂದು ಭಾಗವಾಗಿ ನೋಡದೆ, ತನ್ನ ಕಲಾತ್ಮಕ ಅಭಿರುಚಿ ಮತ್ತು ಸೌಂದರ್ಯಪ್ರಜ್ಞೆಯನ್ನು ಅಭಿವ್ಯಕ್ತಿಸುವ ಜಾಗವನ್ನಾಗಿ ರೂಪಿಸಿ",
+      "source": "ಪ್ರಜಾವಾಣಿ",
+      "forced_district": null,
+      "district": "uttara-kannada",
+      "districtKey": "uttara-kannada"
+    },
+    {
+      "title": "ಈ ಮನೆಯಂಗಳವೇ ಕಲಾತ್ಮಕ ಗ್ಯಾಲರಿ",
+      "url": "https://www.prajavani.net/art-culture/article-features/kumta-murur-shivamurthy-bhat-creative-courtyard-art-gallery-home-4459794",
       "published": "Sun, 13 Dec 2026 06:10:00 +0530",
       "summary": "ಮನೆಯ ಸೌಂದರ್ಯ ಹೆಚ್ಚಿಸುವಲ್ಲಿ ಮನೆಯಂಗಳಕ್ಕೂ ಮಹತ್ವದ ಪಾತ್ರವಿದೆ. ಆದರೆ ಅಂಗಳವನ್ನು ಕೇವಲ ಮನೆಯ ಒಂದು ಭಾಗವಾಗಿ ನೋಡದೆ, ತನ್ನ ಕಲಾತ್ಮಕ ಅಭಿರುಚಿ ಮತ್ತು ಸೌಂದರ್ಯಪ್ರಜ್ಞೆಯನ್ನು ಅಭಿವ್ಯಕ್ತಿಸುವ ಜಾಗವನ್ನಾಗಿ ರೂಪಿಸಿ",
       "source": "ಪ್ರಜಾವಾಣಿ",
@@ -97166,16 +97347,6 @@
       "districtKey": "hassan"
     },
     {
-      "title": "ವಾರಣಾಸಿಯಲ್ಲಿ ಹಾಲಿವುಡ್ ನಟಿ! 20 ವರ್ಷಗಳ ನಂತರ ಭಾರತಕ್ಕೆ ಬಂದ ಏಂಜಲೀನಾ ಜೋಲೀ",
-      "url": "https://kannada.news18.com/news/entertainment/hollywood-actress-angelina-jolie-visits-india-after-20-years-participates-in-ganga-arti-dvp-2541838.html",
-      "published": "2026-12-11T13:49:20+05:30",
-      "summary": "",
-      "source": "ನ್ಯೂಸ್18 ಕನ್ನಡ",
-      "forced_district": null,
-      "district": "vijayapura",
-      "districtKey": "vijayapura"
-    },
-    {
       "title": "ರಾಹು- ಚಂದ್ರ ಒಟ್ಟಾಗಿ ಗ್ರಹಣ ಯೋಗ: ನಾಳೆಯಿಂದ ಈ 3 ರಾಶಿಯವರು ಸ್ವಲ್ಪ ಜೋಪಾನ",
       "url": "https://vijaykarnataka.com/astrology/planets-in-retrograde/grahan-yog-2026-on-12-december-by-rahu-chandra-yuti-enhance-financial-crisis-of-simha-and-2-more-zodiac-sign-people/articleshow/136648016.cms",
       "published": "2026-12-11T13:48:37+05:30",
@@ -99147,16 +99318,6 @@
       "districtKey": "chamarajanagara"
     },
     {
-      "title": "ಬೆಂಗಳೂರು ಸೇರಿ ರಾಜ್ಯದ ಈ ಜಿಲ್ಲೆಗಳಲ್ಲಿ ಜನವರಿ ಎರಡನೇ ವಾರದವರೆಗೂ ಭಾರಿ ಚಳಿ ಮುನ್ಸೂಚನೆ",
-      "url": "https://kannada.oneindia.com/news/karnataka/karnataka-weather-cold-wave-to-continue-until-mid-january-in-state-bengaluru-temperature-may-drop-477261.html",
-      "published": "Fri, 11 Dec 2026 08:57:04 +0530",
-      "summary": "Karnataka Weather: ರಾಜ್ಯದ ಬಹುತೇಕ ಜಿಲ್ಲೆಗಳಲ್ಲಿ ದಿನದಿಂದ ದಿನಕ್ಕೆ ಒಣಹವೆ ಜೊತೆಗೆ ಬೆಳಗ್ಗೆ ಹಾಗೂ ಸಂಜೆ ಭಾರಿ ಚಳಿಯ ವಾತಾವರಣ ನಿರ್ಮಾಣವಾಗುತ್ತಿದೆ. ಹಾಗಾದ್ರೆ ಮುಂದಿನ ದಿನಗಳಲ್ಲಿ ಇದೇ ರೀತಿಯ ಹವಾಮಾನ ಮುಂದುವರ",
-      "source": "ಒನ್‌ಇಂಡಿಯಾ",
-      "forced_district": null,
-      "district": "hassan",
-      "districtKey": "hassan"
-    },
-    {
       "title": "ವಿನೇಶ್ ಫೋಗಟ್‌ಗೆ ಬಿಗ್ ಶಾಕ್: ದಿಗ್ಗಜ ಕುಸ್ತಿಪಟುವನ್ನು ಬ್ಯಾನ್ ಮಾಡಿದ WFI",
       "url": "https://kannada.asianetnews.com/sports/vinesh-phogat-suspended-six-months-wfi-reasons-kvn/articleshow-gdgfkhl",
       "published": "Fri, 11 Dec 2026 08:50:17 +0530",
@@ -99197,16 +99358,6 @@
       "districtKey": "_statewide"
     },
     {
-      "title": "ಬೆಂಗಳೂರಿನ ಲುಲು ಮಾಲ್‌ ಬಳಿ ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ಬಸ್‌ಗೆ ಖಾಸಗಿ ಬಸ್‌ ಡಿಕ್ಕಿ: ಎರಡು ಕಿ.ಮೀ. ಟ್ರಾಫಿಕ್‌ ಜಾಮ್‌",
-      "url": "https://hosadigantha.com/private-bus-rams-into-ksrtc-bus-near-lulu-mall-in-bengaluru-two-kilometer-traffic-jam/",
-      "published": "Fri, 11 Dec 2026 03:13:26 +0000",
-      "summary": "ಹೊಸದಿಗಂತ ಡಿಜಿಟಲ್‌ ಡೆಸ್ಕ್‌: ಬೆಂಗಳೂರಿನ ರಾಜಾಜಿನಗರದ ಲುಲು ಮಾಲ್‌ ಬಳಿ ಖಾಸಗಿ ಬಸ್‌ ಹಾಗೂ ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ಬಸ್‌ ನಡುವೆ ಅಪಘಾತ ಸಂಭವಿಸಿದ್ದು, ಎರಡು ಕಿಲೋಮೀಟರ್‌ಗಟ್ಟಲೆ ಟ್ರಾಫಿಕ್‌ ಜಾಮ್‌ ಉಂಟಾಗಿದೆ. ಅಪಘಾತದಲ್",
-      "source": "ಹೊಸ ದಿಗಂತ",
-      "forced_district": null,
-      "district": "hassan",
-      "districtKey": "hassan"
-    },
-    {
       "title": "RSS ಟಾರ್ಗೆಟ್ ಮಾಡುತ್ತಿಲ್ಲ, ಸರ್ಕಾರಿ ಜಾಗಗಳ ಸಮರ್ಪಕ ಬಳಕೆಯೇ ನಮ್ಮ ಗುರಿ: ವಿವಾದಿತ ವಿಧೇಯಕಗಳ ಪರ ಸಿಎಂ ಡಿಕೆಶಿ ಬ್ಯಾಟಿಂಗ್",
       "url": "https://www.kannadaprabha.com/karnataka/2026/Dec/11/cm-shivakumar-defends-bills-claims-karnataka-government-not-targeting-rss",
       "published": "2026-12-11T08:42:41+05:30",
@@ -99224,16 +99375,6 @@
       "forced_district": null,
       "district": "_statewide",
       "districtKey": "_statewide"
-    },
-    {
-      "title": "ಕೊನೆಗೂ ಬೈಕ್ ಟ್ಯಾಕ್ಸಿಗಳಿಗೆ ಪಾಲಿಸಿ ರೂಪಿಸಲು ಸರ್ಕಾರ ಸಿದ್ಧತೆ; 15 ದಿನಗಳಲ್ಲಿ ಹೊಸ ರೂಲ್ಸ್ ಜಾರಿ ಸಾಧ್ಯತೆ",
-      "url": "https://tv9kannada.com/karnataka/bengaluru/karnataka-bike-taxi-policy-new-rules-likely-in-15-days-300-bikes-seized-in-bengaluru-1271893.html",
-      "published": "Fri, 11 Dec 2026 08:35:20 +0530",
-      "summary": "ಕರ್ನಾಟಕದಲ್ಲಿ ಬೈಕ್ ಟ್ಯಾಕ್ಸಿಗಳಿಗೆ ಪ್ರತ್ಯೇಕ ಪಾಲಿಸಿ ರೂಪಿಸಲು ರಾಜ್ಯ ಸಾರಿಗೆ ಇಲಾಖೆ ಮುಂದಾಗಿದೆ. ಮುಂದಿನ 15 ದಿನಗಳಲ್ಲಿ ಹೊಸ ನಿಯಮ ಜಾರಿಯಾಗುವ ಸಾಧ್ಯತೆಯಿದೆ. ಈ ಸಂಬಂಧ ಆಟೋ, ಕ್ಯಾಬ್ ಚಾಲಕರ ಸಂಘಟನೆಗಳಿಂದ ಸಲಹೆ",
-      "source": "TV9 ಕನ್ನಡ",
-      "forced_district": null,
-      "district": "hassan",
-      "districtKey": "hassan"
     },
     {
       "title": "ನಕಲಿ ಸರ್ಕಾರಿ ಆ್ಯಪ್‌ಗಳ ಮೂಲಕ ಸೈಬರ್ ವಂಚನೆ: 8 ರಾಜ್ಯಗಳಲ್ಲಿ 49 ಮಂದಿ ಬಂಧನ",
@@ -99263,16 +99404,6 @@
       "source": "ಕನ್ನಡ ಪ್ರಭ",
       "district": "vijayanagara",
       "districtKey": "vijayanagara"
-    },
-    {
-      "title": "ಪ್ರಸಾದ ಕೊಡೋದಾಗಿ ಕರೆಸಿ ಕಾರು ಚಾಲಕನ ಕೊಲೆ – ನಾಲ್ವರು ಡೆಲಿವರಿ ಬಾಯ್ಸ್ ಅರೆಸ್ಟ್",
-      "url": "https://publictv.in/crime-news-car-driver-murdered-in-bengaluru-four-delivery-boys-arrested/",
-      "published": "Fri, 11 Dec 2026 03:01:21 +0000",
-      "summary": "ಬೆಂಗಳೂರು: ನಗರದ (Bengaluru) ಬೆಳ್ಳಂದೂರು ಪೊಲೀಸ್ ಠಾಣೆ ವ್ಯಾಪ್ತಿಯಲ್ಲಿ ನಡೆದಿದ್ದ ಕಾರು (Car) ಚಾಲಕ ವಿಜಯ್ ರಾವ್ ಕೊಲೆ ಪ್ರಕರಣವನ್ನು ಪೊಲೀಸರು ಭೇದಿಸಿದ್ದು, ನಾಲ್ವರು ಆರೋಪಿಗಳನ್ನು ಬಂಧಿಸಿದ್ದಾರೆ. ಶಿವಕುಮಾರ್",
-      "source": "ಪಬ್ಲಿಕ್ ಟಿವಿ",
-      "forced_district": null,
-      "district": "hassan",
-      "districtKey": "hassan"
     },
     {
       "title": "2027 ರ ಹೊಸ ವರ್ಷದಲ್ಲಿ ಸಿಂಹ ರಾಶಿಯವರಿಗೆ ಶನಿಯಿಂದ ಶುಭವೋ? ಅಶುಭವೋ?",
@@ -99314,16 +99445,6 @@
       "districtKey": "_statewide"
     },
     {
-      "title": "ಬೆಂಗಳೂರಿನಲ್ಲಿ ಚಳಿಯ ಅಬ್ಬರ, ದಟ್ಟ ಮಂಜಿಗೆ 78 ವಿಮಾನಗಳ ಹಾರಾಟ ವ್ಯತ್ಯಯ; ಡಿ.14ರವರೆಗೂ ಶೀತ ವಾತಾವರಣ!",
-      "url": "https://kannada.asianetnews.com/bengaluru-urban/bengaluru-weather-dense-fog-delays-78-flights-at-kempegowda-international-airport-gdp/articleshow-a2i0dcc",
-      "published": "Fri, 11 Dec 2026 08:14:34 +0530",
-      "summary": "ಬೆಂಗಳೂರು ದಟ್ಟ ಮಂಜಿನಿಂದಾಗಿ ಕೆಂಪೇಗೌಡ ಅಂತಾರಾಷ್ಟ್ರೀಯ ವಿಮಾನ ನಿಲ್ದಾಣದಲ್ಲಿ ಗುರುವಾರ ಬೆಳಗ್ಗೆ ವಿಮಾನಗಳ ಹಾರಾಟಕ್ಕೂ ಅಡ್ಡಿಯಾಗಿದೆ. ಗೋಚರತೆ ಪ್ರಮಾಣ ತೀವ್ರವಾಗಿ ಕುಸಿದ ಪರಿಣಾಮ ಒಟ್ಟು 78 ವಿಮಾನಗಳ ಸಂಚಾರದಲ್ಲಿ ",
-      "source": "ಏಷ್ಯಾನೆಟ್ ಸುವರ್ಣ",
-      "forced_district": null,
-      "district": "hassan",
-      "districtKey": "hassan"
-    },
-    {
       "title": "WEATHER | ಕರುನಾಡಿನಲ್ಲಿ ಚಳಿಗಾಲದ ಅಬ್ಬರ: ಉತ್ತರ, ದಕ್ಷಿಣ ಒಳನಾಡಿನಲ್ಲಿ ತಾಪಮಾನ ಭಾರೀ ಇಳಿಕೆ",
       "url": "https://hosadigantha.com/weather-winter-intensifies-in-karnataka-sharp-drop-in-temperatures-across-northern-and-southern-interior-regions/",
       "published": "Fri, 11 Dec 2026 02:44:20 +0000",
@@ -99352,16 +99473,6 @@
       "forced_district": null,
       "district": "dharwad",
       "districtKey": "dharwad"
-    },
-    {
-      "title": "ಬೆಂಗಳೂರಿನ ಲುಲು ಮಾಲ್ ಬಳಿ KSRTC ಬಸ್ಸಿಗೆ ಹಿಂಬದಿಯಿಂದ ಖಾಸಗಿ ಬಸ್‌ ಡಿಕ್ಕಿ- 2 ಕಿ.ಮೀ ಟ್ರಾಫಿಕ್‌ ಜಾಮ್‌",
-      "url": "https://publictv.in/rivate-bus-rear-ends-ksrtc-bus-near-bengalurus-lulu-mall-2-km-traffic-jam-reported/",
-      "published": "Fri, 11 Dec 2026 02:39:55 +0000",
-      "summary": "ಬೆಂಗಳೂರು: ನಗರದ ರಾಜಾಜಿನಗರದ ಲುಲು ಮಾಲ್(Lulu Mall) ಬಳಿ ಖಾಸಗಿ ಬಸ್‌ವೊಂದು ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ (KSRTC) ಬಸ್‌ಗೆ ಹಿಂಬದಿಯಿಂದ ಡಿಕ್ಕಿ ಹೊಡೆದ ಪರಿಣಾಮ ಸುಮಾರು 2 ಕಿಲೋಮೀಟರ್‌ನಷ್ಟು ಟ್ರಾಫಿಕ್ ಜಾಮ್(Traffic Jam) ",
-      "source": "ಪಬ್ಲಿಕ್ ಟಿವಿ",
-      "forced_district": null,
-      "district": "hassan",
-      "districtKey": "hassan"
     },
     {
       "title": "ಸಿಂದರೋವ್‌ಗೆ ವಿಶ್ವ ಚೆಸ್ ಪಟ್ಟ, ಭಾರತದ ಗುಕೇಶ್‌ ನಿರಾಸೆ",
@@ -109879,15 +109990,6 @@
       "districtKey": "_statewide"
     },
     {
-      "title": "ಸಿದ್ದರಾಮಯ್ಯ ರಾಜ್ಯದ ಶಾಶ್ವತ ಮುಖ್ಯಮಂತ್ರಿ: ಲಕ್ಷ್ಮಿ ಹೆಬ್ಬಾಳ್ಕರ್",
-      "url": "https://www.kannadaprabha.com/karnataka/2026/Dec/10/siddaramaiah-is-the-permanent-chief-minister-says-laxmi-hebbalkar",
-      "published": "2026-12-10T11:09:00+05:30",
-      "summary": "",
-      "source": "ಕನ್ನಡ ಪ್ರಭ",
-      "district": "bengaluru-urban",
-      "districtKey": "bengaluru-urban"
-    },
-    {
       "title": "ಹೃತಿಕ್ ರೋಷನ್ ಚಿತ್ರಕ್ಕೆ ಸ್ಫೂರ್ತಿಯಾದ ಶಿವಣ್ಣನ ಬ್ಲಾಕ್‌ಬಸ್ಟರ್ ಸಿನಿಮಾ! 25 ವಾರ ಓಡಿದ ಆ ಚಿತ್ರ ಯಾವುದು ಗೊತ್ತಾ?",
       "url": "https://kannada.asianetnews.com/sandalwood/rathasapthami-the-untold-story-of-shivarajkumars-1986-romantic-musical-hit/articleshow-ag7wg2m",
       "published": "Thu, 10 Dec 2026 11:08:07 +0530",
@@ -113087,16 +113189,6 @@
       "districtKey": "belagavi"
     },
     {
-      "title": "ಹುಕ್ಕೇರಿ: ಬೆಳಗಾವಿ ಜಿಲ್ಲಾ ವಿಭಜನೆಗೆ ನಿವೃತ್ತ ನ್ಯಾಯಾಧೀಶರ ಸಮಿತಿ ರಚಿಸಲು ರಮೇಶ ಕತ್ತಿ ಆಗ್ರಹ",
-      "url": "https://www.prajavani.net/district/belagavi/hukkeri-ramesh-katti-demands-retired-judge-committee-for-belagavi-district-bifurcation-4452611",
-      "published": "Thu, 10 Dec 2026 06:30:00 +0530",
-      "summary": "ಹುಕ್ಕೇರಿ: ಬೆಳಗಾವಿ ಜಿಲ್ಲಾ ವಿಭಜನೆ ಕುರಿತು ನಿವೃತ್ತ ನ್ಯಾಯಾಧೀಶರ ಸಮಿತಿ ರಚಿಸಿ, ಅದರ ವರದಿಯಾಧರಿಸಿ ಮುಖ್ಯಮಂತ್ರಿ ಡಿ.ಕೆ. ಶಿವಕುಮಾರ್‌ ಅವರು ನಿರ್ಣಯ ಕೈಗೊಳ್ಳಬೇಕು ಎಂದು ಮಾಜಿ ಸಂಸದ ರಮೇಶ ಕತ್ತಿ ಹೇಳಿದರು.",
-      "source": "ಪ್ರಜಾವಾಣಿ",
-      "forced_district": null,
-      "district": "belagavi",
-      "districtKey": "belagavi"
-    },
-    {
       "title": "ಹುಬ್ಬಳ್ಳಿ: ಸ್ವರ್ಣ ಕಪ್ ಕ್ರಿಕೆಟ್‌ ಟೂರ್ನಿ; ‘ಕ್ರಿಪ್ಟೊ ನೈಟ್ಸ್’ ತಂಡಕ್ಕೆ ಚಾಂಪಿಯನ್ ಪಟ್ಟ",
       "url": "https://www.prajavani.net/district/dharwad/hubballi-swarna-cup-cricket-tournament-crypto-knights-wins-trophy-4452806",
       "published": "Thu, 10 Dec 2026 06:30:00 +0530",
@@ -114981,16 +115073,6 @@
       "url": "https://www.prajavani.net/district/mysuru/hunsur-gurulinga-jangamadevara-matha-successor-ceremony-4453100",
       "published": "Thu, 10 Dec 2026 06:10:00 +0530",
       "summary": "ಹುಣಸೂರು: ಗುರುಲಿಂಗ ಜಂಗಮದೇವರ ಮಠದ ಉತ್ತರಾಧಿಕಾರಿ ಶಿಷ್ಯ ಸ್ವೀಕಾರ ಸಮಾರಂಭವನ್ನು ಮಠದ ಆವರಣದಲ್ಲಿ ಡಿ. 10ರಂದು ಬೆಳಗ್ಗೆ ಹಮ್ಮಿಕೊಳ್ಳಲಾಗಿದೆ .",
-      "source": "ಪ್ರಜಾವಾಣಿ",
-      "forced_district": null,
-      "district": "mysuru",
-      "districtKey": "mysuru"
-    },
-    {
-      "title": "ಮೈಸೂರು ಭಾಗದ ಜಿಲ್ಲೆಗಳಲ್ಲೂ ಪಿಡಿಒಗಳ ಸಾಮೂಹಿಕ ರಜೆ: ಡಿ.15ರವರೆಗೆ ಪ್ರತಿಭಟನೆ",
-      "url": "https://www.prajavani.net/district/mysuru/mysuru-region-panchayat-development-officers-mass-leave-protest-4452984",
-      "published": "Thu, 10 Dec 2026 06:10:00 +0530",
-      "summary": "ಮೈಸೂರು: ಮೈಸೂರು, ಚಾಮರಾಜನಗರ, ಕೊಡಗು, ಮಂಡ್ಯ ಹಾಗೂ ಹಾಸನ ಜಿಲ್ಲೆಗಳಲ್ಲೂ ಗ್ರಾಮ ಅಭಿವೃದ್ಧಿ ಅಧಿಕಾರಿಗಳು(ಪಿಡಿಒ) ಡಿಸೆಂಬರ್‌ 15ರವರೆಗೆ ಸಾಮೂಹಿಕ ರಜೆ ಹಾಕಿದ್ದಾರೆ. ಈ ಬಗ್ಗೆ ಆಯಾ ತಾಲ್ಲೂಕು ಇ.ಒಗಳಿಗೆ ಪತ್ರ ತಲುಪಿ",
       "source": "ಪ್ರಜಾವಾಣಿ",
       "forced_district": null,
       "district": "mysuru",
@@ -117324,26 +117406,6 @@
       "districtKey": "_statewide"
     },
     {
-      "title": "ಸೊಸೆ ಬಗ್ಗೆ ಆನಂದ ಗುರೂಜಿ ಸಿಟ್ಟಾಗಿದ್ದೇಕೆ? ಜಾತಿ ಕಾರಣಕ್ಕೆ ಮಗನ ಮದುವೆಗೆ ಅಡ್ಡಿಯಾಗಿದ್ರಾ ಜ್ಯೋತಿಷಿ?",
-      "url": "https://kannada.news18.com/news/state/anand-guruji-s-reaction-regarding-his-son-srinivas-and-daughter-in-law-varshitha-ach-2540899.html",
-      "published": "2026-12-09T18:37:41+05:30",
-      "summary": "",
-      "source": "ನ್ಯೂಸ್18 ಕನ್ನಡ",
-      "forced_district": null,
-      "district": "_statewide",
-      "districtKey": "_statewide"
-    },
-    {
-      "title": "ಟಾಟಾದ ಅತ್ಯಂತ ಐಷಾರಾಮಿ ಕಾರು ಹ್ಯಾರಿಯರ್‌ ಈಗ ಇನ್ನಷ್ಟು ಕಡಿಮೆ ಬೆಲೆಯಲ್ಲಿ, ಬಂಪರ್‌ ಡಿಸ್ಕೌಂಟ್‌ ಘೋಷಿಸಿದ ಕಂಪನಿ",
-      "url": "https://kannada.asianetnews.com/car-news/tata-harrier-ev-december-2026-discount-3-lakh-price-21-89-lakh-range-627-km-features-san/articleshow-1u9gxl9",
-      "published": "Wed, 09 Dec 2026 18:35:16 +0530",
-      "summary": "ಟಾಟಾ ಮೋಟಾರ್ಸ್ ತನ್ನ ಹ್ಯಾರಿಯರ್ ಇವಿ ಎಲೆಕ್ಟ್ರಿಕ್ ಎಸ್‌ಯುವಿ ಮೇಲೆ ₹3 ಲಕ್ಷದವರೆಗೆ ಬಂಪರ್ ರಿಯಾಯಿತಿ ಪ್ರಯೋಜನಗಳನ್ನು ಘೋಷಿಸಿದೆ. ₹21.89 ಲಕ್ಷ ಆರಂಭಿಕ ಬೆಲೆಯ ಈ ಕಾರಿನಲ್ಲಿ 75 kWh ಬ್ಯಾಟರಿ, 627 ಕಿ.ಮೀ.ವರೆಗೆ",
-      "source": "ಏಷ್ಯಾನೆಟ್ ಸುವರ್ಣ",
-      "forced_district": null,
-      "district": "_statewide",
-      "districtKey": "_statewide"
-    },
-    {
       "title": "ಮತಾಂತರ, ಗೋಹತ್ಯೆ ನಿಷೇಧ ಕಾಯ್ದೆ ರದ್ದತಿ ಬದಲು ಬಲಪಡಿಸಲು ಆಗ್ರಹಿಸಿ ಪ್ರತಿಭಟನೆ",
       "url": "https://www.prajavani.net/news/karnataka-news/vhp-protest-bidar-anti-conversion-cow-slaughter-act-2-4451540",
       "published": "Wed, 09 Dec 2026 18:35:04 +0530",
@@ -117352,26 +117414,6 @@
       "forced_district": null,
       "district": "bidar",
       "districtKey": "bidar"
-    },
-    {
-      "title": "ನಾಳೆ ಶೂಲ ಯೋಗ, ಸಿಂಹ ಸೇರಿ ಈ 5 ರಾಶಿಯವರ ಸುಖ-ಸಮೃದ್ಧಿಯ ಜೀವನ",
-      "url": "https://vijaykarnataka.com/astrology/astrological-remedies/thursday-10-december-2026-shula-yog-tremendous-wealth-and-luxury-for-simha-and-4-more-zodiac-sign-people/articleshow/136590608.cms",
-      "published": "2026-12-09T18:31:00+05:30",
-      "summary": "",
-      "source": "ವಿಜಯ ಕರ್ನಾಟಕ",
-      "forced_district": null,
-      "district": "_statewide",
-      "districtKey": "_statewide"
-    },
-    {
-      "title": "ಗಣೇಶ್‌ ಆತ್ಮಹತ್ಯೆ ಪ್ರಕರಣ: ಶಾಸಕ ವೇದವ್ಯಾಸ್‌ ಕಾಮತ್‌ಗೆ ನಿರೀಕ್ಷಣಾ ಜಾಮೀನು",
-      "url": "https://www.prajavani.net/news/karnataka-news/vedavyas-kamath-anticipatory-bail-ganesh-suicide-case-4451504",
-      "published": "Wed, 09 Dec 2026 18:23:21 +0530",
-      "summary": "ಆಟೊ ಚಾಲಕ ಗಣೇಶ್‌ ಆತ್ಮಹತ್ಯೆ ಪ್ರಕರಣದಲ್ಲಿ ಆರೋಪಿಯಾಗಿರುವ ಬಿಜೆಪಿ ಶಾಸಕ ವೇದವ್ಯಾಸ ಕಾಮತ್ ಅವರಿಗೆ ಜನಪ್ರತಿನಿಧಿಗಳ ನ್ಯಾಯಾಲಯ ಮಧ್ಯಂತರ ನಿರೀಕ್ಷಣಾ ಜಾಮೀನು ಮಂಜೂರು ಮಾಡಿದೆ.",
-      "source": "ಪ್ರಜಾವಾಣಿ",
-      "forced_district": null,
-      "district": "_statewide",
-      "districtKey": "_statewide"
     },
     {
       "title": "ಹುಗ್ಗಿ ಊಟ ಸವಿದಿದ್ದ ದಂಪತಿ ಬೆಳಗಾಗುವಷ್ಟರಲ್ಲಿ ಹೆಣ: ಗದಗನಲ್ಲಿ ಅಮಾವಾಸ್ಯೆ ರಾತ್ರಿ ನಡೆದಿದ್ದೇನು?",
@@ -125686,16 +125728,6 @@
       "districtKey": "dakshina-kannada"
     },
     {
-      "title": "ಧರ್ಮಸ್ಥಳ: ಸರ್ವಧರ್ಮ ಸಮ್ಮೇಳನ ಉದ್ಘಾಟಿಸಿದ ಸಂಸದ ತೇಜಸ್ವಿಸೂರ್ಯ",
-      "url": "https://www.prajavani.net/district/dakshina-kannada/dharmasthala-sarvadharma-sammelana-inaugurated-by-mp-tejasvi-surya-4447862",
-      "published": "Tue, 08 Dec 2026 06:30:00 +0530",
-      "summary": "ಉಜಿರೆ: ವ್ಯಕ್ತಿ, ಸಮಾಜ ಮತ್ತು ವಿಶ್ವವನ್ನೇ ಪೋಷಿಸುವ ತತ್ವವೇ ಧರ್ಮವಾಗಿದ್ದು, ಭಾರತದಲ್ಲಿ ಸನಾತ ಧರ್ಮದ ಪರಂಪರೆಯಲ್ಲಿ ನೈತಿಕತೆ ಜೊತೆಗೆ ವೈಚಾರಿಕ ಸ್ವಾತಂತ್ರ‍್ಯವೂ ಇದೆ ಎಂದು ಸಂಸದ ತೇಜಸ್ವಿಸೂರ್ಯ ಹೇಳಿದರು.",
-      "source": "ಪ್ರಜಾವಾಣಿ",
-      "forced_district": null,
-      "district": "dakshina-kannada",
-      "districtKey": "dakshina-kannada"
-    },
-    {
       "title": "ಉಡುಪಿ: ಪ್ರೌಢಶಾಲಾ ವಿದ್ಯಾರ್ಥಿಗಳ ಚಿಗುರು ಕನ್ನಡ ನಾಟಕ ಸ್ಪರ್ಧೆ ಉದ್ಘಾಟನೆ",
       "url": "https://www.prajavani.net/district/udupi/udupi-high-school-students-chiguru-kannada-drama-competition-inaugurated-4447804",
       "published": "Tue, 08 Dec 2026 06:30:00 +0530",
@@ -128293,16 +128325,6 @@
       "forced_district": "dharwad",
       "district": "dharwad",
       "districtKey": "dharwad"
-    },
-    {
-      "title": "ಭದ್ರಾವತಿಯಲ್ಲಿ ಅಗ್ನಿ ಅವಘಡ, ಮೂರು ಅಂಗಡಿಗಳು ಸಂಪೂರ್ಣ ಸುಟ್ಟು ಭಸ್ಮ",
-      "url": "https://shivamoggalive.com/taluk-news/bhadravathi/shops-blaze-mishap/",
-      "published": "Mon, 07 Dec 2026 13:00:00 +0000",
-      "summary": "Three shops near Basaveshwara Circle in Bhadravathi were gutted in a late-night fire, causing an estimated Rs 6 lakh loss. Firefighters extinguished the blaze. The post ಭದ್ರಾವತಿಯಲ್",
-      "source": "ಶಿವಮೊಗ್ಗ ಲೈವ್",
-      "forced_district": "shivamogga",
-      "district": "shivamogga",
-      "districtKey": "shivamogga"
     },
     {
       "title": "ಬಿಜೆಪಿ ಶಾಸಕ ಪ್ರಭು ಚೌಹಾಣ್​ ಪುತ್ರನಿಂದ ಶೂಟೌಟ್​: ಸ್ಫೋಟಕ ಮಾಹಿತಿ ಬಿಚ್ಚಿಟ್ಟ ಪ್ರತ್ಯಕ್ಷ‌ದರ್ಶಿ",
@@ -139100,16 +139122,6 @@
       "districtKey": "uttara-kannada"
     },
     {
-      "title": "ಮುಂಡಗೋಡ: ರಾಜ್ಯ ಸರ್ಕಾರದ ವೈಫಲ್ಯ ಖಂಡಿಸಿ ಬಿಜೆಪಿ ಪ್ರತಿಭಟನೆ",
-      "url": "https://www.prajavani.net/district/uttara-kannada/bjp-protest-in-mundgod-against-congress-government-failure-4433876",
-      "published": "Wed, 02 Dec 2026 06:25:00 +0530",
-      "summary": "ಮುಂಡಗೋಡ: ಪಟ್ಟಣದಲ್ಲಿ ರಾಜ್ಯ ಕಾಂಗ್ರೆಸ್ ಸರ್ಕಾರದ ಆಡಳಿತ ವೈಫಲ್ಯ ಖಂಡಿಸಿ ಬಿಜೆಪಿ ಮಂಡಲ ಕಾರ್ಯಕರ್ತರು, ಪದಾಧಿಕಾರಿಗಳು ಪ್ರತಿಭಟನೆ ನಡೆಸಿ, ತಹಶೀಲ್ದಾರ್‌ ಎಸ್.ಎ. ಪ್ರಸಾದ ಅವರಿಗೆ ಮಂಗಳವಾರ ಮನವಿ ಸಲ್ಲಿಸಿದರು.",
-      "source": "ಪ್ರಜಾವಾಣಿ",
-      "forced_district": null,
-      "district": "uttara-kannada",
-      "districtKey": "uttara-kannada"
-    },
-    {
       "title": "ಹಾನಗಲ್: ₹200 ಕೋಟಿ ವೆಚ್ಚದಲ್ಲಿ 20 ಸರ್ಕಾರಿ ಶಾಲೆಗಳ ಸುಧಾರಣೆ, ಶಾಸಕ ಶ್ರೀನಿವಾಸ ಮಾನೆ",
       "url": "https://www.prajavani.net/district/haveri/hanagal-government-schools-development-srinivas-mane-announcement-4433753",
       "published": "Wed, 02 Dec 2026 06:25:00 +0530",
@@ -146491,16 +146503,6 @@
       "districtKey": "ballari"
     },
     {
-      "title": "ಬಳ್ಳಾರಿ: ಮೂರು ದಿನಗಳ ಪೊಲೀಸ್ ವಾರ್ಷಿಕ ಕ್ರೀಡಾಕೂಟಕ್ಕೆ ಇಂದು ಚಾಲನೆ",
-      "url": "https://www.prajavani.net/district/ballari/ballari-annual-police-sports-meet-begins-4416001",
-      "published": "Tue, 24 Nov 2026 06:05:00 +0530",
-      "summary": "ಬಳ್ಳಾರಿ: ಕರ್ನಾಟಕ ರಾಜ್ಯ ಪೊಲೀಸ್ ಹಾಗೂ ಬಳ್ಳಾರಿ ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ಇಲಾಖೆಯ ವತಿಯಿಂದ ಹಮ್ಮಿಕೊಳ್ಳಲಾಗಿರುವ ‘ವಾರ್ಷಿಕ ಕ್ರೀಡಾಕೂಟ - 2026' ನವೆಂಬರ್ 25 ರಿಂದ ನವೆಂಬರ್ 27 ದವರೆಗೆ ನಗರದ ಡಿ.ಎ.ಆರ್. ಆವರಣದಲ್ಲಿರುವ ಜ",
-      "source": "ಪ್ರಜಾವಾಣಿ",
-      "forced_district": null,
-      "district": "ballari",
-      "districtKey": "ballari"
-    },
-    {
       "title": "ಅವರದ್ದೇ ಯಲಹಂಕ ಗೆಸ್ಟ್​ ಹೌಸ್​​ಗೆ ಪ್ರವೇಶಿದಂತೆ ಶರ್ಮಿಳಾಗೆ ನಿರ್ಬಂಧಿಸಿದ್ಯಾಕೆ? ಇಲ್ಲಿದೆ ಪ್ರಕರಣದ ಡಿಟೇಲ್ಸ್",
       "url": "https://tv9kannada.com/karnataka/devanahalli-court-restrains-ys-sharmila-from-entering-family-yelahanka-residence-here-is-details-what-is-the-case-1265672.html",
       "published": "Mon, 23 Nov 2026 16:10:59 +0530",
@@ -147804,7 +147806,7 @@
   "trending_tags": [
     {
       "tag": "ಬಿಜೆಪಿ",
-      "count": 304
+      "count": 302
     },
     {
       "tag": "ಕಾಂಗ್ರೆಸ್",
@@ -147828,11 +147830,11 @@
     },
     {
       "tag": "ಡಿಕೆ ಶಿವಕುಮಾರ್",
-      "count": 25
+      "count": 27
     },
     {
       "tag": "ಸಿದ್ದರಾಮಯ್ಯ",
-      "count": 24
+      "count": 23
     },
     {
       "tag": "ಚನ್ನಪಟ್ಟಣ",
