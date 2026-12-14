@@ -1,5 +1,5 @@
 # 🌟 SAMAGRA KARNATA & INDIA KNOWLEDGE BASE (ಸಮಗ್ರ ಕರ್ನಾಟಕ & ಭಾರತ ಜ್ಞಾನಕೋಶ)
-> **Generated:** 2026-12-14 10:22:46 IST  
+> **Generated:** 2026-12-14 10:52:35 IST  
 > **Source:** Karnata.in Official AI Knowledge Engine  
 > **Modules Included:** 7 Modules | 31 Districts | 240+ Taluks | 13 Dams | 1901-2026 Gold | 8 Jnanpith | 5 Guarantees  
 
@@ -1718,7 +1718,7 @@
 * **ಅಧಿಕೃತ ದಿನಾಂಕ:** 2026-12-14
 * **24K ಶುದ್ಧ ಚಿನ್ನ:** ₹12851 / 1 ಗ್ರಾಂ (₹128,510 / 10 ಗ್ರಾಂ)
 * **22K ಆಭರಣ ಚಿನ್ನ:** ₹11775 / 1 ಗ್ರಾಂ (₹94,200 / 8 ಗ್ರಾಂ 1 ಪವನ್)
-* **ಬೆಳ್ಳಿ (Silver 999):** ₹158.27 / 1 ಗ್ರಾಂ (₹158,270 / 1 ಕೆಜಿ)
+* **ಬೆಳ್ಳಿ (Silver 999):** ₹158.6 / 1 ಗ್ರಾಂ (₹158,600 / 1 ಕೆಜಿ)
 
 ---
 
@@ -1925,6 +1925,7 @@
     Shri. Harish G K, KAS (KN:2011), Assistant Secretary, Karnataka Public Sevice Commission, Bengaluru is transferred with effect from 03-12-2026 and posted until further orders as General Manager, Karnataka Food and Civil Supplies Corporation Limited, Bengaluru relieving Manjunath C N, KAS from additional charge.
 
     Shylaja Priyadarshini A M, KAS (KN:2015), Administrative Officer, Advocate General Office, Karnataka High Court, Bengaluru  is transferred with immediate effect and posted until further orders as Project Director, DPAR (e-Governance), Bengaluru .
+* **30-11-2026:** Ashok Teli, KAS (KN:2017), Joint Director (Administration), Department of Agriculture is transferred with immediate effect and posted until further orders as Administrative Officer, Advocate General Office, Karnataka High Court, Bengaluru . (ಆದೇಶ: DPAR 166 SKT 2026) — Ashok Teli, KAS (KN:2017), Joint Director (Administration), Department of Agriculture is transferred with immediate effect and posted until further orders as Administrative Officer, Advocate General Office, Karnataka High Court, Bengaluru .
 * **26-11-2026:** Sri. Anjum Parwez, IAS (KN:1994), Additional Chief Secretary to Government, Revenue Department, Bengaluru (ಆದೇಶ: e-DPAR 446 SAS 2026) — Sri. Anjum Parwez, IAS (KN:1994), Additional Chief Secretary to Government, Revenue Department, Bengaluru
 
 
@@ -2172,8 +2173,5 @@ Smt. Keerthana H.S., IAS (KN:2020), Managing Director, North Western Karnataka R
 Ms. Meenakshi Arya, IAS (KN:2023), Chief Executive Officer, Zilla Panchayat, Chikkamagaluru.
 * **25-09-2026:** ಶ್ರೀ ಸೋಮಶೇಖರ್ ಎಸ್.ಜೆ., ಭಾ.ಆ.ಸೇ (KN: 2017), ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ, ಜಿಲ್ಲಾ ಪಂಚಾಯತ್, ಕೊಡಗು ಜಿಲ್ಲೆ ಹುದ್ದೆಯ ಸಮವರ್ತಿತ ಪ್ರಭಾರ. (ಆದೇಶ: DPAR 338 SAS 2026) — ಶ್ರೀ ಸೋಮಶೇಖರ್ ಎಸ್.ಜೆ., ಭಾ.ಆ.ಸೇ (KN: 2017), ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ, ಜಿಲ್ಲಾ ಪಂಚಾಯತ್, ಕೊಡಗು ಜಿಲ್ಲೆ ಹುದ್ದೆಯ ಸಮವರ್ತಿತ ಪ್ರಭಾರ.
 * **25-09-2026:** Sri Umesh Kumar, IPS (KN: 1995) is placed in a concurrent charge of Director General of Police, Training. (ಆದೇಶ: e-DPAR 200 SPS 2026) — Sri Umesh Kumar, IPS (KN: 1995) is placed in a concurrent charge of Director General of Police, Training.
-* **24-09-2026:** Dr. Thrilok Chandra K.V., IAS (KN: 2007), concurrent charge of the post of Secretary to Government, Planning, Programme Monitoring and Statistics Department, Bengaluru. (ಆದೇಶ: DPAR 340 SAS 2026) — Dr. Thrilok Chandra K.V., IAS (KN: 2007), concurrent charge of the post of Secretary to Government, Planning, Programme Monitoring and Statistics Department, Bengaluru.
-
-Dr. Thrilok Chandra K.V., IAS (KN: 2007), concurrent charge of the post of Chief Evaluation Officer, Karnataka Monitoring and Evaluation Authority, Bengaluru.
 
 ---
