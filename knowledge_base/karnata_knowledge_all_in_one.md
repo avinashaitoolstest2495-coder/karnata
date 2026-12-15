@@ -1,5 +1,5 @@
 # 🌟 SAMAGRA KARNATA & INDIA KNOWLEDGE BASE (ಸಮಗ್ರ ಕರ್ನಾಟಕ & ಭಾರತ ಜ್ಞಾನಕೋಶ)
-> **Generated:** 2026-12-15 10:21:58 IST  
+> **Generated:** 2026-12-15 10:52:13 IST  
 > **Source:** Karnata.in Official AI Knowledge Engine  
 > **Modules Included:** 7 Modules | 31 Districts | 240+ Taluks | 13 Dams | 1901-2026 Gold | 8 Jnanpith | 5 Guarantees  
 
@@ -1718,7 +1718,7 @@
 * **ಅಧಿಕೃತ ದಿನಾಂಕ:** 2026-12-15
 * **24K ಶುದ್ಧ ಚಿನ್ನ:** ₹12796 / 1 ಗ್ರಾಂ (₹127,960 / 10 ಗ್ರಾಂ)
 * **22K ಆಭರಣ ಚಿನ್ನ:** ₹11725 / 1 ಗ್ರಾಂ (₹93,800 / 8 ಗ್ರಾಂ 1 ಪವನ್)
-* **ಬೆಳ್ಳಿ (Silver 999):** ₹155.35 / 1 ಗ್ರಾಂ (₹155,350 / 1 ಕೆಜಿ)
+* **ಬೆಳ್ಳಿ (Silver 999):** ₹155.92 / 1 ಗ್ರಾಂ (₹155,920 / 1 ಕೆಜಿ)
 
 ---
 
@@ -1907,10 +1907,11 @@
 
 ## 🔄 ಇತ್ತೀಚಿನ ಪ್ರಮುಖ ವರ್ಗಾವಣೆ ಆದೇಶಗಳು (Recent Transfer Orders):
 
+* **08-12-2026:** B C Shivananda Murthy, KAS (KN:2016), Additional Regional Commissioner (Admin), RC Office, Mysuru. is placed in additional charge with effect from 11-12-2026 and until further orders as Registrar (Administration), University of Mysore, Mysore. (ಆದೇಶ: DPAR 157 SKT 2026) — B C Shivananda Murthy, KAS (KN:2016), Additional Regional Commissioner (Admin), RC Office, Mysuru. is placed in additional charge with effect from 11-12-2026 and until further orders as Registrar (Administration), University of Mysore, Mysore.
 * **05-12-2026:** Sri. Anjum Parwez, IAS., (KN: 1994), concurrent charge of the post of Commissioner & Ex-officio Additional Chief Secretary  o Government, Rehabilitation & Resettlement, Bengaluru (ಆದೇಶ: e-DPAR 446 SAS 2026) — Sri. Anjum Parwez, IAS., (KN: 1994), concurrent charge of the post of Commissioner & Ex-officio Additional Chief Secretary  o Government, Rehabilitation & Resettlement, Bengaluru
 * **30-11-2026:** Sri. Mukul Jain, IAS (KN:2022), concurrent charge of the post of Deputy Commissioner, Gadag District (ಆದೇಶ: e-DPAR 448 SAS 2026) — Sri. Mukul Jain, IAS (KN:2022), concurrent charge of the post of Deputy Commissioner, Gadag District
-* **30-11-2026:** P Pramod, KAS (KN:2020), Special Assistant Commissioner, Land Tribunal, Udupi is transferred with immediate effect and posted until further orders as Project Director, IPGRS, Prajaseva Department.. (ಆದೇಶ: DPAR 166 SKT 2026) — P Pramod, KAS (KN:2020), Special Assistant Commissioner, Land Tribunal, Udupi is transferred with immediate effect and posted until further orders as Project Director, IPGRS, Prajaseva Department..
-* **30-11-2026:** Rudresh S Gali is Transferred to Commissioner, Hubballi-Dharwad City Corporation, Hubballi (ಆದೇಶ: DPAR 177 SKT 2026) — Rudresh S Gali is Transferred to Commissioner, Hubballi-Dharwad City Corporation, Hubballi
+* **30-11-2026:** Shri. Srinivas K R, KAS (KN:2022),  is transferred with immediate effect and posted until further orders as Special Land Aquisation Officer-07, Bengaluru Business Corridor, Bengaluru. (ಆದೇಶ: DPAR 166 SKT 2026) — Shri. Srinivas K R, KAS (KN:2022),  is transferred with immediate effect and posted until further orders as Special Land Aquisation Officer-07, Bengaluru Business Corridor, Bengaluru.
+* **30-11-2026:** Ashok Teli, KAS (KN:2017), Joint Director (Administration), Department of Agriculture is transferred with immediate effect and posted until further orders as Administrative Officer, Advocate General Office, Karnataka High Court, Bengaluru . (ಆದೇಶ: DPAR 166 SKT 2026) — Ashok Teli, KAS (KN:2017), Joint Director (Administration), Department of Agriculture is transferred with immediate effect and posted until further orders as Administrative Officer, Advocate General Office, Karnataka High Court, Bengaluru .
 * **30-11-2026:** Shravan Naik, KAS (KN:2020), Registrar (Administration), Rani Channamma University, Belagavi is placed in additional charge with immediate effect and until further orders as Special land Acquisition officer (SLAO), Hippparagi Barrage, Athani,Belagavi District. vice Raghu A E, KAS transferred. (ಆದೇಶ: DPAR 541 SKT 2026) — Shravan Naik, KAS (KN:2020), Registrar (Administration), Rani Channamma University, Belagavi is placed in additional charge with immediate effect and until further orders as Special land Acquisition officer (SLAO), Hippparagi Barrage, Athani,Belagavi District. vice Raghu A E, KAS transferred.
 * **30-11-2026:** Somappa Kadakol, KAS (KN:2017), Public Relations Officer, Tumkur City Corporation, Tumkuru is transferred with immediate effect and posted until further orders as Executive Director -03, Karnataka Skill Development Corporation (KSDC), Bengaluru . (ಆದೇಶ: DPAR 166 SKT 2026) — Somappa Kadakol, KAS (KN:2017), Public Relations Officer, Tumkur City Corporation, Tumkuru is transferred with immediate effect and posted until further orders as Executive Director -03, Karnataka Skill Development Corporation (KSDC), Bengaluru .
 
@@ -1925,7 +1926,8 @@
     Shri. Harish G K, KAS (KN:2011), Assistant Secretary, Karnataka Public Sevice Commission, Bengaluru is transferred with effect from 03-12-2026 and posted until further orders as General Manager, Karnataka Food and Civil Supplies Corporation Limited, Bengaluru relieving Manjunath C N, KAS from additional charge.
 
     Shylaja Priyadarshini A M, KAS (KN:2015), Administrative Officer, Advocate General Office, Karnataka High Court, Bengaluru  is transferred with immediate effect and posted until further orders as Project Director, DPAR (e-Governance), Bengaluru .
-* **30-11-2026:** Ashok Teli, KAS (KN:2017), Joint Director (Administration), Department of Agriculture is transferred with immediate effect and posted until further orders as Administrative Officer, Advocate General Office, Karnataka High Court, Bengaluru . (ಆದೇಶ: DPAR 166 SKT 2026) — Ashok Teli, KAS (KN:2017), Joint Director (Administration), Department of Agriculture is transferred with immediate effect and posted until further orders as Administrative Officer, Advocate General Office, Karnataka High Court, Bengaluru .
+* **30-11-2026:** P Pramod, KAS (KN:2020), Special Assistant Commissioner, Land Tribunal, Udupi is transferred with immediate effect and posted until further orders as Project Director, IPGRS, Prajaseva Department.. (ಆದೇಶ: DPAR 166 SKT 2026) — P Pramod, KAS (KN:2020), Special Assistant Commissioner, Land Tribunal, Udupi is transferred with immediate effect and posted until further orders as Project Director, IPGRS, Prajaseva Department..
+* **30-11-2026:** Rudresh S Gali is Transferred to Commissioner, Hubballi-Dharwad City Corporation, Hubballi (ಆದೇಶ: DPAR 177 SKT 2026) — Rudresh S Gali is Transferred to Commissioner, Hubballi-Dharwad City Corporation, Hubballi
 * **26-11-2026:** Sri. Anjum Parwez, IAS (KN:1994), Additional Chief Secretary to Government, Revenue Department, Bengaluru (ಆದೇಶ: e-DPAR 446 SAS 2026) — Sri. Anjum Parwez, IAS (KN:1994), Additional Chief Secretary to Government, Revenue Department, Bengaluru
 
 
@@ -2171,7 +2173,5 @@ Captain Dr. Rajendra K., IAS (KN:2010), Regional Commissioner, Bengaluru Divisio
 Smt. Keerthana H.S., IAS (KN:2020), Managing Director, North Western Karnataka Road Transport Corporation, Hubballi.
 
 Ms. Meenakshi Arya, IAS (KN:2023), Chief Executive Officer, Zilla Panchayat, Chikkamagaluru.
-* **25-09-2026:** ಶ್ರೀ ಸೋಮಶೇಖರ್ ಎಸ್.ಜೆ., ಭಾ.ಆ.ಸೇ (KN: 2017), ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ, ಜಿಲ್ಲಾ ಪಂಚಾಯತ್, ಕೊಡಗು ಜಿಲ್ಲೆ ಹುದ್ದೆಯ ಸಮವರ್ತಿತ ಪ್ರಭಾರ. (ಆದೇಶ: DPAR 338 SAS 2026) — ಶ್ರೀ ಸೋಮಶೇಖರ್ ಎಸ್.ಜೆ., ಭಾ.ಆ.ಸೇ (KN: 2017), ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ, ಜಿಲ್ಲಾ ಪಂಚಾಯತ್, ಕೊಡಗು ಜಿಲ್ಲೆ ಹುದ್ದೆಯ ಸಮವರ್ತಿತ ಪ್ರಭಾರ.
-* **25-09-2026:** Sri Umesh Kumar, IPS (KN: 1995) is placed in a concurrent charge of Director General of Police, Training. (ಆದೇಶ: e-DPAR 200 SPS 2026) — Sri Umesh Kumar, IPS (KN: 1995) is placed in a concurrent charge of Director General of Police, Training.
 
 ---
