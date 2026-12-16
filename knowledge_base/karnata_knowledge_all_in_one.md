@@ -1,5 +1,5 @@
 # 🌟 SAMAGRA KARNATA & INDIA KNOWLEDGE BASE (ಸಮಗ್ರ ಕರ್ನಾಟಕ & ಭಾರತ ಜ್ಞಾನಕೋಶ)
-> **Generated:** 2026-12-15 10:52:13 IST  
+> **Generated:** 2026-12-16 09:22:11 IST  
 > **Source:** Karnata.in Official AI Knowledge Engine  
 > **Modules Included:** 7 Modules | 31 Districts | 240+ Taluks | 13 Dams | 1901-2026 Gold | 8 Jnanpith | 5 Guarantees  
 
@@ -1715,10 +1715,10 @@
 
 # 💰 ಕರ್ನಾಟಕ ಚಿನ್ನ ಹಾಗೂ ಬೆಳ್ಳಿ ಲೈವ್ ದರ & 125 ವರ್ಷಗಳ ಇತಿಹಾಸ (Gold & Silver Analytics)
 
-* **ಅಧಿಕೃತ ದಿನಾಂಕ:** 2026-12-15
+* **ಅಧಿಕೃತ ದಿನಾಂಕ:** 2026-12-16
 * **24K ಶುದ್ಧ ಚಿನ್ನ:** ₹12796 / 1 ಗ್ರಾಂ (₹127,960 / 10 ಗ್ರಾಂ)
 * **22K ಆಭರಣ ಚಿನ್ನ:** ₹11725 / 1 ಗ್ರಾಂ (₹93,800 / 8 ಗ್ರಾಂ 1 ಪವನ್)
-* **ಬೆಳ್ಳಿ (Silver 999):** ₹155.92 / 1 ಗ್ರಾಂ (₹155,920 / 1 ಕೆಜಿ)
+* **ಬೆಳ್ಳಿ (Silver 999):** ₹155.94 / 1 ಗ್ರಾಂ (₹155,940 / 1 ಕೆಜಿ)
 
 ---
 
@@ -1817,7 +1817,7 @@
 
 ### vijayapura ಜಿಲ್ಲೆ:
 * **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ಡಾ|| ಆನಂದ್ ಕೆ
-* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಎಂ.ಬಿ.ನಾಗಠಾಣ
+* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಲಭ್ಯವಿಲ್ಲ
 * **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಶ್ರೀ ಆನಂದ್ ಪ್ರಕಾಶ್ ಮೀನಾ
 
 ### bidar ಜಿಲ್ಲೆ:
@@ -1907,6 +1907,8 @@
 
 ## 🔄 ಇತ್ತೀಚಿನ ಪ್ರಮುಖ ವರ್ಗಾವಣೆ ಆದೇಶಗಳು (Recent Transfer Orders):
 
+* **11-12-2026:** Shri. Siddeshwar N, KAS (KN:2012), Secretary, Karnataka Electricity Regulatory Commission, Bengaluru is transferred with immediate effect and posted until further orders as Additional Director-01, Departmrnt of Food, Civil Supplies and Consumer Affairs, Bangalore vice Shri. Patharaju V, KAS transferred. (ಆದೇಶ: DPAR 529 SKM 2026) — Shri. Siddeshwar N, KAS (KN:2012), Secretary, Karnataka Electricity Regulatory Commission, Bengaluru is transferred with immediate effect and posted until further orders as Additional Director-01, Departmrnt of Food, Civil Supplies and Consumer Affairs, Bangalore vice Shri. Patharaju V, KAS transferred.
+* **11-12-2026:** Shri. Veereshkumar, KAS (KN:2020), Assistant Commissioner, Sagara Sub Division, Sagara, Shivamogga District is transferred with immediate effect and posted until further orders as Assistant Commissioner- 1, Special Officer & Competetive Authority Office, (IMA & Buds Act), Bengaluru . (ಆದೇಶ: DPAR 529 SKM 2026) — Shri. Veereshkumar, KAS (KN:2020), Assistant Commissioner, Sagara Sub Division, Sagara, Shivamogga District is transferred with immediate effect and posted until further orders as Assistant Commissioner- 1, Special Officer & Competetive Authority Office, (IMA & Buds Act), Bengaluru .
 * **08-12-2026:** B C Shivananda Murthy, KAS (KN:2016), Additional Regional Commissioner (Admin), RC Office, Mysuru. is placed in additional charge with effect from 11-12-2026 and until further orders as Registrar (Administration), University of Mysore, Mysore. (ಆದೇಶ: DPAR 157 SKT 2026) — B C Shivananda Murthy, KAS (KN:2016), Additional Regional Commissioner (Admin), RC Office, Mysuru. is placed in additional charge with effect from 11-12-2026 and until further orders as Registrar (Administration), University of Mysore, Mysore.
 * **05-12-2026:** Sri. Anjum Parwez, IAS., (KN: 1994), concurrent charge of the post of Commissioner & Ex-officio Additional Chief Secretary  o Government, Rehabilitation & Resettlement, Bengaluru (ಆದೇಶ: e-DPAR 446 SAS 2026) — Sri. Anjum Parwez, IAS., (KN: 1994), concurrent charge of the post of Commissioner & Ex-officio Additional Chief Secretary  o Government, Rehabilitation & Resettlement, Bengaluru
 * **30-11-2026:** Sri. Mukul Jain, IAS (KN:2022), concurrent charge of the post of Deputy Commissioner, Gadag District (ಆದೇಶ: e-DPAR 448 SAS 2026) — Sri. Mukul Jain, IAS (KN:2022), concurrent charge of the post of Deputy Commissioner, Gadag District
@@ -2167,11 +2169,5 @@ Captain Dr. Rajendra K., IAS (KN:2010), Regional Commissioner, Bengaluru Divisio
 * **30-09-2026:** Smt. Nisha James, IPS (KN: 2013) Director, Integrated Child Protection Scheme (ICPS), Bengaluru. (ಆದೇಶ: e-DPAR 113 SPS 2026) — Smt. Nisha James, IPS (KN: 2013) Director, Integrated Child Protection Scheme (ICPS), Bengaluru.
 * **30-09-2026:** Pramila M K, KAS (KN:2016), Deputy Secretary (Admin), Kalaburgi City Corporation, Kalaburgi is placed in additional charge with immediate effect and until further orders as Additional Regional Commissioner, Office of the Regional Commissioner, Kalaburagi. (ಆದೇಶ: DPAR 143 SKM 2026) — Pramila M K, KAS (KN:2016), Deputy Secretary (Admin), Kalaburgi City Corporation, Kalaburgi is placed in additional charge with immediate effect and until further orders as Additional Regional Commissioner, Office of the Regional Commissioner, Kalaburagi.
 * **30-09-2026:** Binoy P K, KAS (KN:2017), Assistant Commissioner, Ramanagara Sub Division, Ramanagara  is placed in additional charge with immediate effect and until further orders as Managing Director, Karnataka Soaps and Detergents Limited, Bengaluru. (ಆದೇಶ: DPAR 110 SKM 2026) — Binoy P K, KAS (KN:2017), Assistant Commissioner, Ramanagara Sub Division, Ramanagara  is placed in additional charge with immediate effect and until further orders as Managing Director, Karnataka Soaps and Detergents Limited, Bengaluru.
-* **28-09-2026:** Shri. Ashok Dudagunti, KAS (KN:2010), Managing Director, Karnataka Maharshi Valmiki Development Corporation Limited, Bengaluru is placed in additional charge with immediate effect and until further orders as Managing Director Karnataka Medara Scheduled Tribes Nomadic Development Corporation Bangalore. (ಆದೇಶ: DPAR 415 SKT 2026) — Shri. Ashok Dudagunti, KAS (KN:2010), Managing Director, Karnataka Maharshi Valmiki Development Corporation Limited, Bengaluru is placed in additional charge with immediate effect and until further orders as Managing Director Karnataka Medara Scheduled Tribes Nomadic Development Corporation Bangalore.
-* **25-09-2026:** Sri. Nakul S.S., IAS (KN:2010), concurrent charge of the post of Secretary to Government, Department of Global Investment and Non-Resident Indian Affairs, Bengaluru in newly created post. (ಆದೇಶ: DPAR 332 SAS 2026) — Sri. Nakul S.S., IAS (KN:2010), concurrent charge of the post of Secretary to Government, Department of Global Investment and Non-Resident Indian Affairs, Bengaluru in newly created post.
-
-Smt. Keerthana H.S., IAS (KN:2020), Managing Director, North Western Karnataka Road Transport Corporation, Hubballi.
-
-Ms. Meenakshi Arya, IAS (KN:2023), Chief Executive Officer, Zilla Panchayat, Chikkamagaluru.
 
 ---
