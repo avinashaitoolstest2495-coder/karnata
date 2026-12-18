@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T10:30:04+05:30",
+  "last_updated": "2026-12-18T11:00:05+05:30",
   "date": "2026-12-18",
   "source": "ಜೋಸ್ ಆಲುಕ್ಕಾಸ್ ಕರ್ನಾಟಕ (Jos Alukkas Gold) & Dhan.co (Silver Live)",
   "silver_source": "https://dhan.co/silver-rates/",
@@ -10,12 +10,12 @@
     "18k_per_gram": 9560,
     "14k_per_gram": 7530,
     "pt950_per_gram": 5600,
-    "silver_per_gram": 155.74,
-    "silver_925_per_gram": 144.06,
+    "silver_per_gram": 155.61,
+    "silver_925_per_gram": 143.94,
     "rate_24k": 12742,
     "rate_22k": 11675,
     "rate_18k": 9560,
-    "silver_999": 155.74
+    "silver_999": 155.61
   },
   "baseGold": {
     "24": 12742,
@@ -29,32 +29,32 @@
     "18": 9580
   },
   "baseSilver": {
-    "999": 155.74,
-    "925": 144.06
+    "999": 155.61,
+    "925": 143.94
   },
   "yesterdaySilver": {
     "999": 158.35,
     "925": 146.47
   },
   "silver": {
-    "999_per_gram": 155.74,
-    "925_per_gram": 144.06,
-    "999_1kg": 155740,
-    "925_1kg": 144060
+    "999_per_gram": 155.61,
+    "925_per_gram": 143.94,
+    "999_1kg": 155610,
+    "925_1kg": 143940
   },
   "changes": {
     "24k": -27,
     "22k": -25,
     "18k": -20,
-    "silver_999": -2.61,
-    "silver_925": -2.61
+    "silver_999": -2.74,
+    "silver_925": -2.74
   },
   "change": {
     "24k": -27,
     "22k": -25,
     "18k": -20,
-    "silver_999": -2.61,
-    "silver_925": -2.61
+    "silver_999": -2.74,
+    "silver_925": -2.74
   },
   "cities": {
     "bangalore": {
@@ -68,14 +68,14 @@
       "gold_24k_yesterday": 12769,
       "gold_22k_10g": 116750,
       "gold_24k_10g": 127420,
-      "silver_per_gram": 155.74,
+      "silver_per_gram": 155.61,
       "silver_yesterday": 158.35,
-      "silver_per_kg": 155740,
-      "silver_1kg": 155740,
+      "silver_per_kg": 155610,
+      "silver_1kg": 155610,
       "change_24k": -27,
       "change_22k": -25,
       "change_18k": -20,
-      "change_silver": -2.61
+      "change_silver": -2.74
     },
     "mysore": {
       "name_kn": "ಮೈಸೂರು",
@@ -88,14 +88,14 @@
       "gold_24k_yesterday": 12769,
       "gold_22k_10g": 116750,
       "gold_24k_10g": 127420,
-      "silver_per_gram": 155.74,
+      "silver_per_gram": 155.61,
       "silver_yesterday": 158.35,
-      "silver_per_kg": 155740,
-      "silver_1kg": 155740,
+      "silver_per_kg": 155610,
+      "silver_1kg": 155610,
       "change_24k": -27,
       "change_22k": -25,
       "change_18k": -20,
-      "change_silver": -2.61
+      "change_silver": -2.74
     },
     "mangalore": {
       "name_kn": "ಮಂಗಳೂರು",
@@ -108,14 +108,14 @@
       "gold_24k_yesterday": 12769,
       "gold_22k_10g": 116750,
       "gold_24k_10g": 127420,
-      "silver_per_gram": 155.74,
+      "silver_per_gram": 155.61,
       "silver_yesterday": 158.35,
-      "silver_per_kg": 155740,
-      "silver_1kg": 155740,
+      "silver_per_kg": 155610,
+      "silver_1kg": 155610,
       "change_24k": -27,
       "change_22k": -25,
       "change_18k": -20,
-      "change_silver": -2.61
+      "change_silver": -2.74
     },
     "hubli_dharwad": {
       "name_kn": "ಹುಬ್ಬಳ್ಳಿ-ಧಾರವಾಡ",
@@ -128,14 +128,14 @@
       "gold_24k_yesterday": 12769,
       "gold_22k_10g": 116750,
       "gold_24k_10g": 127420,
-      "silver_per_gram": 155.74,
+      "silver_per_gram": 155.61,
       "silver_yesterday": 158.35,
-      "silver_per_kg": 155740,
-      "silver_1kg": 155740,
+      "silver_per_kg": 155610,
+      "silver_1kg": 155610,
       "change_24k": -27,
       "change_22k": -25,
       "change_18k": -20,
-      "change_silver": -2.61
+      "change_silver": -2.74
     },
     "belgaum": {
       "name_kn": "ಬೆಳಗಾವಿ",
@@ -148,14 +148,14 @@
       "gold_24k_yesterday": 12769,
       "gold_22k_10g": 116750,
       "gold_24k_10g": 127420,
-      "silver_per_gram": 155.74,
+      "silver_per_gram": 155.61,
       "silver_yesterday": 158.35,
-      "silver_per_kg": 155740,
-      "silver_1kg": 155740,
+      "silver_per_kg": 155610,
+      "silver_1kg": 155610,
       "change_24k": -27,
       "change_22k": -25,
       "change_18k": -20,
-      "change_silver": -2.61
+      "change_silver": -2.74
     },
     "kalaburagi": {
       "name_kn": "ಕಲಬುರಗಿ",
@@ -168,14 +168,14 @@
       "gold_24k_yesterday": 12769,
       "gold_22k_10g": 116750,
       "gold_24k_10g": 127420,
-      "silver_per_gram": 155.74,
+      "silver_per_gram": 155.61,
       "silver_yesterday": 158.35,
-      "silver_per_kg": 155740,
-      "silver_1kg": 155740,
+      "silver_per_kg": 155610,
+      "silver_1kg": 155610,
       "change_24k": -27,
       "change_22k": -25,
       "change_18k": -20,
-      "change_silver": -2.61
+      "change_silver": -2.74
     },
     "davangere": {
       "name_kn": "ದಾವಣಗೆರೆ",
@@ -188,14 +188,14 @@
       "gold_24k_yesterday": 12769,
       "gold_22k_10g": 116750,
       "gold_24k_10g": 127420,
-      "silver_per_gram": 155.74,
+      "silver_per_gram": 155.61,
       "silver_yesterday": 158.35,
-      "silver_per_kg": 155740,
-      "silver_1kg": 155740,
+      "silver_per_kg": 155610,
+      "silver_1kg": 155610,
       "change_24k": -27,
       "change_22k": -25,
       "change_18k": -20,
-      "change_silver": -2.61
+      "change_silver": -2.74
     },
     "shivamogga": {
       "name_kn": "ಶಿವಮೊಗ್ಗ",
@@ -208,14 +208,14 @@
       "gold_24k_yesterday": 12769,
       "gold_22k_10g": 116750,
       "gold_24k_10g": 127420,
-      "silver_per_gram": 155.74,
+      "silver_per_gram": 155.61,
       "silver_yesterday": 158.35,
-      "silver_per_kg": 155740,
-      "silver_1kg": 155740,
+      "silver_per_kg": 155610,
+      "silver_1kg": 155610,
       "change_24k": -27,
       "change_22k": -25,
       "change_18k": -20,
-      "change_silver": -2.61
+      "change_silver": -2.74
     },
     "tumakuru": {
       "name_kn": "ತುಮಕೂರು",
@@ -228,14 +228,14 @@
       "gold_24k_yesterday": 12769,
       "gold_22k_10g": 116750,
       "gold_24k_10g": 127420,
-      "silver_per_gram": 155.74,
+      "silver_per_gram": 155.61,
       "silver_yesterday": 158.35,
-      "silver_per_kg": 155740,
-      "silver_1kg": 155740,
+      "silver_per_kg": 155610,
+      "silver_1kg": 155610,
       "change_24k": -27,
       "change_22k": -25,
       "change_18k": -20,
-      "change_silver": -2.61
+      "change_silver": -2.74
     },
     "hassan": {
       "name_kn": "ಹಾಸನ",
@@ -248,14 +248,14 @@
       "gold_24k_yesterday": 12769,
       "gold_22k_10g": 116750,
       "gold_24k_10g": 127420,
-      "silver_per_gram": 155.74,
+      "silver_per_gram": 155.61,
       "silver_yesterday": 158.35,
-      "silver_per_kg": 155740,
-      "silver_1kg": 155740,
+      "silver_per_kg": 155610,
+      "silver_1kg": 155610,
       "change_24k": -27,
       "change_22k": -25,
       "change_18k": -20,
-      "change_silver": -2.61
+      "change_silver": -2.74
     },
     "udupi": {
       "name_kn": "ಉಡುಪಿ",
@@ -268,14 +268,14 @@
       "gold_24k_yesterday": 12769,
       "gold_22k_10g": 116750,
       "gold_24k_10g": 127420,
-      "silver_per_gram": 155.74,
+      "silver_per_gram": 155.61,
       "silver_yesterday": 158.35,
-      "silver_per_kg": 155740,
-      "silver_1kg": 155740,
+      "silver_per_kg": 155610,
+      "silver_1kg": 155610,
       "change_24k": -27,
       "change_22k": -25,
       "change_18k": -20,
-      "change_silver": -2.61
+      "change_silver": -2.74
     },
     "ballari": {
       "name_kn": "ಬಳ್ಳಾರಿ",
@@ -288,14 +288,14 @@
       "gold_24k_yesterday": 12769,
       "gold_22k_10g": 116750,
       "gold_24k_10g": 127420,
-      "silver_per_gram": 155.74,
+      "silver_per_gram": 155.61,
       "silver_yesterday": 158.35,
-      "silver_per_kg": 155740,
-      "silver_1kg": 155740,
+      "silver_per_kg": 155610,
+      "silver_1kg": 155610,
       "change_24k": -27,
       "change_22k": -25,
       "change_18k": -20,
-      "change_silver": -2.61
+      "change_silver": -2.74
     },
     "vijayapura": {
       "name_kn": "ವಿಜಯಪುರ",
@@ -308,14 +308,14 @@
       "gold_24k_yesterday": 12769,
       "gold_22k_10g": 116750,
       "gold_24k_10g": 127420,
-      "silver_per_gram": 155.74,
+      "silver_per_gram": 155.61,
       "silver_yesterday": 158.35,
-      "silver_per_kg": 155740,
-      "silver_1kg": 155740,
+      "silver_per_kg": 155610,
+      "silver_1kg": 155610,
       "change_24k": -27,
       "change_22k": -25,
       "change_18k": -20,
-      "change_silver": -2.61
+      "change_silver": -2.74
     },
     "bidar": {
       "name_kn": "ಬೀದರ್",
@@ -328,14 +328,14 @@
       "gold_24k_yesterday": 12769,
       "gold_22k_10g": 116750,
       "gold_24k_10g": 127420,
-      "silver_per_gram": 155.74,
+      "silver_per_gram": 155.61,
       "silver_yesterday": 158.35,
-      "silver_per_kg": 155740,
-      "silver_1kg": 155740,
+      "silver_per_kg": 155610,
+      "silver_1kg": 155610,
       "change_24k": -27,
       "change_22k": -25,
       "change_18k": -20,
-      "change_silver": -2.61
+      "change_silver": -2.74
     },
     "raichur": {
       "name_kn": "ರಾಯಚೂರು",
@@ -348,14 +348,14 @@
       "gold_24k_yesterday": 12769,
       "gold_22k_10g": 116750,
       "gold_24k_10g": 127420,
-      "silver_per_gram": 155.74,
+      "silver_per_gram": 155.61,
       "silver_yesterday": 158.35,
-      "silver_per_kg": 155740,
-      "silver_1kg": 155740,
+      "silver_per_kg": 155610,
+      "silver_1kg": 155610,
       "change_24k": -27,
       "change_22k": -25,
       "change_18k": -20,
-      "change_silver": -2.61
+      "change_silver": -2.74
     }
   },
   "history": [
@@ -3565,11 +3565,11 @@
       "gold22": 11675.0,
       "gold24": 12742,
       "gold18": 9560,
-      "silver999": 155.74,
+      "silver999": 155.61,
       "22k_per_gram": 11675.0,
       "24k_per_gram": 12742,
       "18k_per_gram": 9560,
-      "silver_per_gram": 155.74
+      "silver_per_gram": 155.61
     }
   ],
   "yearly_1901_2026": [
@@ -3807,12 +3807,12 @@
     {
       "year": 2026,
       "gold_10g": 127420,
-      "silver_10g": 1557.4,
-      "milestone": "🌟 ಜೋಸ್ ಆಲುಕ್ಕಾಸ್ ಕರ್ನಾಟಕ ಅಧಿಕೃತ ದರ (2026-12-18 · 24K: ₹12,742/g · 22K: ₹11,675/g · ಬೆಳ್ಳಿ: ₹155.74/g)",
+      "silver_10g": 1556.1,
+      "milestone": "🌟 ಜೋಸ್ ಆಲುಕ್ಕಾಸ್ ಕರ್ನಾಟಕ ಅಧಿಕೃತ ದರ (2026-12-18 · 24K: ₹12,742/g · 22K: ₹11,675/g · ಬೆಳ್ಳಿ: ₹155.61/g)",
       "gold_24k_per_gram": 12742,
       "gold_22k_per_gram": 11675,
       "gold_18k_per_gram": 9560,
-      "silver_per_gram": 155.74,
+      "silver_per_gram": 155.61,
       "gold_growth_x": 6795.7
     }
   ]
