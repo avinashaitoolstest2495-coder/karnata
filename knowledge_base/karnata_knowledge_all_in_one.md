@@ -1,5 +1,5 @@
 # 🌟 SAMAGRA KARNATA & INDIA KNOWLEDGE BASE (ಸಮಗ್ರ ಕರ್ನಾಟಕ & ಭಾರತ ಜ್ಞಾನಕೋಶ)
-> **Generated:** 2026-12-18 10:52:47 IST  
+> **Generated:** 2026-12-19 09:22:01 IST  
 > **Source:** Karnata.in Official AI Knowledge Engine  
 > **Modules Included:** 7 Modules | 31 Districts | 240+ Taluks | 13 Dams | 1901-2026 Gold | 8 Jnanpith | 5 Guarantees  
 
@@ -1715,10 +1715,10 @@
 
 # 💰 ಕರ್ನಾಟಕ ಚಿನ್ನ ಹಾಗೂ ಬೆಳ್ಳಿ ಲೈವ್ ದರ & 125 ವರ್ಷಗಳ ಇತಿಹಾಸ (Gold & Silver Analytics)
 
-* **ಅಧಿಕೃತ ದಿನಾಂಕ:** 2026-12-18
-* **24K ಶುದ್ಧ ಚಿನ್ನ:** ₹12742 / 1 ಗ್ರಾಂ (₹127,420 / 10 ಗ್ರಾಂ)
-* **22K ಆಭರಣ ಚಿನ್ನ:** ₹11675 / 1 ಗ್ರಾಂ (₹93,400 / 8 ಗ್ರಾಂ 1 ಪವನ್)
-* **ಬೆಳ್ಳಿ (Silver 999):** ₹156.14 / 1 ಗ್ರಾಂ (₹156,140 / 1 ಕೆಜಿ)
+* **ಅಧಿಕೃತ ದಿನಾಂಕ:** 2026-12-19
+* **24K ಶುದ್ಧ ಚಿನ್ನ:** ₹12753 / 1 ಗ್ರಾಂ (₹127,530 / 10 ಗ್ರಾಂ)
+* **22K ಆಭರಣ ಚಿನ್ನ:** ₹11685 / 1 ಗ್ರಾಂ (₹93,480 / 8 ಗ್ರಾಂ 1 ಪವನ್)
+* **ಬೆಳ್ಳಿ (Silver 999):** ₹156.91 / 1 ಗ್ರಾಂ (₹156,910 / 1 ಕೆಜಿ)
 
 ---
 
@@ -1730,7 +1730,7 @@
 * **2000:** ₹4,400.00 / 10g
 * **2010:** ₹18,500.00 / 10g
 * **2020:** ₹48,651.00 / 10g
-* **2026 (ಇಂದು):** ₹127,420 / 10g (**8,270 ಪಟ್ಟು ಏರಿಕೆ**)
+* **2026 (ಇಂದು):** ₹127,530 / 10g (**8,270 ಪಟ್ಟು ಏರಿಕೆ**)
 
 
 ---
@@ -1907,6 +1907,70 @@
 
 ## 🔄 ಇತ್ತೀಚಿನ ಪ್ರಮುಖ ವರ್ಗಾವಣೆ ಆದೇಶಗಳು (Recent Transfer Orders):
 
+* **17-12-2026:** Smt. Kavitha S. Mannikeri, IAS (KN: 2012) Commissioner for Sericulture Development and Director of Sericulture, Bengaluru (ಆದೇಶ: e-DPAR 460 SAS 2026) — Smt. Kavitha S. Mannikeri, IAS (KN: 2012) Commissioner for Sericulture Development and Director of Sericulture, Bengaluru 
+
+
+
+Smt. Swaroopa T.K., IAS (KN: 2012) Commissioner, Prajasewa Departtment, Bengaluru. 
+
+
+
+Smt. Shilpa Sharma, IAS (KN: 20.15) Controller of Examinations, Karnataka Public Service Commissioner (KPSC), Bengaluru 
+
+
+
+Smt. Preeti Gehlot, IAS (KN: 2016) Deputy Commissioner, Vijayanagara District, Vijayanagara. 
+
+
+
+Smt. Gayithri K.M., IAS (KN: 20.16) Deputy Commissioner, Gadag District. Gadag. 
+
+
+
+Smt. Poornima B.R., IAS (KN: 2016) Deputy Commissioner, Bidar District, Bidar
+
+
+
+Sri. Lokhande Snehal Sudhakar, IAS (KN: 2017) Deputy Commissioner, Udupi District, Udupi.
+* **16-12-2026:** Sri. Mohammad Mohsin, IAS (KN: 1996), Additional Chief Secretary to Government, Labour Department, Bengaluru (ಆದೇಶ: e-DPAR 363 SAS 2026) — Sri. Mohammad Mohsin, IAS (KN: 1996), Additional Chief Secretary to Government, Labour Department, Bengaluru
+
+
+
+Sri. Amlan Aditya Biswas, IAS (KN: 1997),Principal Secretary to Government, Planning, Programme Monitoring and  tatistics Department, Bengaluru
+
+
+
+Sri. Amlan Aditya Biswas, IASconcurrent charge of the post of Principal Secretary to Government, Kalyana Karnataka  Regional evelopment Department
+
+
+
+Sri. Naveen Raj Singh, IAS (KN: 1998), Principal Secretary to Government, Science and Technology Department, Bengaluru
+
+
+
+Sri. Subodh Yadav, IAS (KN: 1999), Principal
+
+Secretary to Government, Health and Family Welfare Department (Medical Education), Bengaluru
+
+
+
+Sri. Subodh Yadav, IASconcurrent charge of the post
+
+of Principal Secretaiy to Government, Department of Skill Development, Entrepreneurship and Livelihood, Bengaluru
+
+
+
+Dr. Ajay Nagabhushan M.N., IAS (KN:2004), Secretary to
+
+Government, Youth Empowerment 8b Sports Department, Bengaluru
+
+
+
+Sri. Manoz Jain, IAS (KN:2006), Secretary to Government (Textiles, Sugar and MSME), Commerce and Industries  Department, Bengaluru
+
+ 
+
+Smt. Rohini Sindhuri Dasari, IAS (KN:2009),Secretary to Government (Mines), Commerce and Industries  Department, Bengaluru.
 * **14-12-2026:** Smt. Anitha C, KAS (KN:2010), Managing Director, Mysore Electrical Industries Limited, Bengaluru is transferred with immediate effect and posted until further orders as Special DC, Land Records Modernization(MLR) Bhoomi Monitoring Cell, Revenue  Department, Bengaluru. (ಆದೇಶ: DPAR 180 SKT 2026) — Smt. Anitha C, KAS (KN:2010), Managing Director, Mysore Electrical Industries Limited, Bengaluru is transferred with immediate effect and posted until further orders as Special DC, Land Records Modernization(MLR) Bhoomi Monitoring Cell, Revenue  Department, Bengaluru.
 
     Nandini P M, KAS (KN:2016), Special land Acquisitin officer -06, BDA, Dr.V Shivarama Karanth Layout, Bengaluru  is transferred with immediate effect and posted until further orders as Managing Director, Mysore Electrical Industries Limited, Bengaluru vice Smt. Anitha C, KAS transferred.
@@ -1921,6 +1985,7 @@
     Smt. Roopa M J, KAS (KN:2012), Secretary, Sri Chamundeshwari Temple, Mysuru is transferred with immediate effect and posted until further orders as Registrar(Admin), Mysuru University, Mysuru .
 * **11-12-2026:** Shri. Siddeshwar N, KAS (KN:2012), Secretary, Karnataka Electricity Regulatory Commission, Bengaluru is transferred with immediate effect and posted until further orders as Additional Director-01, Departmrnt of Food, Civil Supplies and Consumer Affairs, Bangalore vice Shri. Patharaju V, KAS transferred. (ಆದೇಶ: DPAR 529 SKM 2026) — Shri. Siddeshwar N, KAS (KN:2012), Secretary, Karnataka Electricity Regulatory Commission, Bengaluru is transferred with immediate effect and posted until further orders as Additional Director-01, Departmrnt of Food, Civil Supplies and Consumer Affairs, Bangalore vice Shri. Patharaju V, KAS transferred.
 * **11-12-2026:** Shri. Veereshkumar, KAS (KN:2020), Assistant Commissioner, Sagara Sub Division, Sagara, Shivamogga District is transferred with immediate effect and posted until further orders as Assistant Commissioner- 1, Special Officer & Competetive Authority Office, (IMA & Buds Act), Bengaluru . (ಆದೇಶ: DPAR 529 SKM 2026) — Shri. Veereshkumar, KAS (KN:2020), Assistant Commissioner, Sagara Sub Division, Sagara, Shivamogga District is transferred with immediate effect and posted until further orders as Assistant Commissioner- 1, Special Officer & Competetive Authority Office, (IMA & Buds Act), Bengaluru .
+* **10-12-2026:** Sri. Prakash G T Nittali, IAS., (KN: 2018), concurrent charge of the post of Managing Director, Mysuru Paper Mills Limited (ಆದೇಶ: e-DPAR 455 SAS 2026) — Sri. Prakash G T Nittali, IAS., (KN: 2018), concurrent charge of the post of Managing Director, Mysuru Paper Mills Limited
 * **08-12-2026:** B C Shivananda Murthy, KAS (KN:2016), Additional Regional Commissioner (Admin), RC Office, Mysuru. is placed in additional charge with effect from 11-12-2026 and until further orders as Registrar (Administration), University of Mysore, Mysore. (ಆದೇಶ: DPAR 157 SKT 2026) — B C Shivananda Murthy, KAS (KN:2016), Additional Regional Commissioner (Admin), RC Office, Mysuru. is placed in additional charge with effect from 11-12-2026 and until further orders as Registrar (Administration), University of Mysore, Mysore.
 * **05-12-2026:** Sri. Anjum Parwez, IAS., (KN: 1994), concurrent charge of the post of Commissioner & Ex-officio Additional Chief Secretary  o Government, Rehabilitation & Resettlement, Bengaluru (ಆದೇಶ: e-DPAR 446 SAS 2026) — Sri. Anjum Parwez, IAS., (KN: 1994), concurrent charge of the post of Commissioner & Ex-officio Additional Chief Secretary  o Government, Rehabilitation & Resettlement, Bengaluru
 * **30-11-2026:** Sri. Mukul Jain, IAS (KN:2022), concurrent charge of the post of Deputy Commissioner, Gadag District (ಆದೇಶ: e-DPAR 448 SAS 2026) — Sri. Mukul Jain, IAS (KN:2022), concurrent charge of the post of Deputy Commissioner, Gadag District
@@ -2176,8 +2241,5 @@ Sri. Pankaj Kumar Pandey, IAS (KN:2000), concurrent charge of the post of Princi
 Smt. Salma K Fahim, IAS (KN:2006),  Secretary to Government, Minority Welfare Department, Bengaluru.
 
 Captain Dr. Rajendra K., IAS (KN:2010), Regional Commissioner, Bengaluru Division, Bengaluru
-* **01-10-2026:** Dr. Ragapriya R., IAS (KN: 2011), concurrent charge of the post of Director, Micro, Small and Medium Enterprises, Bengaluru (ಆದೇಶ: DPAR 353 SAS 2026) — Dr. Ragapriya R., IAS (KN: 2011), concurrent charge of the post of Director, Micro, Small and Medium Enterprises, Bengaluru
-* **30-09-2026:** Smt Gangu Bai Ramesh Manakar, IAS (KN 2012), Secretary, Karnataka Building and other Construction Workers Welfare Board, Bengaluru. (ಆದೇಶ: DPAR 113 SPS 2026) — Smt Gangu Bai Ramesh Manakar, IAS (KN 2012), Secretary, Karnataka Building and other Construction Workers Welfare Board, Bengaluru.
-* **30-09-2026:** Smt. Nisha James, IPS (KN: 2013) Director, Integrated Child Protection Scheme (ICPS), Bengaluru. (ಆದೇಶ: e-DPAR 113 SPS 2026) — Smt. Nisha James, IPS (KN: 2013) Director, Integrated Child Protection Scheme (ICPS), Bengaluru.
 
 ---
