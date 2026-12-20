@@ -1,5 +1,5 @@
 # 🌟 SAMAGRA KARNATA & INDIA KNOWLEDGE BASE (ಸಮಗ್ರ ಕರ್ನಾಟಕ & ಭಾರತ ಜ್ಞಾನಕೋಶ)
-> **Generated:** 2026-12-19 10:51:59 IST  
+> **Generated:** 2026-12-20 11:05:51 IST  
 > **Source:** Karnata.in Official AI Knowledge Engine  
 > **Modules Included:** 7 Modules | 31 Districts | 240+ Taluks | 13 Dams | 1901-2026 Gold | 8 Jnanpith | 5 Guarantees  
 
@@ -1715,7 +1715,7 @@
 
 # 💰 ಕರ್ನಾಟಕ ಚಿನ್ನ ಹಾಗೂ ಬೆಳ್ಳಿ ಲೈವ್ ದರ & 125 ವರ್ಷಗಳ ಇತಿಹಾಸ (Gold & Silver Analytics)
 
-* **ಅಧಿಕೃತ ದಿನಾಂಕ:** 2026-12-19
+* **ಅಧಿಕೃತ ದಿನಾಂಕ:** 2026-12-20
 * **24K ಶುದ್ಧ ಚಿನ್ನ:** ₹12753 / 1 ಗ್ರಾಂ (₹127,530 / 10 ಗ್ರಾಂ)
 * **22K ಆಭರಣ ಚಿನ್ನ:** ₹11685 / 1 ಗ್ರಾಂ (₹93,480 / 8 ಗ್ರಾಂ 1 ಪವನ್)
 * **ಬೆಳ್ಳಿ (Silver 999):** ₹156.91 / 1 ಗ್ರಾಂ (₹156,910 / 1 ಕೆಜಿ)
@@ -1750,160 +1750,160 @@
 
 ## 📍 31 ಜಿಲ್ಲೆಗಳ ಜಿಲ್ಲಾಧಿಕಾರಿಗಳು & ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿಗಳು (DCs & SPs):
 
-### koppal ಜಿಲ್ಲೆ:
-* **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ಶ್ರೀ ಸುರೇಶ್‌ ಬಿ. ಇಟ್ನಾಲ್‌
-* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಶ್ರೀ ಸಾಹಿಲ್ ಬಾಗ್ಲಾ
-* **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಶ್ರೀ ವರ್ನಿತ್ ನೇಗಿ
+### ಕೊಪ್ಪಳ ಜಿಲ್ಲೆ:
+* **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ಕೊಪ್ಪಳ ಜಿಲ್ಲಾಧಿಕಾರಿ
+* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಕೊಪ್ಪಳ ಎಸ್ಪಿ
+* **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಕೊಪ್ಪಳ ಜಿ.ಪಂ ಸಿಇಒ
 
-### mysuru ಜಿಲ್ಲೆ:
-* **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ಶ್ರೀ ಲಕ್ಷ್ಮೀಕಾಂತ ರೆಡ್ಡಿ ಜಿ
-* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಶ್ರೀ ಎಮ್. ಪುಟ್ಟಮಾದಯ್ಯ
-* **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಶ್ರೀ ಚಂದ್ರಶೇಖರ್‌ ಎನ್.
+### ಮೈಸೂರು ಜಿಲ್ಲೆ:
+* **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ಮೈಸೂರು ಜಿಲ್ಲಾಧಿಕಾರಿ
+* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಮೈಸೂರು ಎಸ್ಪಿ
+* **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಮೈಸೂರು ಜಿ.ಪಂ ಸಿಇಒ
 
-### bengaluru_urban ಜಿಲ್ಲೆ:
-* **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ಶ್ರೀ ಬಾಲಚಂದ್ರ ಎಸ್.‌ ಎನ್.‌
-* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಪ್ರವೀಣ್.ಕೆ.ಎನ್‌
-* **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಲಭ್ಯವಿಲ್ಲ
+### ಬೆಂಗಳೂರು ನಗರ ಜಿಲ್ಲೆ:
+* **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ಬೆಂಗಳೂರು ನಗರ ಜಿಲ್ಲಾಧಿಕಾರಿ
+* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಬೆಂಗಳೂರು ನಗರ ಎಸ್ಪಿ
+* **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಬೆಂಗಳೂರು ನಗರ ಜಿ.ಪಂ ಸಿಇಒ
 
-### bengaluru_rural ಜಿಲ್ಲೆ:
-* **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ಡಾ|| ಅನುರಾಧಾ ಕೆ.ಎನ್.‌
-* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಲಭ್ಯವಿಲ್ಲ
-* **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಡಾ|| ವಾಸಂತಿ ಅಮರ್‌ ಬಿ.ವಿ.
+### ಬೆಂಗಳೂರು ಗ್ರಾಮಾಂತರ ಜಿಲ್ಲೆ:
+* **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ಬೆಂಗಳೂರು ಗ್ರಾಮಾಂತರ ಜಿಲ್ಲಾಧಿಕಾರಿ
+* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಬೆಂಗಳೂರು ಗ್ರಾಮಾಂತರ ಎಸ್ಪಿ
+* **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಬೆಂಗಳೂರು ಗ್ರಾಮಾಂತರ ಜಿ.ಪಂ ಸಿಇಒ
 
-### belagavi ಜಿಲ್ಲೆ:
-* **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ಶ್ರೀ ಮೊಹಮ್ಮದ್ ರೋಶನ್
-* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಶ್ರೀ ಸಂದೀಪ್ ಪಾಟೀಲ್
-* **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಶ್ರೀ ರಾಹುಲ್ ಶಿಂಧೆ
+### ಬೆಳಗಾವಿ ಜಿಲ್ಲೆ:
+* **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ಬೆಳಗಾವಿ ಜಿಲ್ಲಾಧಿಕಾರಿ
+* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಬೆಳಗಾವಿ ಎಸ್ಪಿ
+* **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಬೆಳಗಾವಿ ಜಿ.ಪಂ ಸಿಇಒ
 
-### shivamogga ಜಿಲ್ಲೆ:
-* **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ಶ್ರೀ ಅಭಿಶೇಕ್ ವಿ
-* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಶ್ರೀ ಬಿ. ನಿಖಿಲ್
-* **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಶ್ರೀ ರಿಷಿ ಆನಂದ್
+### ಶಿವಮೊಗ್ಗ ಜಿಲ್ಲೆ:
+* **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ಶಿವಮೊಗ್ಗ ಜಿಲ್ಲಾಧಿಕಾರಿ
+* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಶಿವಮೊಗ್ಗ ಎಸ್ಪಿ
+* **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಶಿವಮೊಗ್ಗ ಜಿ.ಪಂ ಸಿಇಒ
 
-### udupi ಜಿಲ್ಲೆ:
-* **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ಶ್ರೀಮತಿ ಸ್ವರೂಪ ಟಿ.ಕೆ.
-* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಶ್ರೀ ಹರಿರಾಮ್ ಶಂಕರ್
-* **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಶ್ರೀ ಪ್ರತೀಕ್ ಬಯಾಲ್
+### ಉಡುಪಿ ಜಿಲ್ಲೆ:
+* **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ಉಡುಪಿ ಜಿಲ್ಲಾಧಿಕಾರಿ
+* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಉಡುಪಿ ಎಸ್ಪಿ
+* **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಉಡುಪಿ ಜಿ.ಪಂ ಸಿಇಒ
 
-### dakshina_kannada ಜಿಲ್ಲೆ:
-* **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ಶ್ರೀ ದರ್ಶನ್ ಹೆಚ್ ವಿ
-* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಶ್ರೀ ಎನ್. ಶಶಿ ಕುಮಾರ್
-* **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಶ್ರೀ ನರ್ವದೆ ವಿನಾಯಕ್‌ ಕಾರ್ಭಾರೀ
+### ದಕ್ಷಿಣ ಕನ್ನಡ ಜಿಲ್ಲೆ:
+* **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ದಕ್ಷಿಣ ಕನ್ನಡ ಜಿಲ್ಲಾಧಿಕಾರಿ
+* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ದಕ್ಷಿಣ ಕನ್ನಡ ಎಸ್ಪಿ
+* **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ದಕ್ಷಿಣ ಕನ್ನಡ ಜಿ.ಪಂ ಸಿಇಒ
 
-### kalaburagi ಜಿಲ್ಲೆ:
-* **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ರಾಯಪ್ಪ ಹುಣಸಗಿ
-* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಶ್ರೀ ಕುಲದೀಪ್ ಕುಮಾರ್ ಆರ್. ಜೈನ್
-* **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಶ್ರೀ ರಾಹುಲ್ ಶರಣಪ್ಪ ಸಂಕನೂರ್
+### ಕಲಬುರಗಿ ಜಿಲ್ಲೆ:
+* **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ಕಲಬುರಗಿ ಜಿಲ್ಲಾಧಿಕಾರಿ
+* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಕಲಬುರಗಿ ಎಸ್ಪಿ
+* **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಕಲಬುರಗಿ ಜಿ.ಪಂ ಸಿಇಒ
 
-### ballari ಜಿಲ್ಲೆ:
-* **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ಶ್ರೀ ನಾಗೇಂದ್ರ ಪ್ರಸಾದ್‌ ಕೆ.
-* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಡಾ|| ಸುಮನ್ ಡಿ. ಪೆನ್ನೇಕರ್
-* **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಶ್ರೀ ಮುಹಮ್ಮದ್‌ ಹಾರಿಸ್‌ ಸುಮೇರ್
+### ಬಳ್ಳಾರಿ ಜಿಲ್ಲೆ:
+* **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ಬಳ್ಳಾರಿ ಜಿಲ್ಲಾಧಿಕಾರಿ
+* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಬಳ್ಳಾರಿ ಎಸ್ಪಿ
+* **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಬಳ್ಳಾರಿ ಜಿ.ಪಂ ಸಿಇಒ
 
-### vijayanagara ಜಿಲ್ಲೆ:
-* **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ಶ್ರೀಮತಿ ಕವಿತಾ ಎಸ್ ಮನ್ನಿಕೇರಿ,
-* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಶ್ರೀಮತಿ ಜಾಹ್ನವಿ ಎಸ್
-* **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಶ್ರೀಮತಿ ಗರಿಮಾ ಪನ್ವರ್
+### ವಿಜಯನಗರ ಜಿಲ್ಲೆ:
+* **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ವಿಜಯನಗರ ಜಿಲ್ಲಾಧಿಕಾರಿ
+* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ವಿಜಯನಗರ ಎಸ್ಪಿ
+* **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ವಿಜಯನಗರ ಜಿ.ಪಂ ಸಿಇಒ
 
-### dharwad ಜಿಲ್ಲೆ:
-* **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ಶ್ರೀಮತಿ ಸ್ನೇಹಲ್ ಆರ್
-* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಶ್ರೀಮತಿ ಕೀರ್ತನ ಹೆಚ್.ಎಸ್.
-* **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಶ್ರೀ ಪಾಟೀಲ್ ಭುವನೇಶ್ ದೇವಿದಾಸ್
+### ಧಾರವಾಡ ಜಿಲ್ಲೆ:
+* **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ಧಾರವಾಡ ಜಿಲ್ಲಾಧಿಕಾರಿ
+* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಧಾರವಾಡ ಎಸ್ಪಿ
+* **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಧಾರವಾಡ ಜಿ.ಪಂ ಸಿಇಒ
 
-### bagalkote ಜಿಲ್ಲೆ:
-* **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ಶ್ರೀ ಸಂಗಪ್ಪ
-* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಶ್ರೀ ಸಿದ್ದಾರ್ಥ ಗೊಯಲ್
-* **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಶ್ರೀ ಗಜಾನನ ಬಾಲೆ
+### ಬಾಗಲಕೋಟೆ ಜಿಲ್ಲೆ:
+* **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ಬಾಗಲಕೋಟೆ ಜಿಲ್ಲಾಧಿಕಾರಿ
+* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಬಾಗಲಕೋಟೆ ಎಸ್ಪಿ
+* **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಬಾಗಲಕೋಟೆ ಜಿ.ಪಂ ಸಿಇಒ
 
-### vijayapura ಜಿಲ್ಲೆ:
-* **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ಡಾ|| ಆನಂದ್ ಕೆ
-* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಲಭ್ಯವಿಲ್ಲ
-* **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಶ್ರೀ ಆನಂದ್ ಪ್ರಕಾಶ್ ಮೀನಾ
+### ವಿಜಯಪುರ ಜಿಲ್ಲೆ:
+* **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ವಿಜಯಪುರ ಜಿಲ್ಲಾಧಿಕಾರಿ
+* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ವಿಜಯಪುರ ಎಸ್ಪಿ
+* **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ವಿಜಯಪುರ ಜಿ.ಪಂ ಸಿಇಒ
 
-### bidar ಜಿಲ್ಲೆ:
-* **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ಶ್ರೀಮತಿ ಶಿಲ್ಪಾ ಶರ್ಮಾ
-* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಶ್ರೀ ಪ್ರದೀಪ್ ಗುಂಟಿ
-* **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಶ್ರೀ ಗಿಟ್ಟೆ ಮಾಧವ್ ವಿಠ್ಠಲ್ ರಾವ್
+### ಬೀದರ್ ಜಿಲ್ಲೆ:
+* **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ಬೀದರ್ ಜಿಲ್ಲಾಧಿಕಾರಿ
+* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಬೀದರ್ ಎಸ್ಪಿ
+* **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಬೀದರ್ ಜಿ.ಪಂ ಸಿಇಒ
 
-### yadgir ಜಿಲ್ಲೆ:
-* **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ಲಭ್ಯವಿಲ್ಲ
-* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಶ್ರೀ ಪೃಥ್ವಿಕ್ ಶಂಕರ್
-* **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಶ್ರೀ ಜುಬಿನ್‌ ಮಹಾಪಾತ್ರ
+### ಯಾದಗಿರಿ ಜಿಲ್ಲೆ:
+* **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ಯಾದಗಿರಿ ಜಿಲ್ಲಾಧಿಕಾರಿ
+* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಯಾದಗಿರಿ ಎಸ್ಪಿ
+* **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಯಾದಗಿರಿ ಜಿ.ಪಂ ಸಿಇಒ
 
-### raichur ಜಿಲ್ಲೆ:
-* **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ಶ್ರೀಮತಿ ಪೂವಿತ ಎಸ್
-* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಶ್ರೀ ಅರುಣಾಗ್ಷು ಗಿರಿ
-* **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಶ್ರೀ ಈಶ್ವರ್ ಕುಮಾರ್ ಕಾಂದೂ
+### ರಾಯಚೂರು ಜಿಲ್ಲೆ:
+* **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ರಾಯಚೂರು ಜಿಲ್ಲಾಧಿಕಾರಿ
+* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ರಾಯಚೂರು ಎಸ್ಪಿ
+* **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ರಾಯಚೂರು ಜಿ.ಪಂ ಸಿಇಒ
 
-### gadag ಜಿಲ್ಲೆ:
-* **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ಡಾ|| ದುರಗೇಶ್
-* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಶ್ರೀ ಮಿಥುನ್ ಹೆಚ್  ಎನ್
-* **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಶ್ರೀ ಮುಕುಲ್‌ ಜೈನ್
+### ಗದಗ ಜಿಲ್ಲೆ:
+* **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ಗದಗ ಜಿಲ್ಲಾಧಿಕಾರಿ
+* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಗದಗ ಎಸ್ಪಿ
+* **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಗದಗ ಜಿ.ಪಂ ಸಿಇಒ
 
-### haveri ಜಿಲ್ಲೆ:
-* **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ಶ್ರೀ ವಿಜಯಮಹಾಂತೇಶ ಬಿ. ದಾನಮ್ಮನವರ್‌
-* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಶ್ರೀಮತಿ ಯಶೋಧ ವಂಟಗೋಡಿ
-* **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಶ್ರೀ ದಲ್ಜೀತ್‌ ಕುಮಾರ್
+### ಹಾವೇರಿ ಜಿಲ್ಲೆ:
+* **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ಹಾವೇರಿ ಜಿಲ್ಲಾಧಿಕಾರಿ
+* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಹಾವೇರಿ ಎಸ್ಪಿ
+* **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಹಾವೇರಿ ಜಿ.ಪಂ ಸಿಇಒ
 
-### uttara_kannada ಜಿಲ್ಲೆ:
-* **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ಶ್ರೀ ಭೊಯರ್ ಹರ್ಷಲ್ ನಾರಾಯಣರಾವ್
-* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಶ್ರೀ ದೀಪನ್ ಎಂ.ಎನ್
-* **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಡಾ|| ದಿಲೀಷ್‌ ಶಶಿ
+### ಉತ್ತರ ಕನ್ನಡ ಜಿಲ್ಲೆ:
+* **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ಉತ್ತರ ಕನ್ನಡ ಜಿಲ್ಲಾಧಿಕಾರಿ
+* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಉತ್ತರ ಕನ್ನಡ ಎಸ್ಪಿ
+* **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಉತ್ತರ ಕನ್ನಡ ಜಿ.ಪಂ ಸಿಇಒ
 
-### chikkamagaluru ಜಿಲ್ಲೆ:
-* **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ಶ್ರೀ ಭಂವರ್ ಸಿಂಗ್ ಮೀನಾ
-* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಶ್ರೀ ಜಿತೇಂದ್ರ ಕುಮಾರ್ ದಯಮಾ
-* **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಕು|| ಮಿನಾಕ್ಷಿ ಆರ್ಯ
+### ಚಿಕ್ಕಮಗಳೂರು ಜಿಲ್ಲೆ:
+* **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ಚಿಕ್ಕಮಗಳೂರು ಜಿಲ್ಲಾಧಿಕಾರಿ
+* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಚಿಕ್ಕಮಗಳೂರು ಎಸ್ಪಿ
+* **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಚಿಕ್ಕಮಗಳೂರು ಜಿ.ಪಂ ಸಿಇಒ
 
-### hassan ಜಿಲ್ಲೆ:
-* **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ಶ್ರೀಮತಿ ಕೆ ಎಸ್ ಲತಾಕುಮಾರಿ
-* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಶ್ರೀಮತಿ ಶುಭಾಂನ್ವಿತ
-* **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಶ್ರೀ ಶುಭಂ ಶುಕ್ಲ
+### ಹಾಸನ ಜಿಲ್ಲೆ:
+* **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ಹಾಸನ ಜಿಲ್ಲಾಧಿಕಾರಿ
+* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಹಾಸನ ಎಸ್ಪಿ
+* **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಹಾಸನ ಜಿ.ಪಂ ಸಿಇಒ
 
-### mandya ಜಿಲ್ಲೆ:
-* **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ಡಾ|| ಕುಮಾರ
-* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಡಾ|| ಶೋಭಾ ರಾಣಿ ವಿ.ಜೆ
-* **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಶ್ರೀಮತಿ ನಂದಿನಿ ಕೆ ಆರ್
+### ಮಂಡ್ಯ ಜಿಲ್ಲೆ:
+* **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ಮಂಡ್ಯ ಜಿಲ್ಲಾಧಿಕಾರಿ
+* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಮಂಡ್ಯ ಎಸ್ಪಿ
+* **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಮಂಡ್ಯ ಜಿ.ಪಂ ಸಿಇಒ
 
-### chamarajanagar ಜಿಲ್ಲೆ:
-* **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ಶ್ರೀಮತಿ ಶ್ರೀರೂಪ
-* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಶ್ರೀ ಮುತ್ತರಾಜು ಎಂ
-* **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಶ್ರೀಮತಿ ಆಕ್ರಿತಿ ಬನ್ಸಾಲ್
+### ಚಾಮರಾಜನಗರ ಜಿಲ್ಲೆ:
+* **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ಚಾಮರಾಜನಗರ ಜಿಲ್ಲಾಧಿಕಾರಿ
+* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಚಾಮರಾಜನಗರ ಎಸ್ಪಿ
+* **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಚಾಮರಾಜನಗರ ಜಿ.ಪಂ ಸಿಇಒ
 
-### tumakuru ಜಿಲ್ಲೆ:
-* **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ಶ್ರೀಮತಿ ಸುಭ ಕಲ್ಯಾಣ
-* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಧರ್ಮಪಾಲ್.ಎಸ್‌
-* **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಶ್ರೀಮತಿ ಆಶ್ವಿಜ ಬಿ ವಿ
+### ತುಮಕೂರು ಜಿಲ್ಲೆ:
+* **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ತುಮಕೂರು ಜಿಲ್ಲಾಧಿಕಾರಿ
+* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ತುಮಕೂರು ಎಸ್ಪಿ
+* **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ತುಮಕೂರು ಜಿ.ಪಂ ಸಿಇಒ
 
-### chitradurga ಜಿಲ್ಲೆ:
-* **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ಶ್ರೀಮತಿ ರಮ್ಯ ಎಸ್.‌
-* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಶ್ರೀ ಕುಶಾಲ್ ಚೌಕ್ಸಿ
-* **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಡಾ|| ಆಕಾಶ್ ಎಸ್
+### ಚಿತ್ರದುರ್ಗ ಜಿಲ್ಲೆ:
+* **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ಚಿತ್ರದುರ್ಗ ಜಿಲ್ಲಾಧಿಕಾರಿ
+* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಚಿತ್ರದುರ್ಗ ಎಸ್ಪಿ
+* **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಚಿತ್ರದುರ್ಗ ಜಿ.ಪಂ ಸಿಇಒ
 
-### davanagere ಜಿಲ್ಲೆ:
-* **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ಶ್ರೀ ಗಂಗಾಧರಸ್ವಾಮಿ ಜಿ.ಎಂ.
-* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಶ್ರೀ ಎನ್. ಸತೀಶ್ ಕುಮಾರ್
-* **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಕು|| ಸಾಹಿತ್ಯಾ ಎಂ. ಆಲದಕಟ್ಟಿ
+### ದಾವಣಗೆರೆ ಜಿಲ್ಲೆ:
+* **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ದಾವಣಗೆರೆ ಜಿಲ್ಲಾಧಿಕಾರಿ
+* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ದಾವಣಗೆರೆ ಎಸ್ಪಿ
+* **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ದಾವಣಗೆರೆ ಜಿ.ಪಂ ಸಿಇಒ
 
-### kolar ಜಿಲ್ಲೆ:
-* **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ಶ್ರೀ ಎಂ ಆರ್ ರವಿ ಕುಮಾರ್
-* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಶ್ರೀಮತಿ ಕನಿಕ ಸಿಕ್ರಿವಾಲ್
-* **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಶ್ರೀ ಪ್ರವೀಣ್ ಪಿ ಬಾಗೇವಾಡಿ
+### ಕೋಲಾರ ಜಿಲ್ಲೆ:
+* **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ಕೋಲಾರ ಜಿಲ್ಲಾಧಿಕಾರಿ
+* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಕೋಲಾರ ಎಸ್ಪಿ
+* **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಕೋಲಾರ ಜಿ.ಪಂ ಸಿಇಒ
 
-### chikkaballapura ಜಿಲ್ಲೆ:
-* **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ಶ್ರೀ ಪ್ರಭು ಜಿ.
-* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಶ್ರೀಮತಿ ಪದ್ಮಿನಿ ಸಾಹು
-* **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಡಾ|| ನವೀನ್ ಭಟ್ ವೈ
+### ಚಿಕ್ಕಬಳ್ಳಾಪುರ ಜಿಲ್ಲೆ:
+* **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ಚಿಕ್ಕಬಳ್ಳಾಪುರ ಜಿಲ್ಲಾಧಿಕಾರಿ
+* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಚಿಕ್ಕಬಳ್ಳಾಪುರ ಎಸ್ಪಿ
+* **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಚಿಕ್ಕಬಳ್ಳಾಪುರ ಜಿ.ಪಂ ಸಿಇಒ
 
-### ramanagara ಜಿಲ್ಲೆ:
-* **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ಶ್ರೀ ಯಶವಂತ್ ವಿ ಗುರುಕರ್
-* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಶ್ರೀ ರೋಹನ್ ಜಗದೀಶ್
-* **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಶ್ರೀ ಅನ್ಮೋಲ್ ಜೈನ್
+### ರಾಮನಗರ ಜಿಲ್ಲೆ:
+* **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ರಾಮನಗರ ಜಿಲ್ಲಾಧಿಕಾರಿ
+* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ರಾಮನಗರ ಎಸ್ಪಿ
+* **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ರಾಮನಗರ ಜಿ.ಪಂ ಸಿಇಒ
 
-### kodagu ಜಿಲ್ಲೆ:
-* **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ಶ್ರೀ ಸೋಮಶೇಖರ್‌ ಎಸ್.ಜೆ.
-* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಶ್ರೀ ಪವನ್ ನೆಜ್ಜೂರ್
-* **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಲಭ್ಯವಿಲ್ಲ
+### ಕೊಡಗು ಜಿಲ್ಲೆ:
+* **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ಕೊಡಗು ಜಿಲ್ಲಾಧಿಕಾರಿ
+* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಕೊಡಗು ಎಸ್ಪಿ
+* **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಕೊಡಗು ಜಿ.ಪಂ ಸಿಇಒ
 
 ## 🔄 ಇತ್ತೀಚಿನ ಪ್ರಮುಖ ವರ್ಗಾವಣೆ ಆದೇಶಗಳು (Recent Transfer Orders):
 
@@ -1983,12 +1983,15 @@ Smt. Rohini Sindhuri Dasari, IAS (KN:2009),Secretary to Government (Mines), Comm
     Dr. Rudresh S Ghali, KAS (KN:2010),  is transferred with immediate effect and posted until further orders as Managing Director, Hubli-Dharwad Smart city, Hubli.
 
     Smt. Roopa M J, KAS (KN:2012), Secretary, Sri Chamundeshwari Temple, Mysuru is transferred with immediate effect and posted until further orders as Registrar(Admin), Mysuru University, Mysuru .
+* **14-12-2026:** Shivaraju T S , KAS (KN:2026),  is transferred with effect from 18-12-2026 and posted until further orders as Deputy Director, Atal Ji Janasnehi Centre, Bengaluru. (ಆದೇಶ: DPAR 180 SKT 2026) — Shivaraju T S , KAS (KN:2026),  is transferred with effect from 18-12-2026 and posted until further orders as Deputy Director, Atal Ji Janasnehi Centre, Bengaluru.
 * **11-12-2026:** Shri. Siddeshwar N, KAS (KN:2012), Secretary, Karnataka Electricity Regulatory Commission, Bengaluru is transferred with immediate effect and posted until further orders as Additional Director-01, Departmrnt of Food, Civil Supplies and Consumer Affairs, Bangalore vice Shri. Patharaju V, KAS transferred. (ಆದೇಶ: DPAR 529 SKM 2026) — Shri. Siddeshwar N, KAS (KN:2012), Secretary, Karnataka Electricity Regulatory Commission, Bengaluru is transferred with immediate effect and posted until further orders as Additional Director-01, Departmrnt of Food, Civil Supplies and Consumer Affairs, Bangalore vice Shri. Patharaju V, KAS transferred.
 * **11-12-2026:** Shri. Veereshkumar, KAS (KN:2020), Assistant Commissioner, Sagara Sub Division, Sagara, Shivamogga District is transferred with immediate effect and posted until further orders as Assistant Commissioner- 1, Special Officer & Competetive Authority Office, (IMA & Buds Act), Bengaluru . (ಆದೇಶ: DPAR 529 SKM 2026) — Shri. Veereshkumar, KAS (KN:2020), Assistant Commissioner, Sagara Sub Division, Sagara, Shivamogga District is transferred with immediate effect and posted until further orders as Assistant Commissioner- 1, Special Officer & Competetive Authority Office, (IMA & Buds Act), Bengaluru .
 * **10-12-2026:** Sri. Prakash G T Nittali, IAS., (KN: 2018), concurrent charge of the post of Managing Director, Mysuru Paper Mills Limited (ಆದೇಶ: e-DPAR 455 SAS 2026) — Sri. Prakash G T Nittali, IAS., (KN: 2018), concurrent charge of the post of Managing Director, Mysuru Paper Mills Limited
 * **08-12-2026:** B C Shivananda Murthy, KAS (KN:2016), Additional Regional Commissioner (Admin), RC Office, Mysuru. is placed in additional charge with effect from 11-12-2026 and until further orders as Registrar (Administration), University of Mysore, Mysore. (ಆದೇಶ: DPAR 157 SKT 2026) — B C Shivananda Murthy, KAS (KN:2016), Additional Regional Commissioner (Admin), RC Office, Mysuru. is placed in additional charge with effect from 11-12-2026 and until further orders as Registrar (Administration), University of Mysore, Mysore.
 * **05-12-2026:** Sri. Anjum Parwez, IAS., (KN: 1994), concurrent charge of the post of Commissioner & Ex-officio Additional Chief Secretary  o Government, Rehabilitation & Resettlement, Bengaluru (ಆದೇಶ: e-DPAR 446 SAS 2026) — Sri. Anjum Parwez, IAS., (KN: 1994), concurrent charge of the post of Commissioner & Ex-officio Additional Chief Secretary  o Government, Rehabilitation & Resettlement, Bengaluru
+* **05-12-2026:** Tejaswini B, KAS (KN:2026),  is transferred with effect from 18-12-2026 and posted until further orders as Special Land Aquisition officer (SLAO), National Highway - 275, Bengaluru - Mysuru division, Ramanagara relieving Shri. Lokesh D S, KAS from additional charge. (ಆದೇಶ: DPAR 548 SKT 2026) — Tejaswini B, KAS (KN:2026),  is transferred with effect from 18-12-2026 and posted until further orders as Special Land Aquisition officer (SLAO), National Highway - 275, Bengaluru - Mysuru division, Ramanagara relieving Shri. Lokesh D S, KAS from additional charge.
 * **30-11-2026:** Sri. Mukul Jain, IAS (KN:2022), concurrent charge of the post of Deputy Commissioner, Gadag District (ಆದೇಶ: e-DPAR 448 SAS 2026) — Sri. Mukul Jain, IAS (KN:2022), concurrent charge of the post of Deputy Commissioner, Gadag District
+* **30-11-2026:** Parimala Krishnaji Deshpande, KAS (KN:2026),  is transferred with effect from 18-12-2026 and posted until further orders as Zonal Commissioner, Belagavi Muncipal Corporation, Belagavi. (ಆದೇಶ: DPAR 166 SKT 2026) — Parimala Krishnaji Deshpande, KAS (KN:2026),  is transferred with effect from 18-12-2026 and posted until further orders as Zonal Commissioner, Belagavi Muncipal Corporation, Belagavi.
 * **30-11-2026:** Shri. Srinivas K R, KAS (KN:2022),  is transferred with immediate effect and posted until further orders as Special Land Aquisation Officer-07, Bengaluru Business Corridor, Bengaluru. (ಆದೇಶ: DPAR 166 SKT 2026) — Shri. Srinivas K R, KAS (KN:2022),  is transferred with immediate effect and posted until further orders as Special Land Aquisation Officer-07, Bengaluru Business Corridor, Bengaluru.
 * **30-11-2026:** Ashok Teli, KAS (KN:2017), Joint Director (Administration), Department of Agriculture is transferred with immediate effect and posted until further orders as Administrative Officer, Advocate General Office, Karnataka High Court, Bengaluru . (ಆದೇಶ: DPAR 166 SKT 2026) — Ashok Teli, KAS (KN:2017), Joint Director (Administration), Department of Agriculture is transferred with immediate effect and posted until further orders as Administrative Officer, Advocate General Office, Karnataka High Court, Bengaluru .
 * **30-11-2026:** Shravan Naik, KAS (KN:2020), Registrar (Administration), Rani Channamma University, Belagavi is placed in additional charge with immediate effect and until further orders as Special land Acquisition officer (SLAO), Hippparagi Barrage, Athani,Belagavi District. vice Raghu A E, KAS transferred. (ಆದೇಶ: DPAR 541 SKT 2026) — Shravan Naik, KAS (KN:2020), Registrar (Administration), Rani Channamma University, Belagavi is placed in additional charge with immediate effect and until further orders as Special land Acquisition officer (SLAO), Hippparagi Barrage, Athani,Belagavi District. vice Raghu A E, KAS transferred.
@@ -2024,11 +2027,56 @@ Sri. Rajender Kumar Kataria, IAS (KN:1996), Additional Chief Secretary to Govern
 * **24-11-2026:** Santosh Kamagouda, KAS (KN:2017), Joint Commissioner, Bommanahalli Zone, Greater Bengaluru Authority, Bengaluru is transferred with immediate effect and posted until further orders as Chief Operating Officer, Bengaluru Solid Waste Management Limited, Greater Bengaluru Authority, Bengaluru. (ಆದೇಶ: DPAR 163 SKT 2026) — Santosh Kamagouda, KAS (KN:2017), Joint Commissioner, Bommanahalli Zone, Greater Bengaluru Authority, Bengaluru is transferred with immediate effect and posted until further orders as Chief Operating Officer, Bengaluru Solid Waste Management Limited, Greater Bengaluru Authority, Bengaluru.
 * **24-11-2026:** Shri. V S Banagara, KAS (KN:2022), Special Land Acquisition Officer, Upper Krishna Project, Jamakhandi, Bagalakot is transferred with immediate effect and posted until further orders as Assistant Secretary, Zilla Panchayat, Bellary. (ಆದೇಶ: DPAR 163 SKT 2026) — Shri. V S Banagara, KAS (KN:2022), Special Land Acquisition Officer, Upper Krishna Project, Jamakhandi, Bagalakot is transferred with immediate effect and posted until further orders as Assistant Secretary, Zilla Panchayat, Bellary.
 * **24-11-2026:** Shri. Prabhu Reddy, KAS (KN:2020), Assistant Commissioner, Sedam Sub Division, Sedam, Kalaburgi district is transferred with immediate effect and posted until further orders as Deputy Commissioner(Revenue) Kalaburagi City Corporation, Kalaburagi . (ಆದೇಶ: DPAR 163 SKT 2026) — Shri. Prabhu Reddy, KAS (KN:2020), Assistant Commissioner, Sedam Sub Division, Sedam, Kalaburgi district is transferred with immediate effect and posted until further orders as Deputy Commissioner(Revenue) Kalaburagi City Corporation, Kalaburagi .
+* **24-11-2026:** Nagayya, KAS (KN:2026),  is transferred with effect from 18-12-2026 and posted until further orders as Assistant Commissioner, Sedam Sub Division, Sedam, Kalaburgi district. (ಆದೇಶ: DPAR 163 SKT 2026) — Nagayya, KAS (KN:2026),  is transferred with effect from 18-12-2026 and posted until further orders as Assistant Commissioner, Sedam Sub Division, Sedam, Kalaburgi district.
+
+    Sanjeevkumar Dasar, KAS (KN:2026),  is transferred with effect from 18-12-2026 and posted until further orders as Assistant Commissioner, Hospet Sub Division, Vijayanagara District, Hosapete.
+
+    Naeem Unnisa R, KAS (KN:2026),  is transferred with effect from 18-12-2026 and posted until further orders as Under Secretary, Karnataka State Election Commission, Bengaluru.
+
+    Shruthi K , KAS (KN:2026),  is transferred with effect from 18-12-2026 and posted until further orders as Assistant Secretary Zilla Panchayath, Raichur..
+
+    Shruthi K , KAS (KN:2026),  is placed in additional charge with effect from 18-12-2026 and until further orders as SLAO. Munirabad-Mehaboobnagara Railway Line Project, Sindhanu, Raichuru District.ru..
+
+    Rashmi H J , KAS (KN:2026),  is transferred with effect from 18-12-2026 and posted until further orders as Registrar, Kuvempu University, Shivamogga.
+
+    Yerriswamy, KAS (KN:2026),  is transferred with effect from 18-12-2026 and posted until further orders as Project Director, DUDC, Gadag.
+* **24-11-2026:** Meghana G , KAS (KN:2026),  is transferred with effect from 18-12-2026 and posted until further orders as Special Land Acquisition Officer-3, Greater Bengaluru Development Authority, Bengaluru. (ಆದೇಶ: DPAR 163 SKT 2026) — Meghana G , KAS (KN:2026),  is transferred with effect from 18-12-2026 and posted until further orders as Special Land Acquisition Officer-3, Greater Bengaluru Development Authority, Bengaluru.
+
+    Nagamma, KAS (KN:2026),  is transferred with effect from 18-12-2026 and posted until further orders as Commissioner, Yadagiri City Corporation, Yadagiri..
 * **20-11-2026:** Smt. Shilpa M. IAS., (KN: 2017), concurrent charge of the post of Director (IT), Bengaluru Metropolitan Transport Corporation (BMTC), Bengaluru (ಆದೇಶ: e-DPAR 422 SAS 2026) — Smt. Shilpa M. IAS., (KN: 2017), concurrent charge of the post of Director (IT), Bengaluru Metropolitan Transport Corporation (BMTC), Bengaluru
 * **19-11-2026:** Sri. Iswar Kumar Kandoo, IAS., (KN: 2018), concurrent charge of the post of Commissioner, Raichur City Corporation, Raichur (ಆದೇಶ: e-DPAR 435 SAS 2026) — Sri. Iswar Kumar Kandoo, IAS., (KN: 2018), concurrent charge of the post of Commissioner, Raichur City Corporation, Raichur
 * **17-11-2026:** Dr. Girish Dilip Badole, IAS., (KN: 2018),  is placed in the concurrent charge of the post of Director (Science and Technology), Department of Electronics, IT, BT and S & T., Bengaluru. (ಆದೇಶ: DPAR 422 SAS 2026) — Dr. Girish Dilip Badole, IAS., (KN: 2018),  is placed in the concurrent charge of the post of Director (Science and Technology), Department of Electronics, IT, BT and S & T., Bengaluru.
 
 Smt. Aparna Ramesh, IAS., (KN: 2021),  is placed in the concurrent charge of the post of Director (IT), Bengaluru Metropolitan Transport Corporation (BMTC), Bengaluru
+* **17-11-2026:** Dr. G Viswanatha, KAS (KN:1998), Chief Administrative officer, Atal Bihari Vajapeyi Institute Medical College & Research, Bengaluru is placed in additional charge with effect from 18-12-2026 and until further orders as Registrar, Karnataka Sanskrit University, Bangalore relieving Shri. Devaraj A, KAS from additional charge. (ಆದೇಶ: DPAR 516 SKM 2026) — Dr. G Viswanatha, KAS (KN:1998), Chief Administrative officer, Atal Bihari Vajapeyi Institute Medical College & Research, Bengaluru is placed in additional charge with effect from 18-12-2026 and until further orders as Registrar, Karnataka Sanskrit University, Bangalore relieving Shri. Devaraj A, KAS from additional charge.
+
+    Priyadarshini V, KAS (KN:2016), Additional Deputy Commissioner, Chamarajanagar is placed in additional charge with effect from 18-12-2026 and until further orders as Registrar (Admin), Chamarajanagara University, Chamarajanagara.
+
+    Shri. Manjunath Dombar, KAS (KN:2017), Additional District Collector Bagalkot District Bagalkot is placed in additional charge with effect from 18-12-2026 and until further orders as Registrar (Admin), Bagalkot University, Bagalkote.
+
+    Jayalakshmi, KAS (KN:2017), Additional Deputy Commissioner & Additional District Magistrate (ADC), Kodagu District,Madikeri is placed in additional charge with effect from 18-12-2026 and until further orders as Registrar (Administration), Kodagu University, Kushalanagara, Madikeri District..
+
+    Dr. Nagaraja L, KAS (KN:2017), Additional Deputy Commissioner & Additional District Magistrate (ADC), Haveri  District, Haveri is placed in additional charge with effect from 18-12-2026 and until further orders as Registrar (Admin), Haveri University, Haveri.
+* **13-11-2026:** Shri. Jambagi Renukaprasad Dilip, KAS (KN:2011),  is transferred with effect from 18-12-2026 and posted until further orders as State Representative-1, Karnataka Appellate Tribunal, Bengaluru.. (ಆದೇಶ: DPAR 161 SKT 2026) — Shri. Jambagi Renukaprasad Dilip, KAS (KN:2011),  is transferred with effect from 18-12-2026 and posted until further orders as State Representative-1, Karnataka Appellate Tribunal, Bengaluru..
+
+    Prakash Nashi, KAS (KN:2026),  is transferred with effect from 18-12-2026 and posted until further orders as Zonal Commissioner-5, Hubballi-Dharwad Municipal Corporation, Dharwad.
+
+    Manjunath Munnolli, KAS (KN:2026),  is transferred with effect from 18-12-2026 and posted until further orders as Zonal Commissioner, South City Corporation, Belagavi.
+
+    Sidaray Bhosagi, KAS (KN:2026),  is transferred with effect from 18-12-2026 and posted until further orders as Rehabilitation Officer,  UKP, Bilagi, Bagalakote District..
+
+    Anjum Tabassum Lushkari, KAS (KN:2026),  is transferred with effect from 18-12-2026 and posted until further orders as Deputy Director Food and Civil supplies and Consumer Affairs Department Kalaburagi .
+* **13-11-2026:** Shri. G H Sathyanarayana, KAS (KN:2022),  is transferred with effect from 18-12-2026 and posted until further orders as Assistant Commissioner, Sagara Sub Division, Sagara, Shivamogga District. (ಆದೇಶ: DPAR 161 SKT 2026) — Shri. G H Sathyanarayana, KAS (KN:2022),  is transferred with effect from 18-12-2026 and posted until further orders as Assistant Commissioner, Sagara Sub Division, Sagara, Shivamogga District.
+
+    Dr. Mohan C Bhasme, KAS (KN:2026),  is transferred with effect from 18-12-2026 and posted until further orders as Special Land Acquisition Officer (SLAO), Belagavi Urban Development Authority, Belagavi.
+
+    Annarao, KAS (KN:2026),  is transferred with effect from 18-12-2026 and posted until further orders as General Manager (Admin & HR), GESCOM, Kalaburgi .
+
+    Dr. Nayana M , KAS (KN:2026),  is transferred with effect from 18-12-2026 and posted until further orders as Assistant Commissioner, Kolar Sub-Division, Kolar.
+
+    Suresh, KAS (KN:2026),  is transferred with effect from 18-12-2026 and posted until further orders as Special land acquisition officer (SLAO), Small and medium irrigation projects, Kalaburagi district,Kalburagi.
+
+    Santhosharani, KAS (KN:2026),  is transferred with effect from 18-12-2026 and posted until further orders as Chief Administrative Officer, Raichur Institute of Medical Sciences, Raichur.
 * **13-11-2026:** Kamala Bai B, KAS (KN:2017), Chief  Administrative Officer, AYUSH  Department, Bengaluru. is transferred with immediate effect and posted until further orders as Joint Director, Karnataka Municipal Data Society, Directorate of Municipal Administration, Rajajinagar, Bengaluru. (ಆದೇಶ: DPAR 161 SKT 2026) — Kamala Bai B, KAS (KN:2017), Chief  Administrative Officer, AYUSH  Department, Bengaluru. is transferred with immediate effect and posted until further orders as Joint Director, Karnataka Municipal Data Society, Directorate of Municipal Administration, Rajajinagar, Bengaluru.
 
 Parwati, KAS (KN:2017), Special Land Acquisition Officer, National Highway Authority of India (NHAI), Kalaburagi is transferred with immediate effect and posted until further orders as Special Land Acquisition Officer, Upper Krishna Project, Devadurga, Raichur.
@@ -2052,6 +2100,7 @@ Manjunath K KAS ( Jr.Scale) officer is transferred to Sub-Divisional Officer, Tu
 * **13-11-2026:** Shri. Rajkumar Jadav, KAS (KN:2022), Special Land Acquisition Officer (SLAO), National highway Authority of India (NHAI), Ramanagara is transferred with immediate effect and posted until further orders as Deputy General Manager, Karnataka Food and Civil Supplies Corporation Limited, Bengaluru . (ಆದೇಶ: DPAR 41 SKT 2026) — Shri. Rajkumar Jadav, KAS (KN:2022), Special Land Acquisition Officer (SLAO), National highway Authority of India (NHAI), Ramanagara is transferred with immediate effect and posted until further orders as Deputy General Manager, Karnataka Food and Civil Supplies Corporation Limited, Bengaluru .
 * **13-11-2026:** Shri. Islauddin Gadyal, KAS (KN:2010), Administrative Officer, KEA, Bengaluru  is transferred with immediate effect and posted until further orders as Commissioner, Mysuru Development Authority, (MDA) Mysuru relieving Mahesh B R, KAS from additional charge. (ಆದೇಶ: DPAR 167 SKT 2026) — Shri. Islauddin Gadyal, KAS (KN:2010), Administrative Officer, KEA, Bengaluru  is transferred with immediate effect and posted until further orders as Commissioner, Mysuru Development Authority, (MDA) Mysuru relieving Mahesh B R, KAS from additional charge.
 * **13-11-2026:** Smt. Noor Jahara Khanum, KAS (KN:2012), Additional Revenue Commissioner, Accounts Division, Revenue Commissionerate, Bengaluru. is transferred with immediate effect and posted until further orders as Managing Director, Dr. B R Ambedkar Development Corporation, Bengaluru. (ಆದೇಶ: DPAR 129 SKT 2026) — Smt. Noor Jahara Khanum, KAS (KN:2012), Additional Revenue Commissioner, Accounts Division, Revenue Commissionerate, Bengaluru. is transferred with immediate effect and posted until further orders as Managing Director, Dr. B R Ambedkar Development Corporation, Bengaluru.
+* **12-11-2026:** Rashmi G, KAS (KN:2012), Special Secretary, Karnataka Administrative  Reforms Commission-2, Bengaluru is placed in additional charge with effect from 18-12-2026 and until further orders as Program Director, State Scholarship Software and Web Portal Project, Centre for e-Governance, Bengaluru.. (ಆದೇಶ: DPAR 494 SKM 2026) — Rashmi G, KAS (KN:2012), Special Secretary, Karnataka Administrative  Reforms Commission-2, Bengaluru is placed in additional charge with effect from 18-12-2026 and until further orders as Program Director, State Scholarship Software and Web Portal Project, Centre for e-Governance, Bengaluru..
 * **11-11-2026:** Smt. Vidyakumari K., IAS., (KN: 2014), concurrent charge (ಆದೇಶ: e-DPAR 417 SAS 2026) — Smt. Vidyakumari K., IAS., (KN: 2014), concurrent charge
 
 of the post of Director of Public Instruction (Mid-Day Meal), Bengaluru
@@ -2072,6 +2121,7 @@ Sri. Bhoyar Marshal Narayanrao, IAS (KN: 2016), Deputy Commissioner, Uttara Kann
 
 
 Sri. Prakash G.T. Nittali, IAS (KN:2018), Deputy Commissioner, Shivamogga District
+* **04-11-2026:** Elisha Andrews, KAS (KN:2012), Program Director (ULMS), DPAR (e-Goveranance Center), Bengaluru is placed in additional charge with effect from 18-12-2026 and until further orders as Secretary, Karnataka State Minorities Commission, Bengaluru.. (ಆದೇಶ: DPAR 154 SKT 2026) — Elisha Andrews, KAS (KN:2012), Program Director (ULMS), DPAR (e-Goveranance Center), Bengaluru is placed in additional charge with effect from 18-12-2026 and until further orders as Secretary, Karnataka State Minorities Commission, Bengaluru..
 * **02-11-2026:** Dr. Nandhinidevi K., IAS (KN:2017), Additional Director, National Health Mission, Directorate of Health and Family Welfare Services, Bengaluru (ಆದೇಶ: e-DPAR 406 SAS 2026) — Dr. Nandhinidevi K., IAS (KN:2017), Additional Director, National Health Mission, Directorate of Health and Family Welfare Services, Bengaluru
 * **31-10-2026:** Shri. Sangappa, KAS (KN:2012), Zonal Joint Commissioner, Bengaluru West, Bruhat Bengaluru Mahanagara Palike (BBMP), Bengaluru is transferred with immediate effect and posted until further orders as Joint Director (Accreditation &Grants), Department of School Education (Pre Universitty), Bengaluru  vice Shri. Harshavardhana S J, KAS transferred. (ಆದೇಶ: DPAR 160 SKT 2026) — Shri. Sangappa, KAS (KN:2012), Zonal Joint Commissioner, Bengaluru West, Bruhat Bengaluru Mahanagara Palike (BBMP), Bengaluru is transferred with immediate effect and posted until further orders as Joint Director (Accreditation &Grants), Department of School Education (Pre Universitty), Bengaluru  vice Shri. Harshavardhana S J, KAS transferred.
 
@@ -2169,77 +2219,5 @@ Directorate of Sugar and Sugarcane Development, Belagavi
 Sri Govinda Reddy, IAS (KN 2013) shall continue in the concurrent charge of the
 
 post of Commissioner for Cane Development and Director of Sugar, Belagavi.
-* **17-10-2026:** Sri Krishna Bajpai, IAS (KN 2010) Member, Karnataka Appellate Tribunal, Bengaluru (ಆದೇಶ: DPAR 387 SAS 2026) — Sri Krishna Bajpai, IAS (KN 2010) Member, Karnataka Appellate Tribunal, Bengaluru 
-
-
-
-Smt. Latha R IAS (KN: 2012) Commissioner, Karnataka Housing Board, Bengaluru. 
-
-
-
-Smt. Archana M S., IAS (KN: 2012) Managing Director, Karnataka State Minerals Corporation Limited (KSMCL), Bengaluru. 
-
-
-
-Sri. Dayanada  K. A IAS (KN: 2012) Commissioner for Backward Classes, Bengaluru. 
-
-
-
-Sri. Venat Raja, IAS (KN: 2013) Managing Director, Karnataka Handlooms Development Corporation. 
-
-
-
-Sri. Venkatesh T IAS (KN: 2015) Director, Horticulture and Director, National Horticulture Mission, Bengaluru. 
-
-
-
-Sri. Ibrahim Maigur, IAS (KN: 2017) Commissioner for Cane Development and Director of sugar, Bengaluru 
-
-
-
-Smt. Mona Roat, IAS (KN: 2019) Additional Commissioner (Development), Bengaluru North City Corproation, Greater Bengaluru Area, Bengaluru.
-* **17-10-2026:** Smt. Sayeda Aisha, KAS (KN:2010), Additional District Commissioner & Additional District Magistrate (ADC), Bengaluru Rural District is transferred with immediate effect and posted until further orders as MANAGING DIRECTOR, KARNATAKA SMALL SCALE INDUSTRIES DEVELOPMENT COPORATION BENGALURU.. (ಆದೇಶ: DPAR 387 SAS 2026) — Smt. Sayeda Aisha, KAS (KN:2010), Additional District Commissioner & Additional District Magistrate (ADC), Bengaluru Rural District is transferred with immediate effect and posted until further orders as MANAGING DIRECTOR, KARNATAKA SMALL SCALE INDUSTRIES DEVELOPMENT COPORATION BENGALURU..
-* **15-10-2026:** Shri. Devaraj A, KAS (KN:2012), Commissioner, Department of Archeology Museums and Heritage, Mysore is transferred with immediate effect and posted until further orders as Joint Director (Administration), Directorate of Urban Land Transport, Urban Development Department. (ಆದೇಶ: DPAR 140 SKT 2026) — Shri. Devaraj A, KAS (KN:2012), Commissioner, Department of Archeology Museums and Heritage, Mysore is transferred with immediate effect and posted until further orders as Joint Director (Administration), Directorate of Urban Land Transport, Urban Development Department.  
-
-Dr. Shivaraju P, KAS (KN:2012), Additional Regional Commissioner (Admin), RC Office, Mysuru. is transferred with immediate effect and posted until further orders as Commissioner, Department of Archeology Museums and Heritage, Mysore vice Shri. Devaraj A, KAS transferred.
-
-Manjunath C N, KAS (KN:2015), General Manager, Karnataka Food and Civil Supplies Corporation Limited, Bengaluru is transferred with immediate effect and posted until further orders as Controller, Department for legal Metrology, Bengaluru.
-
-Rashmi G, KAS (KN:2012), Program Director, DPAR (e-Governance) is transferred with immediate effect and posted until further orders as Special Secretary, Karnataka Administrative  Reforms Commission-2, Bengaluru.
-
-Smt. Apoorva Bidari, KAS (KN:2020), Administrative Officer, Directorate of Electronics, Information Technology and Biotechnology, Bengaluru is transferred with immediate effect and posted until further orders as Chief General Manager, Mysuru Sales International Limited (MSIL), Bangalore vice Shri. Shobitha R, KAS transferred.
-* **12-10-2026:** Sri. Rishi Anand, IAS., (KN: 2020), concurrent charge of the post of Registrar (Admin), Kuvempu University, Shivamogga (ಆದೇಶ: DPAR 369 SAS 2026) — Sri. Rishi Anand, IAS., (KN: 2020), concurrent charge of the post of Registrar (Admin), Kuvempu University, Shivamogga
-* **12-10-2026:** Sri. Varnit Negi, IAS., (KN: 2019), concurrent charge of the post of Registrar (Admin), Koppal University, Koppal (ಆದೇಶ: DPAR 373 SAS 2026) — Sri. Varnit Negi, IAS., (KN: 2019), concurrent charge of the post of Registrar (Admin), Koppal University, Koppal
-* **09-10-2026:** Shri. Mahiboobi, KAS (KN:2022), Assistant Commissioner, Karnataka State Highway Development Project (KSHIP), Bengaluru is transferred with immediate effect and posted until further orders as Special Land Acquisition Officer, Karnataka Road Development Corporation Limited, Bengaluru. (ಆದೇಶ: DPAR 137 SKT 2025) — Shri. Mahiboobi, KAS (KN:2022), Assistant Commissioner, Karnataka State Highway Development Project (KSHIP), Bengaluru is transferred with immediate effect and posted until further orders as Special Land Acquisition Officer, Karnataka Road Development Corporation Limited, Bengaluru.      
-
- Dr. Manjunathaswamy B S, KAS (KN:2012), General manager (Admin), Karnataka State Finance Corporation, Bangalore is placed in additional charge with immediate effect and until further orders as Department of Global Investment and Non-Resident Indian Affairs, Bengaluru.  
-
-Nagaraju C, KAS (KN:2012), Special Land Acquisition Officer (SLAO), Karnataka State Road Development Corporation Limitted, Bengaluru is transferred with immediate effect and posted until further orders as Registrar, Karnataka Appellate Tribunal, Bangalore relieving Shri. Nagaraj R Singrer, KAS from additional charge.
-
-Ashok Teli, KAS (KN:2017), Additional Deputy Commissioner & Additional District Magistrate (ADC), Bagalakote District, Bagalakote is placed in additional charge with immediate effect and until further orders as Registrar, Bagalkot University, Jamkhandi.
-
-Smt. Rajashri Jainapur, KAS (KN:2006),  is transferred with immediate effect and posted until further orders as Secretary, Shree Renuka Yallamma Temple Development Authority, Yallammana Gudda, Savadatti, Belagavi District. relieving Shri. Prabhavati  Fakirpur, KAS from additional charge.
-* **06-10-2026:** Smt. Sushama Godbole, IAS (KN: 2008), Commissioner, Department of Public Libraries Bengaluru. (ಆದೇಶ: DPAR 309 SAS 2026) — Smt. Sushama Godbole, IAS (KN: 2008), Commissioner, Department of Public Libraries Bengaluru.
-
-Sri. Vasantha Kumar P, IAS (KN 2012), Director, Micro Small and Medium Enterprises, Commerce and Industries Department.
-
-Sri. Nagaraja N.M., IAS (KN: 2016), Commissioner, Social Welfare Department, Bengaluru.
-
-Smt. Aakriti  Bansal, IAS (KN: 2018), Chief Executive Officer, Zilla Panchayat, Chamarajanagar Dist.
-
-Chamarajanagara.
-* **05-10-2026:** Roopa B R, KAS (KN:2012),  is transferred with immediate effect and posted until further orders as Project Director, District Urban Development Cell (DUDC), Mysuru  vice Priyadarshini V, KAS transferred. (ಆದೇಶ: DPAR 133 SKM 2026) — Roopa B R, KAS (KN:2012),  is transferred with immediate effect and posted until further orders as Project Director, District Urban Development Cell (DUDC), Mysuru  vice Priyadarshini V, KAS transferred.
-
-      Priyadarshini V, KAS (KN:2016), Project Director, District Urban Development Cell (DUDC), Mysuru  is transferred with immediate effect and posted until further orders as Additional Deputy Commissioner, Chamarajanagar.
-* **03-10-2026:** Dr. Ragapriya R., IAS (KN: 2011),  concurrent charge of the post of Managing Director, Karnataka State Small Industries Development Corporation, Bengaluru (ಆದೇಶ: DPAR 356 SAS 2026) — Dr. Ragapriya R., IAS (KN: 2011),  concurrent charge of the post of Managing Director, Karnataka State Small Industries Development Corporation, Bengaluru
-* **03-10-2026:** Sri. Amlan Aditya Biswas, IAS (KN:1997),  Principal Secretary to Government, Labour Department, Bengaluru. (ಆದೇಶ: DPAR 342 SAS 2026) — Sri. Amlan Aditya Biswas, IAS (KN:1997),  Principal Secretary to Government, Labour Department, Bengaluru.
-
-Sri. Pankaj Kumar Pandey, IAS (KN:2000),  Principal Secretary to Government, Rural Development and Panchayat Raj Department, Bengaluru.
-
-Sri. Pankaj Kumar Pandey, IAS (KN:2000), concurrent charge of the post of Principal Secretary to Government, DPAR (e-Governance), Bengaluru.
-
-Smt. Salma K Fahim, IAS (KN:2006),  Secretary to Government, Minority Welfare Department, Bengaluru.
-
-Captain Dr. Rajendra K., IAS (KN:2010), Regional Commissioner, Bengaluru Division, Bengaluru
 
 ---
