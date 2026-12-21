@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-20T11:05:50.121793",
+  "updated_at": "2026-12-21T09:45:11.320512",
   "total_active_alerts": 1,
   "feed": [
     {
-      "id": "GOLD-RATE-2026122010",
-      "alert_level": "gold_steady",
+      "id": "GOLD-RATE-2026122110",
+      "alert_level": "gold_drop",
       "target_district": "all",
       "target_district_kn": "ಕರ್ನಾಟಕ ರಾಜ್ಯಾದ್ಯಂತ",
-      "title": "🪙 ಇಂದಿನ 10 AM ಚಿನ್ನ-ಬೆಳ್ಳಿ ಲೈವ್ ದರ ಪ್ರಕಟ: 24K ₹12,753 | 22K ₹11,685",
-      "body": "ಕರ್ನಾಟಕ ಬುಲಿಯನ್ ಮಾರುಕಟ್ಟೆ: ಇಂದು 22K ಆಭರಣ ಚಿನ್ನ ₹11,685/ಗ್ರಾಂ, ಬೆಳ್ಳಿ ₹156.91/ಗ್ರಾಂ ನಲ್ಲಿ ಸ್ಥಿರವಾಗಿದೆ. ಇಂದಿನ ಒಡವೆ ವೆಚ್ಚ ಲೆಕ್ಕ ಹಾಕಿ ➔",
+      "title": "🪙 ಇಂದಿನ ಚಿನ್ನದ ದರದಲ್ಲಿ ಭಾರಿ ಇಳಿಕೆ! ₹44 ಕುಸಿತ — ಖರೀದಿಗೆ ಸುವರ್ಣಾವಕಾಶ?",
+      "body": "10 AM ಲೈವ್ ಅಪ್ಡೇಟ್: 24K ಚಿನ್ನ ಗ್ರಾಂಗೆ ₹44 ಇಳಿಕೆಯಾಗಿ ₹12,709 ಆಗಿದೆ! 22K ಆಭರಣ ಬಂಗಾರ ₹11,645 (1 ಪವನ್‌ಗೆ ₹320 ಉಳಿತಾಯ). ನಿಮ್ಮ ಜಿಲ್ಲೆಯ ದರ ನೋಡಿ ➔",
       "url": "https://karnata.in/gold-rate",
       "icon": "https://karnata.in/assets/icons/icon-512x512.png",
       "badge": "https://karnata.in/assets/icons/icon-192x192.png",
       "topic": "gold_rate_alert",
-      "created_at": "2026-12-20T11:05:50.094949"
+      "created_at": "2026-12-21T09:45:11.311394"
     }
   ]
 }
