@@ -1,5 +1,5 @@
 # 🌟 SAMAGRA KARNATA & INDIA KNOWLEDGE BASE (ಸಮಗ್ರ ಕರ್ನಾಟಕ & ಭಾರತ ಜ್ಞಾನಕೋಶ)
-> **Generated:** 2026-12-21 10:22:13 IST  
+> **Generated:** 2026-12-21 10:53:15 IST  
 > **Source:** Karnata.in Official AI Knowledge Engine  
 > **Modules Included:** 7 Modules | 31 Districts | 240+ Taluks | 13 Dams | 1901-2026 Gold | 8 Jnanpith | 5 Guarantees  
 
@@ -1718,7 +1718,7 @@
 * **ಅಧಿಕೃತ ದಿನಾಂಕ:** 2026-12-21
 * **24K ಶುದ್ಧ ಚಿನ್ನ:** ₹12709 / 1 ಗ್ರಾಂ (₹127,090 / 10 ಗ್ರಾಂ)
 * **22K ಆಭರಣ ಚಿನ್ನ:** ₹11645 / 1 ಗ್ರಾಂ (₹93,160 / 8 ಗ್ರಾಂ 1 ಪವನ್)
-* **ಬೆಳ್ಳಿ (Silver 999):** ₹158.36 / 1 ಗ್ರಾಂ (₹158,360 / 1 ಕೆಜಿ)
+* **ಬೆಳ್ಳಿ (Silver 999):** ₹157.63 / 1 ಗ್ರಾಂ (₹157,630 / 1 ಕೆಜಿ)
 
 ---
 
@@ -2195,29 +2195,63 @@ Shri. CHANDRASHEKAR N (SCS 2017), Chief Executive Officer, CHESCOM, Mysuru.
     Shri. Mukundaswamy R G, KAS, Special Land Aquisition Officer 06, Bengaluru Business Corridor (peripheral ring road), BDA, Bengaluru is transferred with immediate effect and posted until further orders as Assistant Commissioner, Kumata Sub-Division, Kumata.
 
     Shri. Shivamurthy M, KAS (KN:2022), Assistant Commissioner, Mandya Sub-Division, Mandya  is transferred with immediate effect and posted until further orders as Assistant Commissioner, Pandavapura Sub Division, Pandavapura vice Shri. Srinivas K R, KAS transferred.
-* **23-10-2026:** Dr. Ravishankar J, IAS (KN: 2001), Commissioner for Excise, (ಆದೇಶ: DPAR 399 SAS 2026) — Dr. Ravishankar J, IAS (KN: 2001), Commissioner for Excise,
+* **28-10-2026:** Mahendra A H, KAS (KN:2026),  is transferred with immediate effect and posted until further orders as Joint Director (Administration),  Department of Pre-University Education, Bengaluru. (ಆದೇಶ: DPAR 145 SKM 2026) — Mahendra A H, KAS (KN:2026),  is transferred with immediate effect and posted until further orders as Joint Director (Administration),  Department of Pre-University Education, Bengaluru.
 
-Bengaluru
-* **19-10-2026:** Smt Latha R., IAS (KN 2012), Commissioner, Karnataka Housing Board, Bengaluru (ಆದೇಶ: DPAR 387 SAS 2026) — Smt Latha R., IAS (KN 2012), Commissioner, Karnataka Housing Board, Bengaluru
+    Shirin Taj, KAS (KN:2026),  is transferred with immediate effect and posted until further orders as Assistant Commissioner, Assistant Commissioner & Competent Authority, IMA, Bengaluru. 
 
-is hereby withdrawn.
+    Santhosh Kumar M G , KAS (KN:2026),  is transferred with immediate effect and posted until further orders as Special land Acquisition Officer, NHAI, Hiriyur.
 
+    Kavitha R , KAS (KN:2026),  is transferred with immediate effect and posted until further orders as Commissioner,  Hosapete Urban Development Authority, Hosapete, Bellary District.
 
+    Yallappa Gonennanavar, KAS (KN:2026),  is transferred with immediate effect and posted until further orders as Assistant Secretary (Admin) Zilla Panchayat, Belagagavi. 
 
-Sri Ibrahim Maigur, IAS (KN 2017), Managing Director, Karnataka Handlooms
+    Nagaraja K , KAS (KN:2026),  is transferred with immediate effect and posted until further orders as Zonal Commissioner-2, Davanagere City Corporation, Davanagere.
+* **28-10-2026:** Shri. Manjunath A L, KAS (KN:2011), Special DC, Enforcement Unit, Procecution & Law department, Revenue Commissionarate, Bengaluru is transferred with immediate effect and posted until further orders as Special DC, Central Enforcement, Revenue Commissionarate, Bengaluru. (ಆದೇಶ: DPAR 145 SKT 2026) — Shri. Manjunath A L, KAS (KN:2011), Special DC, Enforcement Unit, Procecution & Law department, Revenue Commissionarate, Bengaluru is transferred with immediate effect and posted until further orders as Special DC, Central Enforcement, Revenue Commissionarate, Bengaluru.
 
-Development Corporation, Hubballi.
+    Mamatha M , KAS (KN:2026),  is transferred with immediate effect and posted until further orders as Executive Director -01, Karnataka Skill Development Corporation (KSDC), Bengaluru.
 
+    Vinaykumar V Kulkarni, KAS (KN:2026),  is transferred with immediate effect and posted until further orders as Deputy Chief General Manager (LA&E), Bangalore Metro Rail Corporation Limited, Bengaluru.
 
+    L S Ramesh, KAS (KN:2026),  is transferred with immediate effect and posted until further orders as Chief Administrative Officer, Hassan Institute of Medical Sciences, Hassan relieving Shri. Jagadeesh B A, KAS from additional charge.
 
-Sri Ibrahim Maigur, IAS (KN 2017), concurrent charge of the post of Special Officer,
+    L Jayanna, KAS (KN:2026),  is transferred with immediate effect and posted until further orders as Assistant Secretary (Administration), Zilla Panchayat, Mandya.
 
-Directorate of Sugar and Sugarcane Development, Belagavi
+    Suresh Chawalar, KAS (KN:2026),  is transferred with immediate effect and posted until further orders as Assistant Secretary, Zilla Panchayat, Bagalkot.
 
+    Mallikarjun Heggannavar, KAS (KN:2026),  is transferred with immediate effect and posted until further orders as Zonal Commissioner-2, Hubballi-Dharwad Municipal Corporation, Hubballi.
 
+    Mahabaleshwar S, KAS (KN:2026),  is transferred with immediate effect and posted until further orders as Assistant Commissioner,  Rent Control Authority, Office of the Commissioner of Revenue, Bengaluru.
 
-Sri Govinda Reddy, IAS (KN 2013) shall continue in the concurrent charge of the
+    Shilpa A , KAS (KN:2026),  is transferred with immediate effect and posted until further orders as Special Land Aquisition Officer 03, Bengaluru Business Corridor (peripheral ring road), BDA, Bengaluru.
 
-post of Commissioner for Cane Development and Director of Sugar, Belagavi.
+    Priyanka B N , KAS (KN:2026),  is transferred with immediate effect and posted until further orders as Project Director-2,  IPGRS, Praja Seva Department, Bengaluru.
+
+    Anithalakshmi S, KAS (KN:2026),  is transferred with immediate effect and posted until further orders as Special Land Aquisition Officer 05, Bengaluru Business Corridor (peripheral ring road), BDA, Bengaluru.
+
+    Anil Kumar G , KAS (KN:2026),  is transferred with immediate effect and posted until further orders as Assistant Secretary-2,  Zilla Panchayat, Vijayanagara.
+
+    Dr. Nagaveni, KAS (KN:2026),  is transferred with immediate effect and posted until further orders as Municipal Commissioner, Challakere City Municipal Council, Challakere, Chitradurga District..
+
+    Vishweshwara Reddy Y, KAS (KN:2026),  is transferred with immediate effect and posted until further orders as Assistant Commissioner, Bhoomi Monitoring Cell, Bengaluru.
+
+    Savitri, KAS (KN:2026),  is transferred with immediate effect and posted until further orders as Public Relations Officer, Kalaburagi City Corporation, Kalaburagi..
+
+    Manjula M , KAS (KN:2026),  is transferred with immediate effect and posted until further orders as Zonal Commissioner-2, Mangaluru City Corporation, Mangaluru.
+
+    Madhuraj , KAS (KN:2026),  is transferred with immediate effect and posted until further orders as Assistant Commissioner, Enforcement, Prosecution and Legal Cell, Office of the Commissioner of Revenue, Bengaluru.
+
+    Neela Prabha, KAS (KN:2026),  is transferred with immediate effect and posted until further orders as Chief Administrative Officer, Gulbarga Institute of Medical Sciences, Kalaburagi.
+
+    Govindaraju Bm, KAS (KN:2026),  is transferred with immediate effect and posted until further orders as Assistant Secretary,  Zilla Panchayat, Hassan.
+
+    Dr. Doddappa Hugar, KAS (KN:2026),  is transferred with immediate effect and posted until further orders as Zonal Commissioner-3, Hubballi-Dharwad Municipal Corporation, Hubballi.
+
+    Ganapati Shastri, KAS (KN:2026),  is transferred with immediate effect and posted until further orders as Special DC, Enforcement Unit, Procecution & Law department, Revenue Commissionarate, Bengaluru vice Shri. Manjunath A L, KAS transferred.
+
+    Ningappa, KAS (KN:2026),  is transferred with immediate effect and posted until further orders as Zonal Commissioner, Vijayapura City Corporation, Vijayapura..
+
+    Shrishail Y Talawar, KAS (KN:2026),  is transferred with immediate effect and posted until further orders as Assistant Secretary, Zilla Panchayat, Vijayapura.
+
+    Shankarappa G S , KAS (KN:2026),  is transferred with immediate effect and posted until further orders as Assistant Commissioner, Mandya Sub-Division, Mandya .
 
 ---
