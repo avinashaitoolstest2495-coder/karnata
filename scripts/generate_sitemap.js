@@ -11,7 +11,7 @@ const EXCLUDE_DIRS = new Set([
   'node_modules', '.git', 'scratch', 'logs', '.system_generated',
   '__pycache__', '.wrangler', '.vscode', 'admin', 'cms', 'studio',
   'imd_hub', 'templates', 'lib', 'scraper', 'functions', 'api',
-  'social-studio', 'namma-karnataka', 'temp-cards-html'
+  'social-studio', 'namma-karnataka', 'temp-cards-html', 'news'
 ]);
 
 // Specific files forbidden from indexing (matching robots.txt + templates/stubs)
@@ -27,6 +27,8 @@ const EXCLUDE_FILES = new Set([
   'article.html',
   'news/article.html',
   'mla/index.html',
+  'karnataka-elections.html',
+  'karnataka-stories.html',
   '404.html',
   'error.html',
   'test.html'
@@ -122,6 +124,15 @@ function generateSitemap() {
         }
 
         if (!isExcluded(relPath, entry.name)) {
+          // Skip empty (0-byte) or noindex HTML files so AdSense/Search Console only get clean pages
+          try {
+            const st = fs.statSync(fullPath);
+            if (st.size === 0) continue;
+            const headChunk = fs.readFileSync(fullPath, 'utf8').slice(0, 4096);
+            if (/name=["']robots["'][^>]*noindex/i.test(headChunk)) continue;
+          } catch (e) {
+            continue;
+          }
           let clean = relPath.replace(/\.html$/, '');
           if (clean.endsWith('/index')) clean = clean.slice(0, -6);
           const urlPath = clean.startsWith('/') ? clean : '/' + clean;

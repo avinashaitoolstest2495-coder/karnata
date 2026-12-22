@@ -1470,6 +1470,7 @@ body {{ font-family: var(--font-kn); background: var(--bg); color: #0F172A; marg
 .d-side-dist-btn.active {{ background: var(--k-crimson); color: #FFF; border-color: var(--k-crimson); }}
 .d-side-tag {{ font-size: 11.5px; font-weight: 800; font-family: var(--font-en); opacity: 0.8; }}
 </style>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4907996917420478" crossorigin="anonymous"></script>
 </head>
 <body>
 
