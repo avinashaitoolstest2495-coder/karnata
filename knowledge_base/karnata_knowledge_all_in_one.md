@@ -1,5 +1,5 @@
 # 🌟 SAMAGRA KARNATA & INDIA KNOWLEDGE BASE (ಸಮಗ್ರ ಕರ್ನಾಟಕ & ಭಾರತ ಜ್ಞಾನಕೋಶ)
-> **Generated:** 2026-12-22 10:52:50 IST  
+> **Generated:** 2026-12-23 09:21:35 IST  
 > **Source:** Karnata.in Official AI Knowledge Engine  
 > **Modules Included:** 7 Modules | 31 Districts | 240+ Taluks | 13 Dams | 1901-2026 Gold | 8 Jnanpith | 5 Guarantees  
 
@@ -1715,10 +1715,10 @@
 
 # 💰 ಕರ್ನಾಟಕ ಚಿನ್ನ ಹಾಗೂ ಬೆಳ್ಳಿ ಲೈವ್ ದರ & 125 ವರ್ಷಗಳ ಇತಿಹಾಸ (Gold & Silver Analytics)
 
-* **ಅಧಿಕೃತ ದಿನಾಂಕ:** 2026-12-22
+* **ಅಧಿಕೃತ ದಿನಾಂಕ:** 2026-12-23
 * **24K ಶುದ್ಧ ಚಿನ್ನ:** ₹12595 / 1 ಗ್ರಾಂ (₹125,950 / 10 ಗ್ರಾಂ)
 * **22K ಆಭರಣ ಚಿನ್ನ:** ₹11540 / 1 ಗ್ರಾಂ (₹92,320 / 8 ಗ್ರಾಂ 1 ಪವನ್)
-* **ಬೆಳ್ಳಿ (Silver 999):** ₹153.36 / 1 ಗ್ರಾಂ (₹153,360 / 1 ಕೆಜಿ)
+* **ಬೆಳ್ಳಿ (Silver 999):** ₹152.41 / 1 ಗ್ರಾಂ (₹152,410 / 1 ಕೆಜಿ)
 
 ---
 
@@ -1919,19 +1919,7 @@ Smt. Shilpa Sharma, IAS (KN: 20.15) Controller of Examinations, Karnataka Public
 
 
 
-Smt. Preeti Gehlot, IAS (KN: 2016) Deputy Commissioner, Vijayanagara District, Vijayanagara. 
-
-
-
-Smt. Gayithri K.M., IAS (KN: 20.16) Deputy Commissioner, Gadag District. Gadag. 
-
-
-
-Smt. Poornima B.R., IAS (KN: 2016) Deputy Commissioner, Bidar District, Bidar
-
-
-
-Sri. Lokhande Snehal Sudhakar, IAS (KN: 2017) Deputy Commissioner, Udupi District, Udupi.
+Smt. Preeti Gehlot, IAS (KN: 2016) Deputy Commissioner, Vijayanagara District, Vijayanagara.
 * **16-12-2026:** Sri. Mohammad Mohsin, IAS (KN: 1996), Additional Chief Secretary to Government, Labour Department, Bengaluru (ಆದೇಶ: e-DPAR 363 SAS 2026) — Sri. Mohammad Mohsin, IAS (KN: 1996), Additional Chief Secretary to Government, Labour Department, Bengaluru
 
 

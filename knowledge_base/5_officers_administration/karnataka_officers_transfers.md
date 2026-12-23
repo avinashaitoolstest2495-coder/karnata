@@ -165,13 +165,7 @@ Smt. Swaroopa T.K., IAS (KN: 2012) Commissioner, Prajasewa Departtment, Bengalur
 
 Smt. Shilpa Sharma, IAS (KN: 20.15) Controller of Examinations, Karnataka Public Service Commissioner (KPSC), Bengaluru 
 
-Smt. Preeti Gehlot, IAS (KN: 2016) Deputy Commissioner, Vijayanagara District, Vijayanagara. 
-
-Smt. Gayithri K.M., IAS (KN: 20.16) Deputy Commissioner, Gadag District. Gadag. 
-
-Smt. Poornima B.R., IAS (KN: 2016) Deputy Commissioner, Bidar District, Bidar
-
-Sri. Lokhande Snehal Sudhakar, IAS (KN: 2017) Deputy Commissioner, Udupi District, Udupi.
+Smt. Preeti Gehlot, IAS (KN: 2016) Deputy Commissioner, Vijayanagara District, Vijayanagara.
 * **16-12-2026:** Sri. Mohammad Mohsin, IAS (KN: 1996), Additional Chief Secretary to Government, Labour Department, Bengaluru (ಆದೇಶ: e-DPAR 363 SAS 2026) — Sri. Mohammad Mohsin, IAS (KN: 1996), Additional Chief Secretary to Government, Labour Department, Bengaluru
 
 Sri. Amlan Aditya Biswas, IAS (KN: 1997),Principal Secretary to Government, Planning, Programme Monitoring and  tatistics Department, Bengaluru
