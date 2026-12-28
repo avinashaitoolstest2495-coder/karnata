@@ -73,7 +73,7 @@
 * **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಶ್ರೀ ಆನಂದ್ ಪ್ರಕಾಶ್ ಮೀನಾ
 
 ### bidar ಜಿಲ್ಲೆ:
-* **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ಸುರೇಖ
+* **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ಶ್ರೀಮತಿ ಪೂರ್ಣಿಮಾ ಬಿ.ಆರ್.‌
 * **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಶ್ರೀ ಪ್ರದೀಪ್ ಗುಂಟಿ
 * **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಶ್ರೀ ಗಿಟ್ಟೆ ಮಾಧವ್ ವಿಠ್ಠಲ್ ರಾವ್
 
@@ -155,10 +155,11 @@
 ### kodagu ಜಿಲ್ಲೆ:
 * **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ಶ್ರೀ ಸೋಮಶೇಖರ್‌ ಎಸ್.ಜೆ.
 * **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಶ್ರೀ ಪವನ್ ನೆಜ್ಜೂರ್
-* **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಲಭ್ಯವಿಲ್ಲ
+* **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಶ್ರೀ ದಿನೇಶ್ ಕುಮಾರ್ ಮೀನಾ
 
 ## 🔄 ಇತ್ತೀಚಿನ ಪ್ರಮುಖ ವರ್ಗಾವಣೆ ಆದೇಶಗಳು (Recent Transfer Orders):
 
+* **22-12-2026:** Sri. Amlan Aditya Biswas, IAS., (KN: 1997), is placed in the concurrent charge of the post of Chief Evaluation Officer, Karnataka Monitoring and Evaluation Authority, Bengaluru (ಆದೇಶ: DPAR 474 SAS 2026) — Sri. Amlan Aditya Biswas, IAS., (KN: 1997), is placed in the concurrent charge of the post of Chief Evaluation Officer, Karnataka Monitoring and Evaluation Authority, Bengaluru
 * **17-12-2026:** Smt. Kavitha S. Mannikeri, IAS (KN: 2012) Commissioner for Sericulture Development and Director of Sericulture, Bengaluru (ಆದೇಶ: e-DPAR 460 SAS 2026) — Smt. Kavitha S. Mannikeri, IAS (KN: 2012) Commissioner for Sericulture Development and Director of Sericulture, Bengaluru 
 
 Smt. Swaroopa T.K., IAS (KN: 2012) Commissioner, Prajasewa Departtment, Bengaluru. 
@@ -301,4 +302,3 @@ Shri. SHINDE AVINASH SANJEEVAN (RR 2020), Deputy Secretary, Kalyana Karnataka Re
 Shri. SHINDE AVINASH SANJEEVAN (RR 2020), concurrent charge of the post of Additional Commissioner for Public Instruction, Kalaburagi.
 * **30-10-2026:** Smt. ARCHANA M S (SCS 2012), Managing Director, CHESCOM. (ಆದೇಶ: DPAR 404 SAS 2026) — Smt. ARCHANA M S (SCS 2012), Managing Director, CHESCOM.
 Shri. CHANDRASHEKAR N (SCS 2017), Chief Executive Officer, CHESCOM, Mysuru.
-* **30-10-2026:** Smt. Vidyakumari K, IAS (KN: 2014), concurrent charge of the post of Commissioner, Department of School Education, Bengaluru (ಆದೇಶ: DPAR 405 SAS 2026) — Smt. Vidyakumari K, IAS (KN: 2014), concurrent charge of the post of Commissioner, Department of School Education, Bengaluru
