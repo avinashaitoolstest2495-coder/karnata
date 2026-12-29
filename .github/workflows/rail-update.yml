@@ -1,0 +1,32 @@
+name: Refresh Karnataka station reports
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "3-58/5 0-18 * * *"
+permissions:
+  contents: read
+concurrency:
+  group: karnata-rail-update
+  cancel-in-progress: false
+jobs:
+  reports:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: live/requirements.txt
+      - run: python -m pip install -r live/requirements.txt
+      - name: Update public running reports
+        env:
+          RAIL_PUSH_URL: ${{ secrets.RAIL_PUSH_URL }}
+          RAIL_PUSH_TOKEN: ${{ secrets.RAIL_PUSH_TOKEN }}
+        run: |
+          test -n "$RAIL_PUSH_URL"
+          test -n "$RAIL_PUSH_TOKEN"
+          python live/update.py

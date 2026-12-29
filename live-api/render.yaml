@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: karnata-rail-live-api
+    env: docker
+    plan: free
+    healthCheckPath: /health

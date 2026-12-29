@@ -1,5 +1,5 @@
 # 🌟 SAMAGRA KARNATA & INDIA KNOWLEDGE BASE (ಸಮಗ್ರ ಕರ್ನಾಟಕ & ಭಾರತ ಜ್ಞಾನಕೋಶ)
-> **Generated:** 2026-12-28 10:51:31 IST  
+> **Generated:** 2026-12-29 09:21:33 IST  
 > **Source:** Karnata.in Official AI Knowledge Engine  
 > **Modules Included:** 7 Modules | 31 Districts | 240+ Taluks | 13 Dams | 1901-2026 Gold | 8 Jnanpith | 5 Guarantees  
 
@@ -1715,10 +1715,10 @@
 
 # 💰 ಕರ್ನಾಟಕ ಚಿನ್ನ ಹಾಗೂ ಬೆಳ್ಳಿ ಲೈವ್ ದರ & 125 ವರ್ಷಗಳ ಇತಿಹಾಸ (Gold & Silver Analytics)
 
-* **ಅಧಿಕೃತ ದಿನಾಂಕ:** 2026-12-28
+* **ಅಧಿಕೃತ ದಿನಾಂಕ:** 2026-12-29
 * **24K ಶುದ್ಧ ಚಿನ್ನ:** ₹12600 / 1 ಗ್ರಾಂ (₹126,000 / 10 ಗ್ರಾಂ)
 * **22K ಆಭರಣ ಚಿನ್ನ:** ₹11545 / 1 ಗ್ರಾಂ (₹92,360 / 8 ಗ್ರಾಂ 1 ಪವನ್)
-* **ಬೆಳ್ಳಿ (Silver 999):** ₹154.73 / 1 ಗ್ರಾಂ (₹154,730 / 1 ಕೆಜಿ)
+* **ಬೆಳ್ಳಿ (Silver 999):** ₹156.44 / 1 ಗ್ರಾಂ (₹156,440 / 1 ಕೆಜಿ)
 
 ---
 
@@ -1907,6 +1907,32 @@
 
 ## 🔄 ಇತ್ತೀಚಿನ ಪ್ರಮುಖ ವರ್ಗಾವಣೆ ಆದೇಶಗಳು (Recent Transfer Orders):
 
+* **28-12-2026:** Dr. Ajay Nagabhushan M.N., IAS (KN: 2004), concurrent charge of the post of Secretary (Co-ordination), Karnataka Bhavan, New Delhi (ಆದೇಶ: e-DPAR 284 SAS 2025) — Dr. Ajay Nagabhushan M.N., IAS (KN: 2004), concurrent charge of the post of Secretary (Co-ordination), Karnataka Bhavan, New Delhi
+* **24-12-2026:** Dr. Ravishankar J., IAS (KN: 2000) Principal Secretary to Government (Fiscal Reforms), Finance Department, BEngaluru (ಆದೇಶ: e-DPAR 282 SAS 2026) — Dr. Ravishankar J., IAS (KN: 2000) Principal Secretary to Government (Fiscal Reforms), Finance Department, BEngaluru 
+
+
+
+Dr. Ravishankar J., IAS Concurrent Charge of Director, FIscal Policy Institute (FPI), Finance Department. 
+
+
+
+Dr. Ravishankar J., IAS Concurrent Charge of Managing Director, Karnataka Stae Finance Corporation (KSFC), Bengaluru. 
+
+
+
+Sri. Sharat B., IAS (KN: 2011) Concurrent Charge of Secretary, Kalyana Karnataka Region Development Board, Kalaburagi. 
+
+
+
+Sri. Nalini Atul IAS (KN: 2014) Commissioner, Land Acquisition, Resettlement and Rehabilitation, Upper Krishna Project, Bagalkot. 
+
+
+
+Sri. Nalini Atul IAS (KN: 2014) Concurrent Charge Administrative Officer, CADA, Kalaburagi. 
+
+
+
+Smt. Shilpa Sharma, IAS (KN: 2015) Additional Commissioner for Public Instruction, Kalaburagi.
 * **22-12-2026:** Sri. Amlan Aditya Biswas, IAS., (KN: 1997), is placed in the concurrent charge of the post of Chief Evaluation Officer, Karnataka Monitoring and Evaluation Authority, Bengaluru (ಆದೇಶ: DPAR 474 SAS 2026) — Sri. Amlan Aditya Biswas, IAS., (KN: 1997), is placed in the concurrent charge of the post of Chief Evaluation Officer, Karnataka Monitoring and Evaluation Authority, Bengaluru
 * **17-12-2026:** Smt. Kavitha S. Mannikeri, IAS (KN: 2012) Commissioner for Sericulture Development and Director of Sericulture, Bengaluru (ಆದೇಶ: e-DPAR 460 SAS 2026) — Smt. Kavitha S. Mannikeri, IAS (KN: 2012) Commissioner for Sericulture Development and Director of Sericulture, Bengaluru 
 
@@ -2129,19 +2155,5 @@ Sri. Prakash G.T. Nittali, IAS (KN:2018), Deputy Commissioner, Shivamogga Distri
     Santosh Kamagouda, KAS (KN:2017), Registrar (Administration), Rani Channamma University, Belagavi is transferred with immediate effect and posted until further orders as Joint Commissioner, Bommanahalli Zone, Greater Bengaluru Authority, Bengaluru vice Sathishbabu H S, KAS transferred.
 
     Shri. Dr. Yathish Ullal, KAS (KN:2017), General Manager, Bengaluru Metro Rail Corporation Limited is transferred with immediate effect and posted until further orders as Zonal Joint Commissioner, K.R. Puram Zone, Bengaluru East City Corporation, Benglauru vice Smt. Dr.B Sudha, KAS transferred.
-* **30-10-2026:** Shri. SURALKAR VIKAS KISHOR (RR 2012), Commissioner for Backward Classes. (ಆದೇಶ: DPAR 341 SAS 2026) — Shri. SURALKAR VIKAS KISHOR (RR 2012), Commissioner for Backward Classes.
-
-Shri. DAYANANDA K A (SCS 2012), Commissioner, Karnataka Housing Board.
-
-Shri. VENKAT RAJA (RR 2013), Commissioner for Panchayath Raj, Bengaluru.
-
-Smt. SHILPA NAG.C.T (RR 2014), Commissioner Bengaluru West City Corporation.
-
-Shri. SHINDE AVINASH SANJEEVAN (RR 2020), Deputy Secretary, Kalyana Karnataka Region Development Board, Kalaburagi.
-
-Shri. SHINDE AVINASH SANJEEVAN (RR 2020), concurrent charge of the post of Additional Commissioner for Public Instruction, Kalaburagi.
-* **30-10-2026:** Smt. ARCHANA M S (SCS 2012), Managing Director, CHESCOM. (ಆದೇಶ: DPAR 404 SAS 2026) — Smt. ARCHANA M S (SCS 2012), Managing Director, CHESCOM.
-
-Shri. CHANDRASHEKAR N (SCS 2017), Chief Executive Officer, CHESCOM, Mysuru.
 
 ---

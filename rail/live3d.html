@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Live Track-Level 3D · Karnata Rail Studio</title>
+<meta name="description" content="Dynamic procedural Track-Level 3D train &amp; station simulator for EVERY Indian Railways train and station with native-language station boards, day/night lighting, and live weather.">
+<link rel="icon" href="brand.png">
+<link rel="preload" href="anek.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Anek;src:url(anek.woff2);font-weight:100 800;font-display:swap}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;overflow:hidden;background:#0c1729;color:#f1f5f9;font:500 14px/1.35 Anek,system-ui,sans-serif}
+canvas{display:block;width:100%;height:100%;outline:0}
+button,a{font:inherit;color:inherit;cursor:pointer;text-decoration:none;border:0;background:none}
+
+.topBar{
+  position:fixed;top:14px;left:14px;right:14px;z-index:20;
+  display:flex;align-items:center;justify-content:space-between;gap:10px;pointer-events:none;
+}
+.topLeft,.topRight{display:flex;align-items:center;gap:8px;pointer-events:auto;flex-wrap:wrap}
+.glass{
+  background:rgba(12,23,41,.82);backdrop-filter:blur(12px);
+  border:1px solid rgba(255,255,255,.16);border-radius:14px;
+  box-shadow:0 8px 28px rgba(0,0,0,.38);
+}
+.backBtn{padding:9px 13px;font-weight:750;font-size:13px;display:inline-flex;align-items:center;gap:6px;transition:.15s}
+.backBtn:hover{background:rgba(56,189,248,.18);border-color:rgba(56,189,248,.5)}
+.titleCard{padding:8px 14px;min-width:220px}
+.titleCard strong{display:block;font-size:15px;font-weight:800;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:340px}
+.titleCard small{display:block;font-size:12px;color:#93c5fd;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:340px}
+.chip{padding:7px 11px;font-size:12px;font-weight:750;border-radius:10px;background:rgba(255,255,255,.08);color:#e2e8f0;transition:.12s}
+.chip:hover{background:rgba(255,255,255,.16)}
+.chip.active{background:#2563eb;color:#fff}
+.badge{padding:6px 11px;font-size:12px;font-weight:750;border-radius:10px;display:inline-flex;align-items:center;gap:6px}
+.dot{width:8px;height:8px;border-radius:50%;background:#10b981;animation:pulse 1.8s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(16,185,129,.7)}70%{box-shadow:0 0 0 7px rgba(16,185,129,0)}100%{box-shadow:0 0 0 0 rgba(16,185,129,0)}}
+
+.bottomBar{
+  position:fixed;left:50%;transform:translateX(-50%);bottom:16px;z-index:20;
+  width:min(760px,calc(100vw - 24px));padding:12px 16px;
+  display:flex;flex-direction:column;gap:10px;
+}
+.row{display:flex;align-items:center;gap:10px}
+.playBtn{
+  width:40px;height:40px;border-radius:50%;background:#2563eb;color:#fff;
+  display:grid;place-items:center;font-size:15px;flex:none;box-shadow:0 4px 14px rgba(37,99,235,.45);
+}
+.playBtn:hover{filter:brightness(1.1)}
+.seekWrap{flex:1;min-width:0}
+.seekMeta{display:flex;justify-content:space-between;font-size:12px;color:#cbd5e1;margin-bottom:4px;gap:8px}
+.seekMeta span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+input[type=range]{width:100%;accent-color:#38bdf8;height:5px;cursor:pointer}
+.camRow{display:flex;gap:6px;flex-wrap:wrap;justify-content:center}
+.loading{
+  position:fixed;inset:0;display:grid;place-items:center;background:#0c1729;z-index:50;
+  font-size:18px;font-weight:750;color:#93c5fd;transition:opacity .35s;
+}
+.loading.hide{opacity:0;pointer-events:none}
+.liveStatusBox{
+  position:fixed;left:14px;bottom:144px;z-index:18;padding:9px 13px;max-width:340px;
+  font-size:12px;color:#d1fae5;border-color:rgba(16,185,129,.35)!important;
+}
+.liveStatusBox strong{color:#34d399;display:block;font-size:12px;margin-bottom:2px}
+@media(max-width:680px){
+  .titleCard strong,.titleCard small{max-width:190px;font-size:13px}
+  .liveStatusBox{display:none}
+  .bottomBar{padding:10px 12px;bottom:10px}
+}
+</style>
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+    "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+  }
+}
+</script>
+</head>
+<body>
+<div id="loading" class="loading">🚆 Building Dynamic Track-Level 3D Scene…</div>
+
+<div class="topBar">
+  <div class="topLeft">
+    <a href="/rail/" class="glass backBtn">← All India</a>
+    <div class="glass titleCard">
+      <strong id="tTitle">Indian Railways 3D</strong>
+      <small id="tSub">Loading route…</small>
+    </div>
+  </div>
+  <div class="topRight">
+    <div class="glass badge" id="weatherPill" hidden></div>
+    <div class="glass" style="padding:4px;display:flex;gap:3px">
+      <button class="chip active" data-tod="day">☀ Day</button>
+      <button class="chip" data-tod="sunset">◐ Sunset</button>
+      <button class="chip" data-tod="night">☾ Night</button>
+    </div>
+  </div>
+</div>
+
+<div id="liveStatusBox" class="glass liveStatusBox" hidden></div>
+
+<div class="glass bottomBar">
+  <div class="row">
+    <button id="playBtn" class="playBtn" title="Play / Pause">❚❚</button>
+    <div class="seekWrap">
+      <div class="seekMeta">
+        <span id="kmLabel">0 / 0 km</span>
+        <span id="speedLabel">92 km/h</span>
+        <span id="nextStLabel">Next: —</span>
+      </div>
+      <input id="seek" type="range" min="0" max="1000" value="0">
+    </div>
+    <button id="speedBtn" class="chip">1×</button>
+  </div>
+  <div class="camRow">
+    <button class="chip active" data-cam="chase">Chase</button>
+    <button class="chip" data-cam="side">Side</button>
+    <button class="chip" data-cam="cab">Cab View</button>
+    <button class="chip" data-cam="station">Station</button>
+    <button class="chip" data-cam="aerial">Aerial</button>
+  </div>
+</div>
+
+<script type="module" src="live3d.js"></script>
+</body>
+</html>

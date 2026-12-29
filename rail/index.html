@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Karnata Rail · Every Indian train on a real 3D map</title>
+<meta name="description" content="Indian Railways in 3D: real terrain, every track and station, and trains moving along the actual rails. Ride any train, walk through stations, check PNR status and today's cancelled trains.">
+<link rel="canonical" href="https://karnata.in/rail/">
+<link rel="icon" href="brand.png">
+<meta name="theme-color" content="#ffd21f">
+<link rel="preload" href="anek.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="modulepreload" href="vendor/three.module.min.js">
+<link rel="stylesheet" href="vendor/maplibre-gl.css">
+<link rel="stylesheet" href="app/style.css">
+</head>
+<body>
+<div id="map" aria-label="3D map of Indian Railways"></div>
+<canvas id="world" aria-label="Train and station in 3D"></canvas>
+<div id="tags" class="tags" aria-hidden="true"></div>
+<div id="wait" class="wait" hidden></div>
+
+<section id="panel" class="card">
+  <header class="top">
+    <a href="https://karnata.in/" class="brand" title="Karnata"><img src="brand.png" alt="Karnata"></a>
+    <label class="find">
+      <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+      <input id="q" type="search" autocomplete="off" spellcheck="false">
+    </label>
+    <button id="lang" class="lang">ಕ</button>
+  </header>
+  <div id="body" class="body"></div>
+</section>
+
+<nav id="tools" class="card tools">
+  <button data-act="layers" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5zM3 12.5l9 5 9-5M3 17l9 5 9-5"/></svg></button>
+  <button data-act="tilt"><b>3D</b></button>
+  <button data-act="north"><svg viewBox="0 0 24 24" id="needle"><path class="n" d="M12 2 8 12h8z"/><path class="s" d="M12 22 8 12h8z"/></svg></button>
+  <button data-act="me"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="5.5"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/></svg></button>
+  <button data-act="in"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
+  <button data-act="out"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button>
+  <button data-act="home"><svg viewBox="0 0 24 24"><path d="M4 11 12 4l8 7M6.5 9.5V20h11V9.5"/></svg></button>
+</nav>
+<div id="layers" class="card layers" hidden></div>
+
+<div id="ride" class="card ride" hidden></div>
+
+<footer id="time" class="card time">
+  <button id="play" class="play"></button>
+  <button id="clock" class="clock"></button>
+  <input id="scrub" type="range" min="0" max="1439" step="1">
+  <button id="back" class="back"></button>
+</footer>
+
+<div id="tip" class="tip" hidden></div>
+<div id="cap" class="cap" aria-live="polite" hidden></div>
+<div id="load" class="load"><div><img src="brand.png" alt=""><p>Laying the tracks…</p></div></div>
+<script src="config.js"></script>
+<script src="vendor/maplibre-gl.js"></script>
+<script type="module" src="app/ui.js"></script>
+</body>
+</html>

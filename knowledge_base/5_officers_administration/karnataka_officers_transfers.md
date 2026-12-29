@@ -159,6 +159,20 @@
 
 ## 🔄 ಇತ್ತೀಚಿನ ಪ್ರಮುಖ ವರ್ಗಾವಣೆ ಆದೇಶಗಳು (Recent Transfer Orders):
 
+* **28-12-2026:** Dr. Ajay Nagabhushan M.N., IAS (KN: 2004), concurrent charge of the post of Secretary (Co-ordination), Karnataka Bhavan, New Delhi (ಆದೇಶ: e-DPAR 284 SAS 2025) — Dr. Ajay Nagabhushan M.N., IAS (KN: 2004), concurrent charge of the post of Secretary (Co-ordination), Karnataka Bhavan, New Delhi
+* **24-12-2026:** Dr. Ravishankar J., IAS (KN: 2000) Principal Secretary to Government (Fiscal Reforms), Finance Department, BEngaluru (ಆದೇಶ: e-DPAR 282 SAS 2026) — Dr. Ravishankar J., IAS (KN: 2000) Principal Secretary to Government (Fiscal Reforms), Finance Department, BEngaluru 
+
+Dr. Ravishankar J., IAS Concurrent Charge of Director, FIscal Policy Institute (FPI), Finance Department. 
+
+Dr. Ravishankar J., IAS Concurrent Charge of Managing Director, Karnataka Stae Finance Corporation (KSFC), Bengaluru. 
+
+Sri. Sharat B., IAS (KN: 2011) Concurrent Charge of Secretary, Kalyana Karnataka Region Development Board, Kalaburagi. 
+
+Sri. Nalini Atul IAS (KN: 2014) Commissioner, Land Acquisition, Resettlement and Rehabilitation, Upper Krishna Project, Bagalkot. 
+
+Sri. Nalini Atul IAS (KN: 2014) Concurrent Charge Administrative Officer, CADA, Kalaburagi. 
+
+Smt. Shilpa Sharma, IAS (KN: 2015) Additional Commissioner for Public Instruction, Kalaburagi.
 * **22-12-2026:** Sri. Amlan Aditya Biswas, IAS., (KN: 1997), is placed in the concurrent charge of the post of Chief Evaluation Officer, Karnataka Monitoring and Evaluation Authority, Bengaluru (ಆದೇಶ: DPAR 474 SAS 2026) — Sri. Amlan Aditya Biswas, IAS., (KN: 1997), is placed in the concurrent charge of the post of Chief Evaluation Officer, Karnataka Monitoring and Evaluation Authority, Bengaluru
 * **17-12-2026:** Smt. Kavitha S. Mannikeri, IAS (KN: 2012) Commissioner for Sericulture Development and Director of Sericulture, Bengaluru (ಆದೇಶ: e-DPAR 460 SAS 2026) — Smt. Kavitha S. Mannikeri, IAS (KN: 2012) Commissioner for Sericulture Development and Director of Sericulture, Bengaluru 
 
@@ -294,11 +308,3 @@ Sri. Prakash G.T. Nittali, IAS (KN:2018), Deputy Commissioner, Shivamogga Distri
     Shri. Harshavardhana S J, KAS (KN:2020), Joint Director (Accreditation &Grants), Department of School Education (Pre Universitty), Bengaluru  is transferred with immediate effect and posted until further orders as Deputy Commissioner (Land Acquisition and TDR) Greater Bangalore Authority.
     Santosh Kamagouda, KAS (KN:2017), Registrar (Administration), Rani Channamma University, Belagavi is transferred with immediate effect and posted until further orders as Joint Commissioner, Bommanahalli Zone, Greater Bengaluru Authority, Bengaluru vice Sathishbabu H S, KAS transferred.
     Shri. Dr. Yathish Ullal, KAS (KN:2017), General Manager, Bengaluru Metro Rail Corporation Limited is transferred with immediate effect and posted until further orders as Zonal Joint Commissioner, K.R. Puram Zone, Bengaluru East City Corporation, Benglauru vice Smt. Dr.B Sudha, KAS transferred.
-* **30-10-2026:** Shri. SURALKAR VIKAS KISHOR (RR 2012), Commissioner for Backward Classes. (ಆದೇಶ: DPAR 341 SAS 2026) — Shri. SURALKAR VIKAS KISHOR (RR 2012), Commissioner for Backward Classes.
-Shri. DAYANANDA K A (SCS 2012), Commissioner, Karnataka Housing Board.
-Shri. VENKAT RAJA (RR 2013), Commissioner for Panchayath Raj, Bengaluru.
-Smt. SHILPA NAG.C.T (RR 2014), Commissioner Bengaluru West City Corporation.
-Shri. SHINDE AVINASH SANJEEVAN (RR 2020), Deputy Secretary, Kalyana Karnataka Region Development Board, Kalaburagi.
-Shri. SHINDE AVINASH SANJEEVAN (RR 2020), concurrent charge of the post of Additional Commissioner for Public Instruction, Kalaburagi.
-* **30-10-2026:** Smt. ARCHANA M S (SCS 2012), Managing Director, CHESCOM. (ಆದೇಶ: DPAR 404 SAS 2026) — Smt. ARCHANA M S (SCS 2012), Managing Director, CHESCOM.
-Shri. CHANDRASHEKAR N (SCS 2017), Chief Executive Officer, CHESCOM, Mysuru.

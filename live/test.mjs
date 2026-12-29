@@ -1,0 +1,16 @@
+import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
+import { webcrypto } from 'node:crypto';
+import { onRequest } from './cloudflare.js';
+const state=JSON.parse(await readFile(new URL('../dist/reports.json',import.meta.url),'utf8'));
+let val=null;
+let env={RAIL_REPORTS:{get:async(k,type)=>type==='json'?JSON.parse(val):val,put:async(k,v)=>{val=v}},RAIL_PUSH_TOKEN:webcrypto.randomUUID()};
+const send=(method,data,authorized=true)=>onRequest({request:new Request('https://test.invalid/rail/status',{method,body:data?JSON.stringify(data):undefined,headers:authorized?{'Authorization':'Bearer '+env.RAIL_PUSH_TOKEN}:{}}),env});
+assert.equal((await send('GET')).status,503);
+assert.equal((await send('POST',state,false)).status,403);
+state.generated=new Date().toISOString();
+assert.equal((await send('POST',state)).status,204);
+assert.equal((await send('POST',state)).status,409);
+assert.deepEqual((await (await send('GET')).json()).reports,state.reports);
+assert.equal((await send('POST',{...state,reports:{'bad':{}}})).status,400);
+console.log('Worker and Pages report tests passed');

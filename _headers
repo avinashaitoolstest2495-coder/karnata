@@ -31,3 +31,16 @@
 /*
   Cache-Control: no-cache, no-store, must-revalidate, max-age=0
   CDN-Cache-Control: no-cache, no-store, must-revalidate, max-age=0
+
+# 3D rail map: large files that rarely change
+/rail/vendor/*
+  ! Cache-Control
+  ! CDN-Cache-Control
+  ! Cloudflare-CDN-Cache-Control
+  Cache-Control: public, max-age=2592000
+
+/rail/data/*
+  ! Cache-Control
+  ! CDN-Cache-Control
+  ! Cloudflare-CDN-Cache-Control
+  Cache-Control: public, max-age=86400

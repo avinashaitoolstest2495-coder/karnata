@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="kn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ರೈಲು ನಕ್ಷೆ 3D · Karnata Rail Atlas</title><meta name="description" content="ಕರ್ನಾಟಕದ ಆರು ರೈಲು ಮಾರ್ಗಗಳು ಮತ್ತು 52 ನಿಲ್ದಾಣಗಳನ್ನು 3D ನಕ್ಷೆಯಲ್ಲಿ ಲೈವ್ ವರದಿ, ಹವಾಮಾನ ಮತ್ತು ಎತ್ತರದ ಮಾಹಿತಿಯೊಂದಿಗೆ ನೋಡಿ. Explore Karnataka rail journeys and 52 3D stations live.">
+<link rel="canonical" href="https://karnata.in/rail/">
+<link rel="icon" href="brand.png"><link rel="preload" href="anek.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="map.webp" as="image"><link rel="stylesheet" href="style.css">
+</head><body>
+<header>
+<a class="brand" href="https://karnata.in/" aria-label="Karnata.in"><img src="brand.png" alt=""><div>ಕರ್ನಾಟ<small>KARNATA.IN</small></div></a>
+<div class="pageTitle"><i data-i="train-front"></i><span data-t="Rail Atlas 3D|ರೈಲು ನಕ್ಷೆ 3D"></span></div>
+<section class="search"><i data-i="search"></i><input type="search" autocomplete="off" id="query"><kbd>/</kbd><div id="results" hidden></div></section>
+<nav><a href="/rail/" class="navPill" style="text-decoration:none;display:inline-flex;align-items:center" title="All-India Live Train Radar">🇮🇳 <span data-t="All India|ಭಾರತ ಲೈವ್"></span></a><button id="stationsBtn" class="navPill" data-tip="Explore 52 3D Stations|52 ನಿಲ್ದಾಣಗಳ 3D ನೋಟ"><i data-i="map-pin"></i><span data-t="52 Stations|52 ನಿಲ್ದಾಣ"></span></button><button id="lang"></button><button id="saved" data-i="bookmark" data-tip="Saved trains|ಉಳಿಸಿದ ರೈಲುಗಳು"></button><button id="about" data-i="info" data-tip="About the map|ನಕ್ಷೆಯ ಬಗ್ಗೆ"></button></nav>
+</header>
+<main>
+<canvas id="scene" aria-label="3D"></canvas><button id="rideMessage" hidden></button><canvas id="land"></canvas><canvas id="overlay" tabindex="0" aria-label="Rail map"></canvas>
+<div id="loading">ಕರ್ನಾಟ · 3D</div>
+<div class="rideTop"><button id="itinerary"><i data-i="train-front"></i><span><strong id="rName"></strong><small id="rSection"></small></span><i data-i="chevron-down"></i></button></div>
+<div class="liveStrip" id="liveStrip">
+ <span id="liveWeather" title="Live weather at current position"></span>
+ <span id="liveElev" title="Terrain elevation"></span>
+ <span id="stationStyleTag" hidden></span>
+</div>
+<div class="camera">
+ <button data-view="front" data-t="Front|ಮುಂಭಾಗ"></button>
+ <button data-view="side" data-t="Side|ಬದಿ"></button>
+ <button data-view="station" data-t="Station|ನಿಲ್ದಾಣ"></button>
+ <button data-view="rear" data-t="Rear|ಹಿಂಭಾಗ"></button>
+ <button data-view="cab" data-t="Ahead|ಮುಂದೆ"></button>
+ <button data-view="air" data-t="Aerial|ಮೇಲಿನಿಂದ"></button>
+</div>
+<aside>
+<div class="cover"><div class="number"><i data-i="train-front"></i><b id="number"></b></div><button id="save" data-i="bookmark"></button></div>
+<div class="summary">
+<button id="sheet" aria-expanded="false"><span id="mobileNo"></span><strong id="name"></strong><i id="chev"></i></button>
+<div id="ends"></div><div id="stats"></div>
+</div>
+<div class="tabs"><button id="stopsTab" data-t="Stops|ನಿಲ್ದಾಣಗಳು"></button><button id="detailsTab" data-t="Train details|ರೈಲಿನ ವಿವರ"></button></div>
+<div id="rows"></div>
+<div class="notice"><i data-i="clock-3"></i><span data-t="Live reports + 3D replay|ಲೈವ್ ವರದಿ + 3D ದೃಶ್ಯ"></span></div>
+</aside>
+<div class="reports"><button id="statusBtn"><i data-i="clock-3"></i><span id="sourceLabel"></span><b id="liveCount" hidden></b></button><button id="fleetToggle" class="fleetBtn" data-tip="All 6 Trains Live Board|ಎಲ್ಲಾ 6 ರೈಲುಗಳ ಲೈವ್ ಸ್ಥಿತಿ"><span class="pulseDot"></span><span data-t="All Live|ಎಲ್ಲಾ ಲೈವ್"></span></button><button id="replay" data-t="Replay|ಪ್ರಯಾಣ ನೋಡಿ" hidden></button></div>
+<div class="fleetDock" id="fleetDock" aria-label="Live trains fleet"></div>
+<div class="tools">
+<div class="modes"><button id="flat">2D</button><button id="relief">3D</button></div>
+<div class="skyToggle" id="skyToggle" role="group" aria-label="Time of day">
+ <button data-sky="auto" class="active" data-tip="Auto sky (Journey time)|ಸ್ವಯಂಚಾಲಿತ ಆಕಾಶ">Auto</button>
+ <button data-sky="day" data-tip="Daylight|ಹಗಲು">☀</button>
+ <button data-sky="sunset" data-tip="Golden hour|ಸಂಜೆ">◐</button>
+ <button data-sky="night" data-tip="Night lights|ರಾತ್ರಿ">☾</button>
+</div>
+<button id="north" data-tip="Face north|ಉತ್ತರ ದಿಕ್ಕು"><svg width="34" height="34" viewBox="0 0 34 34"><path fill="#e33d3b" d="M17 1L24 18 17 15 10 18Z"/><path fill="#415071" d="M17 33L10 18 17 20 24 18Z"/></svg></button>
+<div class="zoom"><button id="plus" data-i="plus" data-tip="Zoom in|ಹಿಗ್ಗಿಸಿ"></button><button id="minus" data-i="minus" data-tip="Zoom out|ಕುಗ್ಗಿಸಿ"></button></div>
+<button id="fit" data-i="scan" data-tip="Full route|ಪೂರ್ಣ ಮಾರ್ಗ"></button>
+<button id="full" data-i="maximize" data-tip="Full screen|ಪೂರ್ಣ ಪರದೆ"></button>
+</div>
+<div class="player">
+<button id="play"></button>
+<div class="progress"><div class="seekText"><b id="time"></b><small id="simSpeed"></small><span id="next"></span></div><input id="seek" type="range" step=".02" aria-label="Journey time"></div>
+<button id="jump" aria-label="Next"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M5 4L16 12 5 20Z M17 4H20V20H17Z"/></svg></button><button id="speed">1×</button>
+<button id="follow"><i data-i="locate-fixed"></i><span data-t="Follow train|ರೈಲು ಹಿಂಬಾಲಿಸಿ"></span></button>
+</div>
+<a id="place" target="_blank" rel="noopener"><i data-i="map-pin"></i><span id="placeText"></span></a><div id="scale"></div>
+<div class="credit"><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap</a> · <button id="sources">Mapzen · ESA · Open-Meteo</button></div>
+</main>
+<dialog><div class="dialogTop"><strong id="dialogTitle"></strong><button id="close" data-i="x" data-tip="Close|ಮುಚ್ಚಿ"></button></div><div id="content"></div></dialog>
+<script src="icons.js"></script><script src="data.js"></script><script src="terrain.js"></script><script src="ride.js"></script><script src="app.js"></script>
+</body></html>

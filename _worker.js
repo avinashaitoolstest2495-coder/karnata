@@ -2,42 +2,42 @@ function generateGroundedGoldAnswer(rawQuery) {
   const q = (rawQuery || '').toLowerCase().trim();
   
   // Official Jos Alukkas Karnataka Live Rates (josalukkasonline.com/gold-rate-today/karnataka)
-  const g24 = 12600;      // 24K Pure per gram (₹12,600)
-  const g22 = 11545;      // 22K Jewellery per gram (₹11,545)
-  const g18 = 9445;      // 18K Diamond Jewellery per gram (₹9,445)
-  const g14 = 7447;       // 14K Gold per gram (₹7,447)
+  const g24 = 12720;      // 24K Pure per gram (₹12,720)
+  const g22 = 11655;      // 22K Jewellery per gram (₹11,655)
+  const g18 = 9540;      // 18K Diamond Jewellery per gram (₹9,540)
+  const g14 = 7517;       // 14K Gold per gram (₹7,517)
   const pt950 = 5600;    // PT950 Platinum per gram (₹5,600)
-  const sil = 154.43;     // Silver 999 per gram (₹154.43)
-  const sil925 = 142.85;  // Silver 925 per gram (₹142.85)
-  const gsr = 81.6;       // Gold-to-Silver Ratio
+  const sil = 156.67;     // Silver 999 per gram (₹156.67)
+  const sil925 = 144.92;  // Silver 925 per gram (₹144.92)
+  const gsr = 81.2;       // Gold-to-Silver Ratio
 
   const citiesMap = {
-    'bengaluru': { kn: 'ಬೆಂಗಳೂರು', g24: 12600, g22: 11545, g18: 9445, sil: 154.43, hub: 'ನಗರತ್‌ಪೇಟೆ & ಚಿಕ್ಕಪೇಟೆ (Jos Alukkas Showrooms)' },
-    'bangalore': { kn: 'ಬೆಂಗಳೂರು', g24: 12600, g22: 11545, g18: 9445, sil: 154.43, hub: 'ನಗರತ್‌ಪೇಟೆ & ಚಿಕ್ಕಪೇಟೆ (Jos Alukkas Showrooms)' },
-    'mysuru': { kn: 'ಮೈಸೂರು', g24: 12602, g22: 11547, g18: 9447, sil: 154.43, hub: 'ಅಶೋಕ ರಸ್ತೆ (Jos Alukkas Mysuru)' },
-    'mysore': { kn: 'ಮೈಸೂರು', g24: 12602, g22: 11547, g18: 9447, sil: 154.43, hub: 'ಅಶೋಕ ರಸ್ತೆ (Jos Alukkas Mysuru)' },
-    'mangaluru': { kn: 'ಮಂಗಳೂರು', g24: 12600, g22: 11545, g18: 9445, sil: 154.43, hub: 'ಕಾರ್ ಸ್ಟ್ರೀಟ್ & ಹಂಪನಕಟ್ಟೆ (Jos Alukkas Mangaluru)' },
-    'mangalore': { kn: 'ಮಂಗಳೂರು', g24: 12600, g22: 11545, g18: 9445, sil: 154.43, hub: 'ಕಾರ್ ಸ್ಟ್ರೀಟ್ & ಹಂಪನಕಟ್ಟೆ (Jos Alukkas Mangaluru)' },
-    'hubballi': { kn: 'ಹುಬ್ಬಳ್ಳಿ-ಧಾರವಾಡ', g24: 12605, g22: 11550, g18: 9450, sil: 154.43, hub: 'ಕೊಪ್ಪಿಕರ್ ರಸ್ತೆ (Jos Alukkas Hubballi)' },
-    'hubli': { kn: 'ಹುಬ್ಬಳ್ಳಿ-ಧಾರವಾಡ', g24: 12605, g22: 11550, g18: 9450, sil: 154.43, hub: 'ಕೊಪ್ಪಿಕರ್ ರಸ್ತೆ (Jos Alukkas Hubballi)' },
-    'dharwad': { kn: 'ಹುಬ್ಬಳ್ಳಿ-ಧಾರವಾಡ', g24: 12605, g22: 11550, g18: 9450, sil: 154.43, hub: 'ಕೊಪ್ಪಿಕರ್ ರಸ್ತೆ (Jos Alukkas Hubballi)' },
-    'belagavi': { kn: 'ಬೆಳಗಾವಿ', g24: 12603, g22: 11548, g18: 9448, sil: 154.43, hub: 'ಸರಾಫ್ ಗಲ್ಲಿ & ಖಡೇಬಜಾರ್ (Jos Alukkas Belagavi)' },
-    'belgaum': { kn: 'ಬೆಳಗಾವಿ', g24: 12603, g22: 11548, g18: 9448, sil: 154.43, hub: 'ಸರಾಫ್ ಗಲ್ಲಿ & ಖಡೇಬಜಾರ್ (Jos Alukkas Belagavi)' },
-    'kalaburagi': { kn: 'ಕಲಬುರಗಿ', g24: 12607, g22: 11552, g18: 9452, sil: 154.43, hub: 'ಸೂಪರ್ ಮಾರ್ಕೆಟ್ (Jos Alukkas Kalaburagi)' },
-    'gulbarga': { kn: 'ಕಲಬುರಗಿ', g24: 12607, g22: 11552, g18: 9452, sil: 154.43, hub: 'ಸೂಪರ್ ಮಾರ್ಕೆಟ್ (Jos Alukkas Kalaburagi)' },
-    'davanagere': { kn: 'ದಾವಣಗೆರೆ', g24: 12602, g22: 11547, g18: 9447, sil: 154.43, hub: 'ಮಂಡಿಪೇಟೆ (Jos Alukkas Davanagere)' },
-    'shivamogga': { kn: 'ಶಿವಮೊಗ್ಗ', g24: 12601, g22: 11546, g18: 9446, sil: 154.43, hub: 'ಗಾಂಧಿ ಬಜಾರ್ (Jos Alukkas Shivamogga)' },
-    'shimoga': { kn: 'ಶಿವಮೊಗ್ಗ', g24: 12601, g22: 11546, g18: 9446, sil: 154.43, hub: 'ಗಾಂಧಿ ಬಜಾರ್ (Jos Alukkas Shivamogga)' },
-    'tumakuru': { kn: 'ತುಮಕೂರು', g24: 12601, g22: 11546, g18: 9446, sil: 154.43, hub: 'ಎಂ.ಜಿ. ರಸ್ತೆ (Tumakuru)' },
-    'tumkur': { kn: 'ತುಮಕೂರು', g24: 12601, g22: 11546, g18: 9446, sil: 154.43, hub: 'ಎಂ.ಜಿ. ರಸ್ತೆ (Tumakuru)' },
-    'hassan': { kn: 'ಹಾಸನ', g24: 12602, g22: 11547, g18: 9447, sil: 154.43, hub: 'ಬಿ.ಎಂ. ರಸ್ತೆ (Jos Alukkas Hassan)' },
-    'udupi': { kn: 'ಉಡುಪಿ', g24: 12600, g22: 11545, g18: 9445, sil: 154.43, hub: 'ರಥಬೀದಿ & ಕೆ.ಎಂ. ಮಾರ್ಗ (Jos Alukkas Udupi)' },
-    'ballari': { kn: 'ಬಳ್ಳಾರಿ', g24: 12609, g22: 11553, g18: 9453, sil: 154.43, hub: 'ಬ್ರೂಸ್‌ಪೇಟೆ (Jos Alukkas Ballari)' },
-    'bellary': { kn: 'ಬಳ್ಳಾರಿ', g24: 12609, g22: 11553, g18: 9453, sil: 154.43, hub: 'ಬ್ರೂಸ್‌ಪೇಟೆ (Jos Alukkas Ballari)' },
-    'vijayapura': { kn: 'ವಿಜಯಪುರ', g24: 12605, g22: 11550, g18: 9450, sil: 154.43, hub: 'ಸಿದ್ಧೇಶ್ವರ ರಸ್ತೆ (Jos Alukkas Vijayapura)' },
-    'bijapur': { kn: 'ವಿಜಯಪುರ', g24: 12605, g22: 11550, g18: 9450, sil: 154.43, hub: 'ಸಿದ್ಧೇಶ್ವರ ರಸ್ತೆ (Jos Alukkas Vijayapura)' },
-    'bidar': { kn: 'ಬೀದರ್', g24: 12612, g22: 11555, g18: 9455, sil: 154.43, hub: 'ಚೌಬಾರಾ ರಸ್ತೆ (Bidar)' },
-    'raichur': { kn: 'ರಾಯಚೂರು', g24: 12607, g22: 11552, g18: 9452, sil: 154.43, hub: 'ತೆಂಗಿನಕಾಯಿ ಬಜಾರ್ (Raichur)' }
+    'bengaluru': { kn: 'ಬೆಂಗಳೂರು', g24: 12720, g22: 11655, g18: 9540, sil: 156.67, hub: 'ನಗರತ್‌ಪೇಟೆ & ಚಿಕ್ಕಪೇಟೆ (Jos Alukkas Showrooms)' },
+    'bangalore': { kn: 'ಬೆಂಗಳೂರು', g24: 12720, g22: 11655, g18: 9540, sil: 156.67, hub: 'ನಗರತ್‌ಪೇಟೆ & ಚಿಕ್ಕಪೇಟೆ (Jos Alukkas Showrooms)' },
+    'mysuru': { kn: 'ಮೈಸೂರು', g24: 12722, g22: 11657, g18: 9542, sil: 156.67, hub: 'ಅಶೋಕ ರಸ್ತೆ (Jos Alukkas Mysuru)' },
+    'mysore': { kn: 'ಮೈಸೂರು', g24: 12722, g22: 11657, g18: 9542, sil: 156.67, hub: 'ಅಶೋಕ ರಸ್ತೆ (Jos Alukkas Mysuru)' },
+    'mangaluru': { kn: 'ಮಂಗಳೂರು', g24: 12720, g22: 11655, g18: 9540, sil: 156.67, hub: 'ಕಾರ್ ಸ್ಟ್ರೀಟ್ & ಹಂಪನಕಟ್ಟೆ (Jos Alukkas Mangaluru)' },
+    'mangalore': { kn: 'ಮಂಗಳೂರು', g24: 12720, g22: 11655, g18: 9540, sil: 156.67, hub: 'ಕಾರ್ ಸ್ಟ್ರೀಟ್ & ಹಂಪನಕಟ್ಟೆ (Jos Alukkas Mangaluru)' },
+    'hubballi': { kn: 'ಹುಬ್ಬಳ್ಳಿ-ಧಾರವಾಡ', g24: 12725, g22: 11660, g18: 9545, sil: 156.67, hub: 'ಕೊಪ್ಪಿಕರ್ ರಸ್ತೆ (Jos Alukkas Hubballi)' },
+    'hubli': { kn: 'ಹುಬ್ಬಳ್ಳಿ-ಧಾರವಾಡ', g24: 12725, g22: 11660, g18: 9545, sil: 156.67, hub: 'ಕೊಪ್ಪಿಕರ್ ರಸ್ತೆ (Jos Alukkas Hubballi)' },
+    'dharwad': { kn: 'ಹುಬ್ಬಳ್ಳಿ-ಧಾರವಾಡ', g24: 12725, g22: 11660, g18: 9545, sil: 156.67, hub: 'ಕೊಪ್ಪಿಕರ್ ರಸ್ತೆ (Jos Alukkas Hubballi)' },
+    'belagavi': { kn: 'ಬೆಳಗಾವಿ', g24: 12723, g22: 11658, g18: 9543, sil: 156.67, hub: 'ಸರಾಫ್ ಗಲ್ಲಿ & ಖಡೇಬಜಾರ್ (Jos Alukkas Belagavi)' },
+    'belgaum': { kn: 'ಬೆಳಗಾವಿ', g24: 12723, g22: 11658, g18: 9543, sil: 156.67, hub: 'ಸರಾಫ್ ಗಲ್ಲಿ & ಖಡೇಬಜಾರ್ (Jos Alukkas Belagavi)' },
+    'kalaburagi': { kn: 'ಕಲಬುರಗಿ', g24: 12727, g22: 11662, g18: 9547, sil: 156.67, hub: 'ಸೂಪರ್ ಮಾರ್ಕೆಟ್ (Jos Alukkas Kalaburagi)' },
+    'gulbarga': { kn: 'ಕಲಬುರಗಿ', g24: 12727, g22: 11662, g18: 9547, sil: 156.67, hub: 'ಸೂಪರ್ ಮಾರ್ಕೆಟ್ (Jos Alukkas Kalaburagi)' },
+    'davanagere': { kn: 'ದಾವಣಗೆರೆ', g24: 12722, g22: 11657, g18: 9542, sil: 156.67, hub: 'ಮಂಡಿಪೇಟೆ (Jos Alukkas Davanagere)' },
+    'shivamogga': { kn: 'ಶಿವಮೊಗ್ಗ', g24: 12721, g22: 11656, g18: 9541, sil: 156.67, hub: 'ಗಾಂಧಿ ಬಜಾರ್ (Jos Alukkas Shivamogga)' },
+    'shimoga': { kn: 'ಶಿವಮೊಗ್ಗ', g24: 12721, g22: 11656, g18: 9541, sil: 156.67, hub: 'ಗಾಂಧಿ ಬಜಾರ್ (Jos Alukkas Shivamogga)' },
+    'tumakuru': { kn: 'ತುಮಕೂರು', g24: 12721, g22: 11656, g18: 9541, sil: 156.67, hub: 'ಎಂ.ಜಿ. ರಸ್ತೆ (Tumakuru)' },
+    'tumkur': { kn: 'ತುಮಕೂರು', g24: 12721, g22: 11656, g18: 9541, sil: 156.67, hub: 'ಎಂ.ಜಿ. ರಸ್ತೆ (Tumakuru)' },
+    'hassan': { kn: 'ಹಾಸನ', g24: 12722, g22: 11657, g18: 9542, sil: 156.67, hub: 'ಬಿ.ಎಂ. ರಸ್ತೆ (Jos Alukkas Hassan)' },
+    'udupi': { kn: 'ಉಡುಪಿ', g24: 12720, g22: 11655, g18: 9540, sil: 156.67, hub: 'ರಥಬೀದಿ & ಕೆ.ಎಂ. ಮಾರ್ಗ (Jos Alukkas Udupi)' },
+    'ballari': { kn: 'ಬಳ್ಳಾರಿ', g24: 12729, g22: 11663, g18: 9548, sil: 156.67, hub: 'ಬ್ರೂಸ್‌ಪೇಟೆ (Jos Alukkas Ballari)' },
+    'bellary': { kn: 'ಬಳ್ಳಾರಿ', g24: 12729, g22: 11663, g18: 9548, sil: 156.67, hub: 'ಬ್ರೂಸ್‌ಪೇಟೆ (Jos Alukkas Ballari)' },
+    'vijayapura': { kn: 'ವಿಜಯಪುರ', g24: 12725, g22: 11660, g18: 9545, sil: 156.67, hub: 'ಸಿದ್ಧೇಶ್ವರ ರಸ್ತೆ (Jos Alukkas Vijayapura)' },
+    'bijapur': { kn: 'ವಿಜಯಪುರ', g24: 12725, g22: 11660, g18: 9545, sil: 156.67, hub: 'ಸಿದ್ಧೇಶ್ವರ ರಸ್ತೆ (Jos Alukkas Vijayapura)' },
+    'bidar': { kn: 'ಬೀದರ್', g24: 12732, g22: 11665, g18: 9550, sil: 156.67, hub: 'ಚೌಬಾರಾ ರಸ್ತೆ (Bidar)' },
+    'raichur': { kn: 'ರಾಯಚೂರು', g24: 12727, g22: 11662, g18: 9547, sil: 156.67, hub: 'ತೆಂಗಿನಕಾಯಿ ಬಜಾರ್ (Raichur)' }
   };
 
   // 1. WEDDING JEWELLERY TIMING
@@ -46,8 +46,8 @@ function generateGroundedGoldAnswer(rawQuery) {
       answer: `### 💍 ಜೋಸ್ ಆಲುಕ್ಕಾಸ್ ಮದುವೆ ಆಭರಣ ಖರೀದಿ ಮಾರ್ಗದರ್ಶಿ (Jos Alukkas Wedding Jewellery)
 
 * **1. ಇಂದಿನ ಅಧಿಕೃತ ದರಗಳು (Jos Alukkas Rates):**
-  * **22K ಆಭರಣ ಚಿನ್ನ:** **₹11,545 / ಗ್ರಾಂ** (₹92,360 / 1 ಪವನ್ - 8 ಗ್ರಾಂ)
-  * **18K ಡೈಮಂಡ್ ಜ್ಯುವೆಲ್ಲರಿ:** **₹9,445 / ಗ್ರಾಂ**
+  * **22K ಆಭರಣ ಚಿನ್ನ:** **₹11,655 / ಗ್ರಾಂ** (₹93,240 / 1 ಪವನ್ - 8 ಗ್ರಾಂ)
+  * **18K ಡೈಮಂಡ್ ಜ್ಯುವೆಲ್ಲರಿ:** **₹9,540 / ಗ್ರಾಂ**
 
 * **2. ಮದುವೆ ಉಳಿತಾಯ ತಂತ್ರ:**
   * ಮುಂಚಿತವಾಗಿ (Advance Booking) ಆರ್ಡರ್ ನೀಡಿದರೆ ಮೇಕಿಂಗ್ ಚಾರ್ಜ್‌ನಲ್ಲಿ ರಿಯಾಯಿತಿ ದೊರೆಯುತ್ತದೆ.
@@ -67,8 +67,8 @@ function generateGroundedGoldAnswer(rawQuery) {
       answer: `### ⚖️ ಚಿನ್ನ vs ಬೆಳ್ಳಿ ಹೂಡಿಕೆ ಸಾಮರ್ಥ್ಯ ವಿಶ್ಲೇಷಣೆ (Gold vs Silver GSR Analysis)
 
 * **1. ಜೋಸ್ ಆಲುಕ್ಕಾಸ್ ಇಂದಿನ ದರಗಳು:**
-  * 24K ಚಿನ್ನ: **₹12,600/ಗ್ರಾಂ** | 22K ಚಿನ್ನ: **₹11,545/ಗ್ರಾಂ**
-  * ಶುದ್ಧ ಬೆಳ್ಳಿ: **₹154.43/ಗ್ರಾಂ** (₹154,430/ಕೆಜಿ) | ಬೆಳ್ಳಿ 925: **₹142.85/ಗ್ರಾಂ**
+  * 24K ಚಿನ್ನ: **₹12,720/ಗ್ರಾಂ** | 22K ಚಿನ್ನ: **₹11,655/ಗ್ರಾಂ**
+  * ಶುದ್ಧ ಬೆಳ್ಳಿ: **₹156.67/ಗ್ರಾಂ** (₹156,670/ಕೆಜಿ) | ಬೆಳ್ಳಿ 925: **₹144.92/ಗ್ರಾಂ**
 
 * **2. ಹೂಡಿಕೆ ಸಲಹೆ:**
   * ದೀರ್ಘಾವಧಿಗೆ ನಿಮ್ಮ ಹೂಡಿಕೆಯ 70% ಚಿನ್ನದಲ್ಲಿ ಮತ್ತು 30% ಶುದ್ಧ ಬೆಳ್ಳಿಯಲ್ಲಿ ಹಂಚಿಕೆ ಮಾಡುವುದು ಅತ್ಯುತ್ತಮ.`,
@@ -98,7 +98,7 @@ function generateGroundedGoldAnswer(rawQuery) {
 
 ---
 🏛️ **ಶೋರೂಂ & ಮಾರುಕಟ್ಟೆ ಕೇಂದ್ರ:** ${matchedCity.hub}
-💡 **ಮಾಹಿತಿ:** ಅಧಿಕೃತ ಜೋಸ್ ಆಲುಕ್ಕಾಸ್ ಕರ್ನಾಟಕ ದರ (Updated on: 2026-12-28T09:21:59 (Jos Alukkas Official)).`,
+💡 **ಮಾಹಿತಿ:** ಅಧಿಕೃತ ಜೋಸ್ ಆಲುಕ್ಕಾಸ್ ಕರ್ನಾಟಕ ದರ (Updated on: 2026-12-29T09:22:12 (Jos Alukkas Official)).`,
       cards: [
         { title: `📍 ${matchedCity.kn} ಜೋಸ್ ಆಲುಕ್ಕಾಸ್ ದರ`, url: "/gold-rate.html", icon: "📍" },
         { title: "🧮 ಆಭರಣ ಬೆಲೆ ಕ್ಯಾಲ್ಕುಲೇಟರ್", url: "/gold-rate.html", icon: "🧮" }
@@ -115,16 +115,16 @@ function generateGroundedGoldAnswer(rawQuery) {
 
 | ನಗರ (City) | 24K ಚಿನ್ನ (1g) | 22K ಆಭರಣ (1g) | 1 ಪವನ್ (8g) | ಬೆಳ್ಳಿ (1g) | 1 ಕೆಜಿ ಬೆಳ್ಳಿ |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **ಬೆಂಗಳೂರು (Bengaluru)** | **₹12,600** | **₹11,545** | **₹92,360** | **₹154.43** | **₹154,430** |
-| **ಮೈಸೂರು (Mysuru)** | ₹12,602 | ₹11,547 | ₹92,376 | ₹154.43 | ₹154,430 |
-| **ಮಂಗಳೂರು (Mangaluru)** | ₹12,600 | ₹11,545 | ₹92,360 | ₹154.43 | ₹154,430 |
-| **ಹುಬ್ಬಳ್ಳಿ-ಧಾರವಾಡ (Hubballi)** | ₹12,605 | ₹11,550 | ₹92,400 | ₹154.43 | ₹154,430 |
-| **ಬೆಳಗಾವಿ (Belagavi)** | ₹12,603 | ₹11,548 | ₹92,384 | ₹154.43 | ₹154,430 |
-| **ಕಲಬುರಗಿ (Kalaburagi)** | ₹12,607 | ₹11,552 | ₹92,416 | ₹154.43 | ₹154,430 |
-| **ಉಡುಪಿ (Udupi)** | ₹12,600 | ₹11,545 | ₹92,360 | ₹154.43 | ₹154,430 |
-| **ದಾವಣಗೆರೆ (Davanagere)** | ₹12,602 | ₹11,547 | ₹92,376 | ₹154.43 | ₹154,430 |
-| **ಶಿವಮೊಗ್ಗ (Shivamogga)** | ₹12,601 | ₹11,546 | ₹92,368 | ₹154.43 | ₹154,430 |
-| **ಬಳ್ಳಾರಿ (Ballari)** | ₹12,609 | ₹11,553 | ₹92,424 | ₹154.43 | ₹154,430 |
+| **ಬೆಂಗಳೂರು (Bengaluru)** | **₹12,720** | **₹11,655** | **₹93,240** | **₹156.67** | **₹156,670** |
+| **ಮೈಸೂರು (Mysuru)** | ₹12,722 | ₹11,657 | ₹93,256 | ₹156.67 | ₹156,670 |
+| **ಮಂಗಳೂರು (Mangaluru)** | ₹12,720 | ₹11,655 | ₹93,240 | ₹156.67 | ₹156,670 |
+| **ಹುಬ್ಬಳ್ಳಿ-ಧಾರವಾಡ (Hubballi)** | ₹12,725 | ₹11,660 | ₹93,280 | ₹156.67 | ₹156,670 |
+| **ಬೆಳಗಾವಿ (Belagavi)** | ₹12,723 | ₹11,658 | ₹93,264 | ₹156.67 | ₹156,670 |
+| **ಕಲಬುರಗಿ (Kalaburagi)** | ₹12,727 | ₹11,662 | ₹93,296 | ₹156.67 | ₹156,670 |
+| **ಉಡುಪಿ (Udupi)** | ₹12,720 | ₹11,655 | ₹93,240 | ₹156.67 | ₹156,670 |
+| **ದಾವಣಗೆರೆ (Davanagere)** | ₹12,722 | ₹11,657 | ₹93,256 | ₹156.67 | ₹156,670 |
+| **ಶಿವಮೊಗ್ಗ (Shivamogga)** | ₹12,721 | ₹11,656 | ₹93,248 | ₹156.67 | ₹156,670 |
+| **ಬಳ್ಳಾರಿ (Ballari)** | ₹12,729 | ₹11,663 | ₹93,304 | ₹156.67 | ₹156,670 |
 
 *(ಮೂಲ: ಜೋಸ್ ಆಲುಕ್ಕಾಸ್ ಕರ್ನಾಟಕ ಅಧಿಕೃತ ದರಗಳು).*`,
       cards: [{ title: "🏙️ 15 ನಗರಗಳ ಪೂರ್ಣ ಕೋಷ್ಟಕ", url: "/gold-rate.html", icon: "🏙️" }],
@@ -139,17 +139,17 @@ function generateGroundedGoldAnswer(rawQuery) {
       answer: `### 🥈 ಇಂದು ಕರ್ನಾಟಕದಲ್ಲಿ ಅಧಿಕೃತ ಬೆಳ್ಳಿ ದರ (Jos Alukkas Live Silver Rates)
 
 * **ಶುದ್ಧ ಬೆಳ್ಳಿ (Silver 999):**
-  * **1 ಗ್ರಾಂ:** **₹154.43**
-  * **10 ಗ್ರಾಂ:** **₹1,544.30**
-  * **100 ಗ್ರಾಂ:** **₹15,443.00**
-  * **1 ಕಿಲೋಗ್ರಾಂ (1 Kg):** **₹154,430.00**
+  * **1 ಗ್ರಾಂ:** **₹156.67**
+  * **10 ಗ್ರಾಂ:** **₹1,566.70**
+  * **100 ಗ್ರಾಂ:** **₹15,667.00**
+  * **1 ಕಿಲೋಗ್ರಾಂ (1 Kg):** **₹156,670.00**
 
 * **ಆಭರಣ ಬೆಳ್ಳಿ (Silver 925):**
-  * **1 ಗ್ರಾಂ:** **₹142.85**
-  * **1 ಕಿಲೋಗ್ರಾಂ:** **₹142,850.00**
+  * **1 ಗ್ರಾಂ:** **₹144.92**
+  * **1 ಕಿಲೋಗ್ರಾಂ:** **₹144,920.00**
 
 ---
-💡 ಮೂಲ: ಜೋಸ್ ಆಲುಕ್ಕಾಸ್ ಕರ್ನಾಟಕ ಅಧಿಕೃತ ಬೆಲೆ (Updated on: 2026-12-28T09:21:59 (Jos Alukkas Official)).`,
+💡 ಮೂಲ: ಜೋಸ್ ಆಲುಕ್ಕಾಸ್ ಕರ್ನಾಟಕ ಅಧಿಕೃತ ಬೆಲೆ (Updated on: 2026-12-29T09:22:12 (Jos Alukkas Official)).`,
       cards: [{ title: "🪙 ಲೈವ್ ಬೆಳ್ಳಿ ದರ ಚಾರ್ಟ್", url: "/gold-rate.html", icon: "🪙" }],
       sources: [{ name: "Jos Alukkas Karnataka", url: "https://www.josalukkasonline.com/gold-rate-today/karnataka" }],
       provider: "Jos Alukkas Live Karnataka Telemetry"
@@ -163,8 +163,8 @@ function generateGroundedGoldAnswer(rawQuery) {
 
 | ದಿನಾಂಕ (Date) | 24K ಚಿನ್ನ (1g) | 22K ಆಭರಣ (1g) | 18K ಚಿನ್ನ (1g) | ದೈನಂದಿನ ಬದಲಾವಣೆ |
 | :--- | :--- | :--- | :--- | :--- |
-| **ಇಂದು (Today)** | **₹12,600** | **₹11,545** | **₹9,445** | **-₹131 🔴 (ಇಳಿಕೆ)** |
-| **ನಿನ್ನೆ (Yesterday)** | ₹12,731 | ₹11,665 | ₹9,543 | -₹1,669 🔴 (ಇಳಿಕೆ) |
+| **ಇಂದು (Today)** | **₹12,720** | **₹11,655** | **₹9,540** | **+₹120 🟢 (ಏರಿಕೆ)** |
+| **ನಿನ್ನೆ (Yesterday)** | ₹12,600 | ₹11,545 | ₹9,450 | -₹1,800 🔴 (ಇಳಿಕೆ) |
 
 ---
 📊 ಅಧಿಕೃತ ಜೋಸ್ ಆಲುಕ್ಕಾಸ್ 365-ದಿನಗಳ ಲೈವ್ ಡಾಟಾಬೇಸ್‌ನಿಂದ ಪಡೆಯಲಾಗಿದೆ.`,
@@ -176,18 +176,18 @@ function generateGroundedGoldAnswer(rawQuery) {
 
   // 6. BUY TODAY DECISION
   if (q.includes('ಖರೀದಿ') || q.includes('ಕೊಳ್ಳ') || q.includes('buy') || q.includes('ತಗೋ') || q.includes('ತೆಗೆದುಕೊಳ್ಳ')) {
-    const actionAdvice = -131 <= 0 ? "✅ **ಖರೀದಿಗೆ ಅತ್ಯುತ್ತಮ ದಿನ (Price Dip Opportunity)** - ಇಂದಿನ ಇಳಿಕೆಯನ್ನು ಬಳಸಿಕೊಳ್ಳಿ." : "⚠️ ಬೆಲೆ ಏರಿಕೆಯಾಗಿದೆ - ತುರ್ತು ಅಗತ್ಯವಿದ್ದರೆ ಮಾತ್ರ ಭಾಗಶಃ ಖರೀದಿಸಿ (SIP).";
+    const actionAdvice = 120 <= 0 ? "✅ **ಖರೀದಿಗೆ ಅತ್ಯುತ್ತಮ ದಿನ (Price Dip Opportunity)** - ಇಂದಿನ ಇಳಿಕೆಯನ್ನು ಬಳಸಿಕೊಳ್ಳಿ." : "⚠️ ಬೆಲೆ ಏರಿಕೆಯಾಗಿದೆ - ತುರ್ತು ಅಗತ್ಯವಿದ್ದರೆ ಮಾತ್ರ ಭಾಗಶಃ ಖರೀದಿಸಿ (SIP).";
     return {
       answer: `### 🟢 ಇಂದಿನ ಚಿನ್ನ ಖರೀದಿ ವಿಶ್ಲೇಷಣೆ (Jos Alukkas Market Analysis)
 
 * **1. ಇಂದಿನ ದರ ಮತ್ತು ಬದಲಾವಣೆ:**
-  ಇಂದು ಜೋಸ್ ಆಲುಕ್ಕಾಸ್‌ನಲ್ಲಿ 24K ಚಿನ್ನ **₹12,600/ಗ್ರಾಂ** (ನಿನ್ನೆ: ₹12,731 | ಬದಲಾವಣೆ: -₹131 🔴 (ಇಳಿಕೆ)). 22K ಆಭರಣ ಚಿನ್ನ **₹11,545/ಗ್ರಾಂ** ಆಗಿದೆ.
+  ಇಂದು ಜೋಸ್ ಆಲುಕ್ಕಾಸ್‌ನಲ್ಲಿ 24K ಚಿನ್ನ **₹12,720/ಗ್ರಾಂ** (ನಿನ್ನೆ: ₹12,600 | ಬದಲಾವಣೆ: +₹120 🟢 (ಏರಿಕೆ)). 22K ಆಭರಣ ಚಿನ್ನ **₹11,655/ಗ್ರಾಂ** ಆಗಿದೆ.
   
 * **2. AI ಶಿಫಾರಸು:**
   * ಹಂತ ಹಂತವಾಗಿ (SIP) ಖರೀದಿಸಿ.
   * ಎಲ್ಲಾ ಆಭರಣಗಳ ಮೇಲೆ **BIS 916 ಹಾಲ್‌ಮಾರ್ಕ್ ಮತ್ತು 6-ಅಂಕಿಯ HUID ಸಂಖ್ಯೆ** ಪರಿಶೀಲಿಸಿ.
 
-* **3. ಅಂತಿಮ ತೀರ್ಮಾನ:** ✅ **ಖರೀದಿಗೆ ಅತ್ಯುತ್ತಮ ದಿನ (Price Dip Opportunity)** - ಇಂದಿನ ಇಳಿಕೆಯನ್ನು ಬಳಸಿಕೊಳ್ಳಿ.`,
+* **3. ಅಂತಿಮ ತೀರ್ಮಾನ:** ⚠️ ಬೆಲೆ ಏರಿಕೆಯಾಗಿದೆ - ತುರ್ತು ಅಗತ್ಯವಿದ್ದರೆ ಮಾತ್ರ ಭಾಗಶಃ ಖರೀದಿಸಿ (SIP).`,
       cards: [{ title: "🟢 ಲೈವ್ ಗೋಲ್ಡ್ ಪೋರ್ಟಲ್", url: "/gold-rate.html", icon: "🟢" }],
       sources: [{ name: "Jos Alukkas Karnataka", url: "https://www.josalukkasonline.com/gold-rate-today/karnataka" }],
       provider: "Jos Alukkas Live Karnataka Telemetry"
@@ -200,7 +200,7 @@ function generateGroundedGoldAnswer(rawQuery) {
       answer: `### 🟡 ಚಿನ್ನ ಮಾರಾಟ & ಎಕ್ಸ್‌ಚೇಂಜ್ ವಿಶ್ಲೇಷಣೆ (Jos Alukkas Exchange)
 
 * **1. ಇಂದಿನ ಮಾರುಕಟ್ಟೆ ಸ್ಥಿತಿ:**
-  22K ಆಭರಣ ಚಿನ್ನದ ಮೌಲ್ಯ **₹11,545 / ಗ್ರಾಂ** ನಲ್ಲಿದೆ.
+  22K ಆಭರಣ ಚಿನ್ನದ ಮೌಲ್ಯ **₹11,655 / ಗ್ರಾಂ** ನಲ್ಲಿದೆ.
   
 * **2. ಹಳೆಯ ಒಡವೆ ಎಕ್ಸ್‌ಚೇಂಜ್:**
   * ಹಳೆಯ ಒಡವೆಗಳನ್ನು ಜೋಸ್ ಆಲುಕ್ಕಾಸ್ ಶೋರೂಂಗಳಲ್ಲಿ ಕಂಪ್ಯೂಟರೀಕೃತ ಕ್ಯಾರಟ್ ಮೀಟರ್‌ನಲ್ಲಿ ಪರೀಕ್ಷಿಸಿ ಗರಿಷ್ಠ ಮೌಲ್ಯ ಪಡೆಯಬಹುದು.
@@ -217,26 +217,26 @@ function generateGroundedGoldAnswer(rawQuery) {
       answer: `### 🥇 ಇಂದು ಕರ್ನಾಟಕದಲ್ಲಿ ಅಧಿಕೃತ ಜೋಸ್ ಆಲುಕ್ಕಾಸ್ ಚಿನ್ನದ ದರ (Jos Alukkas Gold Rate Today)
 
 * **24 ಕ್ಯಾರಟ್ ಶುದ್ಧ ಅಪರಂಜಿ ಚಿನ್ನ (24K Gold / Gram):**
-  * **1 ಗ್ರಾಂ:** **₹12,600** *(ನಿನ್ನೆ: ₹12,731 | ಬದಲಾವಣೆ: -₹131 🔴 (ಇಳಿಕೆ))*
-  * **10 ಗ್ರಾಂ:** **₹126,000**
-  * **100 ಗ್ರಾಂ:** **₹1,260,000**
+  * **1 ಗ್ರಾಂ:** **₹12,720** *(ನಿನ್ನೆ: ₹12,600 | ಬದಲಾವಣೆ: +₹120 🟢 (ಏರಿಕೆ))*
+  * **10 ಗ್ರಾಂ:** **₹127,200**
+  * **100 ಗ್ರಾಂ:** **₹1,272,000**
 
 * **22 ಕ್ಯಾರಟ್ ಆಭರಣ ಚಿನ್ನ (22K Gold / Gram):**
-  * **1 ಗ್ರಾಂ:** **₹11,545** *(ನಿನ್ನೆ: ₹11,665 | ಬದಲಾವಣೆ: -₹120 🔴 (ಇಳಿಕೆ))*
-  * **1 ಪವನ್ (8 ಗ್ರಾಂ):** **₹92,360**
-  * **10 ಗ್ರಾಂ:** **₹115,450**
+  * **1 ಗ್ರಾಂ:** **₹11,655** *(ನಿನ್ನೆ: ₹11,545 | ಬದಲಾವಣೆ: +₹110 🟢 (ಏರಿಕೆ))*
+  * **1 ಪವನ್ (8 ಗ್ರಾಂ):** **₹93,240**
+  * **10 ಗ್ರಾಂ:** **₹116,550**
 
 * **18 ಕ್ಯಾರಟ್ ಚಿನ್ನ (18K Gold / Gram):**
-  * **1 ಗ್ರಾಂ:** **₹9,445** *(ನಿನ್ನೆ: ₹9,543 | ಬದಲಾವಣೆ: -₹98 🔴 (ಇಳಿಕೆ))*
-  * **10 ಗ್ರಾಂ:** **₹94,450**
+  * **1 ಗ್ರಾಂ:** **₹9,540** *(ನಿನ್ನೆ: ₹9,450 | ಬದಲಾವಣೆ: +₹90 🟢 (ಏರಿಕೆ))*
+  * **10 ಗ್ರಾಂ:** **₹95,400**
 
-* **14 ಕ್ಯಾರಟ್ ಚಿನ್ನ (14K Gold):** **₹7,447 / ಗ್ರಾಂ**
+* **14 ಕ್ಯಾರಟ್ ಚಿನ್ನ (14K Gold):** **₹7,517 / ಗ್ರಾಂ**
 * **ಪ್ಲಾಟಿನಂ (PT950 Platinum):** **₹5,600 / ಗ್ರಾಂ**
-* **ಶುದ್ಧ ಬೆಳ್ಳಿ (Silver 999):** **₹154.43 / ಗ್ರಾಂ** (₹154,430 / 1 ಕೆಜಿ)
+* **ಶುದ್ಧ ಬೆಳ್ಳಿ (Silver 999):** **₹156.67 / ಗ್ರಾಂ** (₹156,670 / 1 ಕೆಜಿ)
 
 ---
-🕒 **ಅಧಿಕೃತ ಮೂಲ:** ಜೋಸ್ ಆಲುಕ್ಕಾಸ್ ಕರ್ನಾಟಕ (Updated on: 2026-12-28T09:21:59 (Jos Alukkas Official))
-💡 **ಬಿಲ್ ಸೂತ್ರ:** ಆಭರಣ ಮೊತ್ತ = (ತೂಕ × ₹11,545) + ಮೇಕಿಂಗ್ ಶುಲ್ಕ + 3% GST + ₹45 BIS ಹಾಲ್‌ಮಾರ್ಕ್ ಶುಲ್ಕ.`,
+🕒 **ಅಧಿಕೃತ ಮೂಲ:** ಜೋಸ್ ಆಲುಕ್ಕಾಸ್ ಕರ್ನಾಟಕ (Updated on: 2026-12-29T09:22:12 (Jos Alukkas Official))
+💡 **ಬಿಲ್ ಸೂತ್ರ:** ಆಭರಣ ಮೊತ್ತ = (ತೂಕ × ₹11,655) + ಮೇಕಿಂಗ್ ಶುಲ್ಕ + 3% GST + ₹45 BIS ಹಾಲ್‌ಮಾರ್ಕ್ ಶುಲ್ಕ.`,
       cards: [
         { title: "🥇 ಲೈವ್ ಜೋಸ್ ಆಲುಕ್ಕಾಸ್ ದರ ಪೋರ್ಟಲ್", url: "/gold-rate.html", icon: "🥇" },
         { title: "🧮 ಆಭರಣ ಬೆಲೆ & ಮೇಕಿಂಗ್ ಕ್ಯಾಲ್ಕುಲೇಟರ್", url: "/gold-rate.html", icon: "🧮" },
@@ -249,6 +249,58 @@ function generateGroundedGoldAnswer(rawQuery) {
 
   return null;
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -14994,6 +15046,48 @@ export default {
 
 
     const url = new URL(request.url);
+
+    // Route: Karnata Rail Atlas 3D Live Status API (/rail/status)
+    if (url.pathname === '/rail/status' || url.pathname === '/rail/status/') {
+      const TRAIN_IDS = ['16575', '16515', '20661', '12079', '12614', '16206'];
+      const cors = {
+        'content-type': 'application/json; charset=utf-8',
+        'access-control-allow-origin': '*',
+        'access-control-allow-methods': 'GET, POST, OPTIONS',
+        'access-control-allow-headers': 'content-type, authorization',
+        'x-content-type-options': 'nosniff',
+      };
+      if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: cors });
+      const store = env.RAIL_REPORTS || env.NK_DATA;
+      const key = env.RAIL_REPORTS ? 'status' : 'rail:status';
+      if (!store) return new Response(JSON.stringify({ ok: false, live: false, generated: null, reports: {}, error: 'KV unbound' }), { status: 200, headers: { ...cors, 'cache-control': 'public, max-age=15' } });
+      if (request.method === 'GET') {
+        const raw = await store.get(key);
+        return new Response(raw || JSON.stringify({ ok: true, live: false, empty: true, generated: null, reports: {} }), { status: 200, headers: { ...cors, 'cache-control': 'public, max-age=30' } });
+      }
+      if (request.method !== 'POST') return new Response(null, { status: 405, headers: cors });
+      const token = env.RAIL_PUSH_TOKEN;
+      if (!token || token.length < 32 || request.headers.get('authorization') !== 'Bearer ' + token) return new Response(null, { status: 403, headers: cors });
+      if (Number(request.headers.get('content-length')) > 64000) return new Response(null, { status: 413, headers: cors });
+      try {
+        const body = await request.text();
+        if (body.length > 64000) return new Response(null, { status: 413, headers: cors });
+        const payload = JSON.parse(body);
+        const genTime = Date.parse(payload.generated);
+        if (!Number.isFinite(genTime) || Math.abs(Date.now() - genTime) > 600000 || !payload.reports || Array.isArray(payload.reports)) throw new Error('invalid');
+        for (const [id, r] of Object.entries(payload.reports)) {
+          if (!TRAIN_IDS.includes(id) || r.number !== id || !Number.isFinite(Date.parse(r.at)) || !r.stops || !r.code) throw new Error('invalid');
+        }
+        const old = await store.get(key, 'json');
+        if (old?.generated && Date.parse(old.generated) >= genTime) return new Response(null, { status: 409, headers: cors });
+        for (const [n, r] of Object.entries(old?.reports || {})) if (!payload.reports[n] || r.at > payload.reports[n].at) payload.reports[n] = r;
+        payload.live = true;
+        await store.put(key, JSON.stringify(payload), { expirationTtl: 172800 });
+        return new Response(null, { status: 204, headers: cors });
+      } catch {
+        return new Response(null, { status: 400, headers: cors });
+      }
+    }
 
 
 
