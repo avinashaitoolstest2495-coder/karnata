@@ -1,5 +1,5 @@
 # 🌟 SAMAGRA KARNATA & INDIA KNOWLEDGE BASE (ಸಮಗ್ರ ಕರ್ನಾಟಕ & ಭಾರತ ಜ್ಞಾನಕೋಶ)
-> **Generated:** 2026-12-29 10:51:37 IST  
+> **Generated:** 2026-12-30 09:21:23 IST  
 > **Source:** Karnata.in Official AI Knowledge Engine  
 > **Modules Included:** 7 Modules | 31 Districts | 240+ Taluks | 13 Dams | 1901-2026 Gold | 8 Jnanpith | 5 Guarantees  
 
@@ -1715,10 +1715,10 @@
 
 # 💰 ಕರ್ನಾಟಕ ಚಿನ್ನ ಹಾಗೂ ಬೆಳ್ಳಿ ಲೈವ್ ದರ & 125 ವರ್ಷಗಳ ಇತಿಹಾಸ (Gold & Silver Analytics)
 
-* **ಅಧಿಕೃತ ದಿನಾಂಕ:** 2026-12-29
+* **ಅಧಿಕೃತ ದಿನಾಂಕ:** 2026-12-30
 * **24K ಶುದ್ಧ ಚಿನ್ನ:** ₹12720 / 1 ಗ್ರಾಂ (₹127,200 / 10 ಗ್ರಾಂ)
 * **22K ಆಭರಣ ಚಿನ್ನ:** ₹11655 / 1 ಗ್ರಾಂ (₹93,240 / 8 ಗ್ರಾಂ 1 ಪವನ್)
-* **ಬೆಳ್ಳಿ (Silver 999):** ₹156.65 / 1 ಗ್ರಾಂ (₹156,650 / 1 ಕೆಜಿ)
+* **ಬೆಳ್ಳಿ (Silver 999):** ₹152.36 / 1 ಗ್ರಾಂ (₹152,360 / 1 ಕೆಜಿ)
 
 ---
 
@@ -1792,12 +1792,12 @@
 
 ### kalaburagi ಜಿಲ್ಲೆ:
 * **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ರಾಯಪ್ಪ ಹುಣಸಗಿ
-* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಶ್ರೀ ಕುಲದೀಪ್ ಕುಮಾರ್ ಆರ್. ಜೈನ್
+* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಶ್ರೀ ಮಾನೆ ಸ್ವಪ್ನಿಲ್ ತುಕಾರಾಂ
 * **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಶ್ರೀ ರಾಹುಲ್ ಶರಣಪ್ಪ ಸಂಕನೂರ್
 
 ### ballari ಜಿಲ್ಲೆ:
 * **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ಶ್ರೀ ನಾಗೇಂದ್ರ ಪ್ರಸಾದ್‌ ಕೆ.
-* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಡಾ|| ಸುಮನ್ ಡಿ. ಪೆನ್ನೇಕರ್
+* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಶ್ರೀ ಅನುಪಮ್ ಅಗ್ರವಾಲ್
 * **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಶ್ರೀ ಮುಹಮ್ಮದ್‌ ಹಾರಿಸ್‌ ಸುಮೇರ್
 
 ### vijayanagara ಜಿಲ್ಲೆ:
@@ -1827,12 +1827,12 @@
 
 ### yadgir ಜಿಲ್ಲೆ:
 * **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ಲಭ್ಯವಿಲ್ಲ
-* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಶ್ರೀ ಪೃಥ್ವಿಕ್ ಶಂಕರ್
+* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಕು|| ಶಾಲೂ
 * **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಶ್ರೀ ಜುಬಿನ್‌ ಮಹಾಪಾತ್ರ
 
 ### raichur ಜಿಲ್ಲೆ:
 * **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ಶ್ರೀಮತಿ ಪೂವಿತ ಎಸ್
-* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಶ್ರೀ ಅರುಣಾಗ್ಷು ಗಿರಿ
+* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಶ್ರೀ ಪೃಥ್ವಿಕ್ ಶಂಕರ್
 * **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಶ್ರೀ ಈಶ್ವರ್ ಕುಮಾರ್ ಕಾಂದೂ
 
 ### gadag ಜಿಲ್ಲೆ:
@@ -1872,7 +1872,7 @@
 
 ### tumakuru ಜಿಲ್ಲೆ:
 * **ಜಿಲ್ಲಾಧಿಕಾರಿ (DC & DM):** ಶ್ರೀಮತಿ ಸುಭ ಕಲ್ಯಾಣ
-* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಧರ್ಮಪಾಲ್.ಎಸ್‌
+* **ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ವರಿಷ್ಠಾಧಿಕಾರಿ (SP):** ಶ್ರೀ ರಂಜಿತ್ ಕುಮಾರ್ ಬಂಡಾರು
 * **ಜಿ.ಪಂ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರಿ (ZP CEO):** ಶ್ರೀಮತಿ ಆಶ್ವಿಜ ಬಿ ವಿ
 
 ### chitradurga ಜಿಲ್ಲೆ:
@@ -1908,6 +1908,33 @@
 ## 🔄 ಇತ್ತೀಚಿನ ಪ್ರಮುಖ ವರ್ಗಾವಣೆ ಆದೇಶಗಳು (Recent Transfer Orders):
 
 * **28-12-2026:** Dr. Ajay Nagabhushan M.N., IAS (KN: 2004), concurrent charge of the post of Secretary (Co-ordination), Karnataka Bhavan, New Delhi (ಆದೇಶ: e-DPAR 284 SAS 2025) — Dr. Ajay Nagabhushan M.N., IAS (KN: 2004), concurrent charge of the post of Secretary (Co-ordination), Karnataka Bhavan, New Delhi
+* **27-12-2026:** DPAR 93 SPS 2026 (ಆದೇಶ: DPAR 93 SPS 2026) — DPAR 93 SPS 2026
+
+Sri. Alok Kumar, IPS (KN: 1994), Director General of Police, Recruitment, Bengaluru 
+
+Sri. Soumendu Mukherjee, IPS (KN: 1998), Additional Director General of Police, Prisons and Correctional Services, Bengaluru 
+
+Sri. Soumendu Mukherjee, IPS, (KN: 1998), Additional Director General of Police, Administration 
+
+Sri. Anupam Agrawal, IPS (KN: 2008), Inspector General of Police, Ballari Range, Ballari 
+
+Sri. Ravi D. Channannavar, IPS (KN: 2009), Deputy Inspector General of Police, Fire and Emergency Services 
+
+Sri. B. Ramesh, IPS (KN: 2009), Deputy Inspector General of Police, Karnataka State Reserve Police
+
+Sri. Kuldeep Kumar R. Jain, IPS (KN: 2011) Deputy Inspector General of Police and Director, Forensic Science Laboratory, Bengaluru 
+
+Smt. Renuka K. Sukumar, IPS (KN: 2011), Deputy Inspector General of Police, Prisons 
+
+Sri. Jinendra Khanagavi, IPS (KN: 2012), Deputy Inspector General of Police, Headquarters, Chief Office, Bengaluru
+
+ Sri. Arunangshu Giri, IPS (KN: 2015), Superintendent of Police, State Intelligence
+
+Sri. Ranjit Kumar Bandaru, IPS (KN: 2017), Superintendent of Police, Tumakuru 
+
+Sri. Pruthvik Shankar, IPS (KN: 2018), Superintendent of Police, Raichur 
+
+ Smt. Shaloo, IPS (KN: 2021), Superintendent of Police, Yadgir District
 * **24-12-2026:** Dr. Ravishankar J., IAS (KN: 2000) Principal Secretary to Government (Fiscal Reforms), Finance Department, BEngaluru (ಆದೇಶ: e-DPAR 282 SAS 2026) — Dr. Ravishankar J., IAS (KN: 2000) Principal Secretary to Government (Fiscal Reforms), Finance Department, BEngaluru 
 
 
@@ -2063,6 +2090,78 @@ Sri. Rajender Kumar Kataria, IAS (KN:1996), Additional Chief Secretary to Govern
     Nagamma, KAS (KN:2026),  is transferred with effect from 18-12-2026 and posted until further orders as Commissioner, Yadagiri City Corporation, Yadagiri..
 * **20-11-2026:** Smt. Shilpa M. IAS., (KN: 2017), concurrent charge of the post of Director (IT), Bengaluru Metropolitan Transport Corporation (BMTC), Bengaluru (ಆದೇಶ: e-DPAR 422 SAS 2026) — Smt. Shilpa M. IAS., (KN: 2017), concurrent charge of the post of Director (IT), Bengaluru Metropolitan Transport Corporation (BMTC), Bengaluru
 * **19-11-2026:** Sri. Iswar Kumar Kandoo, IAS., (KN: 2018), concurrent charge of the post of Commissioner, Raichur City Corporation, Raichur (ಆದೇಶ: e-DPAR 435 SAS 2026) — Sri. Iswar Kumar Kandoo, IAS., (KN: 2018), concurrent charge of the post of Commissioner, Raichur City Corporation, Raichur
+* **19-11-2026:** Dr. S. K. Soumyalatha, (KN 2016), DCP, West Division, Bangalore City (ಆದೇಶ: e-DPAR 106 SPS 2026) — Dr. S. K. Soumyalatha, (KN 2016), DCP, West Division, Bangalore City
+* **18-11-2026:** Sri. Seemanth Kumar Singh, IPS (KN 1996), Additional Director General of Police, Karnataka State Fire and Emergency Services (ಆದೇಶ: e-DPAR 206 SPS 2026) — Sri. Seemanth Kumar Singh, IPS (KN 1996), Additional Director General of Police, Karnataka State Fire and Emergency Services
+
+Sri. R. Hithendra, IPS (KN 1996), Additional Director General & Chief Commissioner of Police, Bengaluru City.
+
+Sri. Bijay Kumar Singh, IPS (KN 1996), Additional Director General of Police, Law and Order
+
+Sri. S. Murugan, IPS (KN 1997), Additional Director General of Police, Lokayukta
+
+Sri. Hemant M. Nimbalkar, IPS (KN 1998), Commissioner of Police (Traffic), Bengaluru City
+
+Sri. Hemant M. Nimbalkar, IPS (KN 1998), Commissioner of Police (Anti-Rowdy Squad), Bengaluru City 
+
+Sri. Manish Kharbikar, IPS (KN 1998) Additional Director General of Police, Communication, Logistics & Modernization, Bengaluru
+
+Sri. Labhu Ram, IPS (KN 2004), Commissioner of Police, Central Bengaluru City
+
+Dr. P.S. Harsha, (KN 2004), Commissioner of Police, East Bengaluru City
+
+Sri Vikash Kumar Vikash, (KN 2004), Commissioner of Police, West Bengaluru City 
+
+Sri N. Shashi Kumar, IPS (KN 2007), Inspector General of Police, Western Range, Mangaluru 
+
+Dr. M.B. Boralingaiah, IPS (KN 2008), Commissioner of Police, North Bengaluru City 
+
+Sri. Anupam Agrawal, IPS (KN 2008), Inspector General of Police, Karnataka State Reserve Police 
+
+Dr. Sharanappa. S D, IPS (KN 2009), Deputy Inspector General of Police, Railways
+
+Sri. C. Vamsi Krishna, IPS (KN 2008), Joint Commissioner of Police (Admin), Bengaluru City 
+
+Sri. C. Vamsi Krishna, IPS (KN 2008), Commissioner of Police, South Bengaluru City
+
+Sri. Kuldeep Kumar R. Jain, IPS (KN 2011), Deputy Inspector General of Police & Commissioner of Police, Kalaburagi City
+
+Sri. M. Puttamadaiah, IPS (KN 2012), Deputy Inspector General of Police, Southern Range
+
+Dr. M. Ashwini, IPS (KN 2012), Deputy Inspector General of Police, Recruitment, Bengaluru 
+
+Smt. J.K. Rashmi, IPS (KN 2012), Deputy Inspector General of Police, Vigilance, Water Resources Department 
+
+Dr. Anoop A. Shetty, IPS (KN 2013), Deputy Commissioner of Police (Traffic), East Bengaluru City
+
+Sri Laxman Nimbargi, IPS (KN 2014), Deputy Commissioner of Police, City Armed Reserve, Central Bengaluru City (HQ)
+
+
+
+Sri Chennabasavanna Langoti, IPS (KN 2014), Deputy Commissioner of Police, Indiranagar, Central Bengaluru City
+
+Sri Nagesh D L, IPS (KN 2015), Deputy Commissioner of Police, Yeshwantpura, North Bengaluru City. 
+
+Sri Lokesh Bharamappa Jagalasar, IPS (KN 2015), Deputy Commissioner of Police (Traffic), Central Bengaluru City
+
+Sri Yatish.N, IPS (KN 2016),IPS Deputy Commissioner of Police, Kengeri(South West), West Bengaluru City 
+
+Sri Saidulu Adavath, IPS (KN 2016) Superintendent of Police, Internal Security Division, Bengaluru 
+
+Sri Srihari Babu B.L., IPS (KN 2016) Deputy Commissioner of Police, Whitefield, East Bengaluru City 
+
+Dr Geetha Prasanna, IPS (KN 2016), Deputy Commissioner of Police, East Bengaluru City
+
+Sri Ranjit Kumar Bandaru, IPS (KN: 2017), Deputy Commissioner of Police (Admin), Bengaluru City
+
+Sri Ashok K V., IPS (KN 2017), Deputy Commissioner of Police, Peenya, West Bengaluru City
+
+Sri Amathe Vikram, IPS (KN 2018) Deputy Commissioner of Police, North Bengaluru City
+
+
+
+Sri Laxmi Ganesh K., IPS (KN 2020), Deputy Commissioner of Police, Gandhinagar, Central Bengaluru City.
+
+Smt. P V Sneha, IPS (KN 2020),	Deputy Commissioner of Police (Traffic), West Bengaluru City
 * **17-11-2026:** Dr. Girish Dilip Badole, IAS., (KN: 2018),  is placed in the concurrent charge of the post of Director (Science and Technology), Department of Electronics, IT, BT and S & T., Bengaluru. (ಆದೇಶ: DPAR 422 SAS 2026) — Dr. Girish Dilip Badole, IAS., (KN: 2018),  is placed in the concurrent charge of the post of Director (Science and Technology), Department of Electronics, IT, BT and S & T., Bengaluru.
 
 Smt. Aparna Ramesh, IAS., (KN: 2021),  is placed in the concurrent charge of the post of Director (IT), Bengaluru Metropolitan Transport Corporation (BMTC), Bengaluru
@@ -2140,20 +2239,5 @@ Sri. Bhoyar Marshal Narayanrao, IAS (KN: 2016), Deputy Commissioner, Uttara Kann
 
 
 Sri. Prakash G.T. Nittali, IAS (KN:2018), Deputy Commissioner, Shivamogga District
-* **04-11-2026:** Elisha Andrews, KAS (KN:2012), Program Director (ULMS), DPAR (e-Goveranance Center), Bengaluru is placed in additional charge with effect from 18-12-2026 and until further orders as Secretary, Karnataka State Minorities Commission, Bengaluru.. (ಆದೇಶ: DPAR 154 SKT 2026) — Elisha Andrews, KAS (KN:2012), Program Director (ULMS), DPAR (e-Goveranance Center), Bengaluru is placed in additional charge with effect from 18-12-2026 and until further orders as Secretary, Karnataka State Minorities Commission, Bengaluru..
-* **02-11-2026:** Dr. Nandhinidevi K., IAS (KN:2017), Additional Director, National Health Mission, Directorate of Health and Family Welfare Services, Bengaluru (ಆದೇಶ: e-DPAR 406 SAS 2026) — Dr. Nandhinidevi K., IAS (KN:2017), Additional Director, National Health Mission, Directorate of Health and Family Welfare Services, Bengaluru
-* **31-10-2026:** Shri. Sangappa, KAS (KN:2012), Zonal Joint Commissioner, Bengaluru West, Bruhat Bengaluru Mahanagara Palike (BBMP), Bengaluru is transferred with immediate effect and posted until further orders as Joint Director (Accreditation &Grants), Department of School Education (Pre Universitty), Bengaluru  vice Shri. Harshavardhana S J, KAS transferred. (ಆದೇಶ: DPAR 160 SKT 2026) — Shri. Sangappa, KAS (KN:2012), Zonal Joint Commissioner, Bengaluru West, Bruhat Bengaluru Mahanagara Palike (BBMP), Bengaluru is transferred with immediate effect and posted until further orders as Joint Director (Accreditation &Grants), Department of School Education (Pre Universitty), Bengaluru  vice Shri. Harshavardhana S J, KAS transferred.
-
-    Roopa B R, KAS (KN:2012), Project Director, District Urban Development Cell (DUDC), Mysuru  is transferred with immediate effect and posted until further orders as Deputy Collector Mandya District Mandya vice B C Shivananda Murthy, KAS transferred.
-
-    Ashok Teli, KAS (KN:2017), Additional District Collector Bagalkot District Bagalkot is transferred with immediate effect and posted until further orders as Joint Director (Administration), Department of Agriculture.
-
-    Baswanappa Kalshetty, KAS (KN:2020), Deputy Secretary, Kalyana Karnataka Area Development Board, Kalaburagi  is transferred with immediate effect and posted until further orders as Project Director, District Planning and Development Unit, Raichur.
-
-    Shri. Harshavardhana S J, KAS (KN:2020), Joint Director (Accreditation &Grants), Department of School Education (Pre Universitty), Bengaluru  is transferred with immediate effect and posted until further orders as Deputy Commissioner (Land Acquisition and TDR) Greater Bangalore Authority.
-
-    Santosh Kamagouda, KAS (KN:2017), Registrar (Administration), Rani Channamma University, Belagavi is transferred with immediate effect and posted until further orders as Joint Commissioner, Bommanahalli Zone, Greater Bengaluru Authority, Bengaluru vice Sathishbabu H S, KAS transferred.
-
-    Shri. Dr. Yathish Ullal, KAS (KN:2017), General Manager, Bengaluru Metro Rail Corporation Limited is transferred with immediate effect and posted until further orders as Zonal Joint Commissioner, K.R. Puram Zone, Bengaluru East City Corporation, Benglauru vice Smt. Dr.B Sudha, KAS transferred.
 
 ---
